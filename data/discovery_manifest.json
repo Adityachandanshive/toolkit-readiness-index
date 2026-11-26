@@ -1,0 +1,3730 @@
+[
+  {
+    "id": 1,
+    "app": "Salesforce",
+    "category": "CRM and Sales",
+    "hint": "salesforce.com",
+    "good_pages": [
+      {
+        "url": "https://developer.salesforce.com/docs",
+        "final_url": "https://developer.salesforce.com/docs",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:08+00:00",
+        "content_hash": "84cd63b7018d55e094c1f3882384b0780e2130150508fc9845e8ef2cbdc911f5",
+        "text_len": 94
+      },
+      {
+        "url": "https://www.salesforce.com/pricing/",
+        "final_url": "https://www.salesforce.com/pricing/?bc=HL",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:20+00:00",
+        "content_hash": "62df8244716bf42cea0ce550f0fd0c53f23a5372812db41b5d53e7ccd0b4f973",
+        "text_len": 30917
+      },
+      {
+        "url": "https://salesforce.com",
+        "final_url": "https://www.salesforce.com/in/?ir=1&bc=HL",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:33+00:00",
+        "content_hash": "ae513c535cdc2704a622fea189040b5f1f8714653cf9d033fe1262aa66820244",
+        "text_len": 49253
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://help.salesforce.com/s/articleView?id=sf.remoteaccess_oauth_flows.htm",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:21:14+00:00"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "app": "HubSpot",
+    "category": "CRM and Sales",
+    "hint": "hubspot.com",
+    "good_pages": [
+      {
+        "url": "https://developers.hubspot.com/docs/api/overview",
+        "final_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:09+00:00",
+        "content_hash": "0fc0e9b884a23a2f810fb29614efe8214d4921744dad8107194fc27bee0324df",
+        "text_len": 2934
+      },
+      {
+        "url": "https://developers.hubspot.com/docs/api/oauth-quickstart-guide",
+        "final_url": "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/oauth-quickstart-guide",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:15+00:00",
+        "content_hash": "93e13cdb77c9b5d492db4515e179ae8e5a87015988910d2122ae8bc8d1e42674",
+        "text_len": 11912
+      },
+      {
+        "url": "https://hubspot.com",
+        "final_url": "https://www.hubspot.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:30+00:00",
+        "content_hash": "58c4f157e8387630b77d42dfa9dbcc95194fcbd6a1956bbc349b77d90788d7ca",
+        "text_len": 14822
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://www.hubspot.com/pricing/marketing",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:21:25+00:00"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "app": "Pipedrive",
+    "category": "CRM and Sales",
+    "hint": "pipedrive.com",
+    "good_pages": [
+      {
+        "url": "https://developers.pipedrive.com/docs/api/v1",
+        "final_url": "https://developers.pipedrive.com/docs/api/v1",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:11+00:00",
+        "content_hash": "9b135ef2c908a3ce7eec06425db5f02bcd0f08a7426a514ef3bd44abf01734a7",
+        "text_len": 2932
+      },
+      {
+        "url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+        "final_url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:19+00:00",
+        "content_hash": "ef2b0d0007941a71fdefdba236f7d564ea1e01d5394838d25b967b9dd1e0e132",
+        "text_len": 3755
+      },
+      {
+        "url": "https://pipedrive.com",
+        "final_url": "https://www.pipedrive.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:34+00:00",
+        "content_hash": "531471fa2691705eba9f9971908ba567389824a5d4ec431bdf1d3c55f1b5506e",
+        "text_len": 15885
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://www.pipedrive.com/en/pricing",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:21:26+00:00"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "app": "Attio",
+    "category": "CRM and Sales",
+    "hint": "attio.com",
+    "good_pages": [
+      {
+        "url": "https://docs.attio.com/rest-api/overview",
+        "final_url": "https://docs.attio.com/rest-api/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:10+00:00",
+        "content_hash": "47f5f6e394d969673fe8e7e5c9cf1594a7b3d578cc09d13417eb0608078b5cab",
+        "text_len": 69881
+      },
+      {
+        "url": "https://docs.attio.com/rest-api/guides/authentication",
+        "final_url": "https://docs.attio.com/rest-api/guides/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:15+00:00",
+        "content_hash": "2398fe12ea2faf515d4282c936145d99d190a23e72009d40561eff2eceaa0e54",
+        "text_len": 104114
+      },
+      {
+        "url": "https://attio.com/pricing",
+        "final_url": "https://attio.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:23+00:00",
+        "content_hash": "d49906437745b0ff81ea47903341a466d0d595b7bf8c0b5bc1adf6ff2baa062a",
+        "text_len": 13918
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 5,
+    "app": "Twenty",
+    "category": "CRM and Sales",
+    "hint": "twenty.com (open-source CRM)",
+    "good_pages": [
+      {
+        "url": "https://docs.twenty.com/developers/extend/api",
+        "final_url": "https://docs.twenty.com/developers/extend/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:10+00:00",
+        "content_hash": "69d3d9ae8a47b68a3414fc0b950ae3843e1c7ca36e56c1fdf67b27a5d5aba952",
+        "text_len": 53992
+      },
+      {
+        "url": "https://twenty.com/pricing",
+        "final_url": "https://twenty.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:16+00:00",
+        "content_hash": "5770557c10783ae319b46a14368a44401f20073a2897c08c27697aad670dc1a6",
+        "text_len": 8047
+      },
+      {
+        "url": "https://github.com/twentyhq/twenty",
+        "final_url": "https://github.com/twentyhq/twenty",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:23+00:00",
+        "content_hash": "fcdea8651abb6924e8cdfbbb028c48b9dd4768ef58fbc6239d821708d64192e8",
+        "text_len": 7143
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 6,
+    "app": "Podio",
+    "category": "CRM and Sales",
+    "hint": "podio.com",
+    "good_pages": [
+      {
+        "url": "https://developers.podio.com/",
+        "final_url": "https://developers.podio.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:12+00:00",
+        "content_hash": "f04ad5025aea899c36d054c5b0f748821fb5b8726a462ae6745d0db40fdd48cf",
+        "text_len": 2344
+      },
+      {
+        "url": "https://developers.podio.com/authentication",
+        "final_url": "https://developers.podio.com/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:15+00:00",
+        "content_hash": "9b3f50dde61793ec8df460a43f76fcb43acbf2625aa32003a4ed3071f742b863",
+        "text_len": 4960
+      },
+      {
+        "url": "https://www.podio.com/pricing",
+        "final_url": "https://podio.com/login?provider=podio&return_to=https%3A%2F%2Fpodio.com%2Fpricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:29+00:00",
+        "content_hash": "87f2049c1e2178cc9e62774c2a03cbfc692a137a205462cc13bcd4d16468f529",
+        "text_len": 2137
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 7,
+    "app": "Zoho CRM",
+    "category": "CRM and Sales",
+    "hint": "zoho.com/crm",
+    "good_pages": [
+      {
+        "url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+        "final_url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:08+00:00",
+        "content_hash": "15a3d3a4b238fb4edb2e04e494b2d35256e337d29816dd832c1a926c96ab32f7",
+        "text_len": 607
+      },
+      {
+        "url": "https://www.zoho.com/crm/developer/docs/api/v6/oauth-overview.html",
+        "final_url": "https://www.zoho.com/crm/developer/docs/api/v6/oauth-overview.html",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:09+00:00",
+        "content_hash": "3dadee61a1ce77c7f32038b89c7d0ee2d722bf37f68c24a4db6de93da1f244a5",
+        "text_len": 2708
+      },
+      {
+        "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+        "final_url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:15+00:00",
+        "content_hash": "53e9b0f1b1fd75aa757187a7685cda5fc484fc515187389c5386fd6ccf9de004",
+        "text_len": 18305
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 8,
+    "app": "Close",
+    "category": "CRM and Sales",
+    "hint": "close.com",
+    "good_pages": [
+      {
+        "url": "https://developer.close.com/",
+        "final_url": "https://developer.close.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:11+00:00",
+        "content_hash": "a58be6d1176abc8fda2a9ce2e264acab905600b15ff8dcb8e2abe66ede611ecb",
+        "text_len": 3066
+      },
+      {
+        "url": "https://developer.close.com/topics/authentication/",
+        "final_url": "https://developer.close.com/api/overview/api-key-authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:18+00:00",
+        "content_hash": "5744dc7852c564bb09f0b34c723faf0579571d7a72a5a5dac1b1b07ff01de97d",
+        "text_len": 14385
+      },
+      {
+        "url": "https://www.close.com/pricing",
+        "final_url": "https://close.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:27+00:00",
+        "content_hash": "c8790fecfac9e089ae58fc22201bd7c32f7457663a69cb0a13813c0e6d9527d7",
+        "text_len": 22014
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 9,
+    "app": "Copper",
+    "category": "CRM and Sales",
+    "hint": "copper.com",
+    "good_pages": [
+      {
+        "url": "https://developer.copper.com/",
+        "final_url": "https://developer.copper.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:13+00:00",
+        "content_hash": "d53437c6be732cc96d701d4d2141d0f94fd719889664339c6c7f6b8b7b3e4a6b",
+        "text_len": 5757
+      },
+      {
+        "url": "https://www.copper.com/pricing",
+        "final_url": "https://www.copper.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:18+00:00",
+        "content_hash": "2d5a05778ceb96b3c8d759a171be8d27d1c4cbf5c5fc172b00c8d61689404a3d",
+        "text_len": 12886
+      },
+      {
+        "url": "https://copper.com",
+        "final_url": "https://www.copper.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:30+00:00",
+        "content_hash": "8dba116fdf2eb6fa9059d614d65ee835c82a975509b021d1b9d715ced68908df",
+        "text_len": 14033
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 10,
+    "app": "DealCloud",
+    "category": "CRM and Sales",
+    "hint": "api.docs.dealcloud.com",
+    "good_pages": [
+      {
+        "url": "https://api.docs.dealcloud.com/",
+        "final_url": "https://api.docs.dealcloud.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:13+00:00",
+        "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6",
+        "text_len": 3504
+      },
+      {
+        "url": "https://api.docs.dealcloud.com",
+        "final_url": "https://api.docs.dealcloud.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:23+00:00",
+        "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6",
+        "text_len": 3504
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://www.intapp.com/dealcloud/",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:21:18+00:00"
+      },
+      {
+        "url": "https://docs.dealcloud.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:21:25+00:00"
+      },
+      {
+        "url": "https://developers.dealcloud.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:21:28+00:00"
+      },
+      {
+        "url": "https://developer.dealcloud.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:21:28+00:00"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "app": "Zendesk",
+    "category": "Support and Helpdesk",
+    "hint": "zendesk.com",
+    "good_pages": [
+      {
+        "url": "https://developer.zendesk.com/api-reference/",
+        "final_url": "https://developer.zendesk.com/api-reference/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:13+00:00",
+        "content_hash": "7c7dd95cd63882e0bd31660681dedb0cf1a2da75bd33aac9581f0a4415a11ec4",
+        "text_len": 3376
+      },
+      {
+        "url": "https://developer.zendesk.com/documentation/ticketing/getting-started/making-requests-to-the-zendesk-api/",
+        "final_url": "https://developer.zendesk.com/documentation/ticketing/getting-started/making-requests-to-the-zendesk-api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:17+00:00",
+        "content_hash": "daa8e74befd73b336f4d7fb5fd7bb1cc196e8093a7b80ba6d0e6feddf99a9ee3",
+        "text_len": 15409
+      },
+      {
+        "url": "https://www.zendesk.com/pricing/",
+        "final_url": "https://www.zendesk.com/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:23+00:00",
+        "content_hash": "aa4a45be651b4b09cd27b2416d250514f7d0d8b6c940581ecd2fe0c9b18632df",
+        "text_len": 70895
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 12,
+    "app": "Intercom",
+    "category": "Support and Helpdesk",
+    "hint": "intercom.com",
+    "good_pages": [
+      {
+        "url": "https://developers.intercom.com/docs",
+        "final_url": "https://developers.intercom.com/docs",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:12+00:00",
+        "content_hash": "cb108d8c731113ae81e74031c9412bdf62e31aecded34c253de5f880e4e291d2",
+        "text_len": 5562
+      },
+      {
+        "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "final_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:17+00:00",
+        "content_hash": "eb704d3c857fa3530b3123e5e873fb47436fa3aa7beef16a2fb376d4effe96eb",
+        "text_len": 4225
+      },
+      {
+        "url": "https://www.intercom.com/pricing",
+        "final_url": "https://www.intercom.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:26+00:00",
+        "content_hash": "b009238b7137be3e745ccbcac5f6b6d97f79900378535edb9051490579c65700",
+        "text_len": 13126
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 13,
+    "app": "Freshdesk",
+    "category": "Support and Helpdesk",
+    "hint": "freshdesk.com",
+    "good_pages": [
+      {
+        "url": "https://developers.freshdesk.com/api/",
+        "final_url": "https://developers.freshdesk.com/api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:22+00:00",
+        "content_hash": "646a5abfb809d627d644f6a2b5cfacf7e80afbe3754bcac8087d06f24931d261",
+        "text_len": 635543
+      },
+      {
+        "url": "https://www.freshworks.com/freshdesk/pricing/",
+        "final_url": "https://www.freshworks.com/freshdesk/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:26+00:00",
+        "content_hash": "1f7bc8255f7e9d19f8ce787cd1ba84500166d348d66715b3ba858437acc22893",
+        "text_len": 8464
+      },
+      {
+        "url": "https://freshdesk.com",
+        "final_url": "https://www.freshworks.com/freshdesk/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:30+00:00",
+        "content_hash": "a03eba990788b1fee1cc5cf62c2931f3c5890c6345c8a71905abb5c1cbbeef12",
+        "text_len": 4588
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 14,
+    "app": "Front",
+    "category": "Support and Helpdesk",
+    "hint": "front.com",
+    "good_pages": [
+      {
+        "url": "https://dev.frontapp.com/docs/getting-started",
+        "final_url": "https://dev.frontapp.com/reference/getting-started",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:32+00:00",
+        "content_hash": "b878578f7f09fab24f338a51653ebc8f0e75a6898a7bfe2e05e71bafc0eab81c",
+        "text_len": 9421
+      },
+      {
+        "url": "https://dev.frontapp.com/docs/oauth",
+        "final_url": "https://dev.frontapp.com/docs/oauth",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:38+00:00",
+        "content_hash": "aa9495146f07ee42ecafe35a8139dd240276e29ccc3a73ce9902d598187e0862",
+        "text_len": 10087
+      },
+      {
+        "url": "https://front.com/pricing",
+        "final_url": "https://front.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:41+00:00",
+        "content_hash": "b43b7bcefbaf91dae6dd8167d69aa078379b4cca7b46dc1ce056ca1d912e8e5f",
+        "text_len": 14183
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 15,
+    "app": "Pylon",
+    "category": "Support and Helpdesk",
+    "hint": "usepylon.com",
+    "good_pages": [
+      {
+        "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+        "final_url": "https://docs.usepylon.com/pylon-docs/developer/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:30+00:00",
+        "content_hash": "cbb112f5a149d10a258cc64d879006ccee04834bb651d3b49b560de8852fc92d",
+        "text_len": 3076
+      },
+      {
+        "url": "https://usepylon.com/pricing",
+        "final_url": "https://www.usepylon.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:40+00:00",
+        "content_hash": "ffd399a1627a902c4d84c8a35ca9307143eee943e184eca6dc9102169fc80dee",
+        "text_len": 16322
+      },
+      {
+        "url": "https://usepylon.com",
+        "final_url": "https://www.usepylon.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:42+00:00",
+        "content_hash": "42d54e0a6eb4f52b8577afc95d207cc6faf17c97fc99b887466015cf7adeebb8",
+        "text_len": 7132
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 16,
+    "app": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "hint": "liveagent.com",
+    "good_pages": [
+      {
+        "url": "https://support.liveagent.com/061754-API-v3",
+        "final_url": "https://support.liveagent.com/061754-How-to-make-REST-calls-in-PHP?r=1",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:31+00:00",
+        "content_hash": "7f025c5c3e7c2a229ee141afe6d2b231e1ed42bcc974f883cfb170346c2aee45",
+        "text_len": 5244
+      },
+      {
+        "url": "https://www.liveagent.com/pricing/",
+        "final_url": "https://www.liveagent.com/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:37+00:00",
+        "content_hash": "dbc7583387ffec57d111f7454ee8206424de6f01b7c55f5c721dba710415a06c",
+        "text_len": 31050
+      },
+      {
+        "url": "https://liveagent.com",
+        "final_url": "https://www.liveagent.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:44+00:00",
+        "content_hash": "d4c724eb16613756d3d8198b1fe1dae1ddda686b776cc7f802957f196f7e7181",
+        "text_len": 19029
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 17,
+    "app": "Plain",
+    "category": "Support and Helpdesk",
+    "hint": "plain.com",
+    "good_pages": [
+      {
+        "url": "https://www.plain.com/pricing",
+        "final_url": "https://www.plain.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:36+00:00",
+        "content_hash": "1e2fe3019a45edd8d103f4e459f6b85f1823e77da528cc4ac46a592ec74952f7",
+        "text_len": 8808
+      },
+      {
+        "url": "https://plain.com",
+        "final_url": "https://www.plain.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:41+00:00",
+        "content_hash": "346621894e91856dff892850393700aabbfc6045ae07e8d09ee68e0930dcae89",
+        "text_len": 8401
+      },
+      {
+        "url": "https://docs.plain.com/",
+        "final_url": "https://www.plain.com/docs/product/what-is-plain",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:48+00:00",
+        "content_hash": "2c580fd3d25aafee6935cd28731c172fe156927e604de50caafda3ac40857c1b",
+        "text_len": 45822
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://www.plain.com/docs/api-reference/introduction",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:21:31+00:00"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "app": "Help Scout",
+    "category": "Support and Helpdesk",
+    "hint": "helpscout.com",
+    "good_pages": [
+      {
+        "url": "https://developer.helpscout.com/mailbox-api/",
+        "final_url": "https://developer.helpscout.com/mailbox-api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:29+00:00",
+        "content_hash": "b604efa248b5fb66a807161d60e563269cfe8da1cdc47f21bc2cfbfd4e22bbc8",
+        "text_len": 5065
+      },
+      {
+        "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+        "final_url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:34+00:00",
+        "content_hash": "257ac57b6ed3495eff8189ea13342f06bd72496378f8312a23fd6bdede14096d",
+        "text_len": 8735
+      },
+      {
+        "url": "https://www.helpscout.com/pricing/",
+        "final_url": "https://www.helpscout.com/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:39+00:00",
+        "content_hash": "9830efc39eb6a7211d59ae0775754fb421992568a2d95d63eb66e2d79726646f",
+        "text_len": 13602
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 19,
+    "app": "Gorgias",
+    "category": "Support and Helpdesk",
+    "hint": "gorgias.com",
+    "good_pages": [
+      {
+        "url": "https://developers.gorgias.com/reference/introduction",
+        "final_url": "https://developers.gorgias.com/reference/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:33+00:00",
+        "content_hash": "e205aa3a3b5cb182d5d6cfa81a0218ff40c94ca4e9015c6ba0d6e3fe42c3539b",
+        "text_len": 5160
+      },
+      {
+        "url": "https://www.gorgias.com/pricing",
+        "final_url": "https://www.gorgias.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:36+00:00",
+        "content_hash": "87ac95d02b6b80ffc11a222ad8c7b722c0ef138f61e3897d2e223156dd0ee67a",
+        "text_len": 7953
+      },
+      {
+        "url": "https://gorgias.com",
+        "final_url": "https://www.gorgias.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:45+00:00",
+        "content_hash": "da9d146225aff46be27b3e68a5c6990046dc4c6db538d1352f1d023aa82e2778",
+        "text_len": 8141
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 20,
+    "app": "Gladly",
+    "category": "Support and Helpdesk",
+    "hint": "gladly.com",
+    "good_pages": [
+      {
+        "url": "https://developer.gladly.com/rest/",
+        "final_url": "https://developer.gladly.com/rest/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:35+00:00",
+        "content_hash": "37a3378bab0dea633f50a0002582a0a87b9f960d11d658234c435c473bd69630",
+        "text_len": 155836
+      },
+      {
+        "url": "https://www.gladly.com/pricing/",
+        "final_url": "https://www.gladly.ai/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:42+00:00",
+        "content_hash": "f4847325a4fc1864beaf2b41c5b8ac17d445a8c4f786ca3ae62c5b2216d2e96e",
+        "text_len": 5482
+      },
+      {
+        "url": "https://gladly.com",
+        "final_url": "https://www.gladly.ai/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:46+00:00",
+        "content_hash": "f4847325a4fc1864beaf2b41c5b8ac17d445a8c4f786ca3ae62c5b2216d2e96e",
+        "text_len": 5482
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 21,
+    "app": "Slack",
+    "category": "Communications and Messaging",
+    "hint": "slack.com",
+    "good_pages": [
+      {
+        "url": "https://api.slack.com/web",
+        "final_url": "https://docs.slack.dev/apis/web-api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:39+00:00",
+        "content_hash": "85be25c6220e7d9f1c8bc5f3f29adc4678f2888dd2c10c67d29fb6241c58fcc0",
+        "text_len": 9311
+      },
+      {
+        "url": "https://api.slack.com/authentication/oauth-v2",
+        "final_url": "https://docs.slack.dev/authentication/installing-with-oauth/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:45+00:00",
+        "content_hash": "0e3251fd62f9f209e8da2d0717cff45117b5068302780ae127da0811f46b64e3",
+        "text_len": 22285
+      },
+      {
+        "url": "https://slack.com/pricing",
+        "final_url": "https://slack.com/intl/en-in/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:51+00:00",
+        "content_hash": "a88ea8bdb626ee7c081b339270ca8f520eff96d2f53a962f06e4e616a1df0eac",
+        "text_len": 30801
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 22,
+    "app": "Twilio",
+    "category": "Communications and Messaging",
+    "hint": "twilio.com",
+    "good_pages": [
+      {
+        "url": "https://www.twilio.com/docs/usage/api",
+        "final_url": "https://www.twilio.com/docs/usage/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:36+00:00",
+        "content_hash": "ab3969c8152c9b1fc7c7beffda14a5574001f9e5415a86b5a1a4f3b3b5e3c955",
+        "text_len": 4341
+      },
+      {
+        "url": "https://www.twilio.com/docs/iam/keys/api-key",
+        "final_url": "https://www.twilio.com/docs/iam/api-keys/key-resource-v2010",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:40+00:00",
+        "content_hash": "fe443e1170f4c15323ab089dd7dfac1e800c7ae04c0aa95fa476d6921c09c3b5",
+        "text_len": 16155
+      },
+      {
+        "url": "https://www.twilio.com/en-us/pricing",
+        "final_url": "https://www.twilio.com/en-us/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:44+00:00",
+        "content_hash": "6a33e4b3fa6a603e83d9fef809bf51a41de831340031d93c80cbaadc96cd3bdc",
+        "text_len": 16029
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 23,
+    "app": "Zoho Cliq",
+    "category": "Communications and Messaging",
+    "hint": "zoho.com/cliq",
+    "good_pages": [
+      {
+        "url": "https://www.zoho.com/cliq/help/restapi/v2/",
+        "final_url": "https://www.zoho.com/cliq/help/restapi/v2/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:35+00:00",
+        "content_hash": "f6d3ae013176147025e391bf7a4a9343128162bef8fd26ab920542f34e0b5b91",
+        "text_len": 288105
+      },
+      {
+        "url": "https://www.zoho.com/cliq/pricing.html",
+        "final_url": "https://www.zoho.com/cliq/pricing.html",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:38+00:00",
+        "content_hash": "5f7fda513c568fa2d561116312e1ec2c98fca7cc11db81152ee2c04e6e455cd8",
+        "text_len": 19289
+      },
+      {
+        "url": "https://zoho.com/cliq",
+        "final_url": "https://www.zoho.com/cliq/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:45+00:00",
+        "content_hash": "eff6d8daf0c25434e7bece39a0164c97a69b240be772029a2de17f56d24efe0a",
+        "text_len": 5120
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 24,
+    "app": "Lark (Larksuite)",
+    "category": "Communications and Messaging",
+    "hint": "open.larksuite.com",
+    "good_pages": [],
+    "failures": [
+      {
+        "url": "https://open.larksuite.com/document/home/index",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:21:38+00:00"
+      },
+      {
+        "url": "https://www.larksuite.com/en_us/plans",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:21:43+00:00"
+      },
+      {
+        "url": "https://open.larksuite.com",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:21:46+00:00"
+      },
+      {
+        "url": "https://docs.larksuite.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:01+00:00"
+      },
+      {
+        "url": "https://developers.larksuite.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:10+00:00"
+      },
+      {
+        "url": "https://developer.larksuite.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:29+00:00"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "app": "Pumble",
+    "category": "Communications and Messaging",
+    "hint": "pumble.com",
+    "good_pages": [
+      {
+        "url": "https://pumble.com/pricing",
+        "final_url": "https://pumble.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:43+00:00",
+        "content_hash": "6597f34d5d68214b9cccb79eda3656fbd496c309b3d3032a4d1f972f162f3468",
+        "text_len": 23997
+      },
+      {
+        "url": "https://pumble.com",
+        "final_url": "https://pumble.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:47+00:00",
+        "content_hash": "53c85b2872bc5a727f4f1594eac77c22f4bc8a2c687152d5a56f337356665794",
+        "text_len": 7961
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://pumble.com/help/integrations/pumble-api/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:21:40+00:00"
+      },
+      {
+        "url": "https://docs.pumble.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:21:52+00:00"
+      },
+      {
+        "url": "https://developers.pumble.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:03+00:00"
+      },
+      {
+        "url": "https://developer.pumble.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:20+00:00"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "app": "Discord",
+    "category": "Communications and Messaging",
+    "hint": "discord.com",
+    "good_pages": [
+      {
+        "url": "https://discord.com/developers/docs/intro",
+        "final_url": "https://docs.discord.com/developers/intro",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:43+00:00",
+        "content_hash": "4863f8857d16ba68500e64e5bd62a62d239d993d0d729c50dc3eb79f9eaad386",
+        "text_len": 79255
+      },
+      {
+        "url": "https://discord.com/developers/docs/topics/oauth2",
+        "final_url": "https://docs.discord.com/developers/topics/oauth2",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:48+00:00",
+        "content_hash": "92b863f41018131b4d7887870d62fd8a0b686c8d6f74c05dacd344d192bb6b3f",
+        "text_len": 198207
+      },
+      {
+        "url": "https://discord.com",
+        "final_url": "https://discord.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:49+00:00",
+        "content_hash": "47136c3e66caba04f270c2eecf004b66bbd18344ad2f49e0efb764d604267a17",
+        "text_len": 4347
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 27,
+    "app": "Telegram",
+    "category": "Communications and Messaging",
+    "hint": "core.telegram.org",
+    "good_pages": [
+      {
+        "url": "https://core.telegram.org/bots/api",
+        "final_url": "https://core.telegram.org/bots/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:47+00:00",
+        "content_hash": "7b109cc6928ec667458e47092bc079e807657acd219ab54aa95f1dd0971700ab",
+        "text_len": 530889
+      },
+      {
+        "url": "https://core.telegram.org/api",
+        "final_url": "https://core.telegram.org/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:51+00:00",
+        "content_hash": "6afa80269096723b0c80bcc3683b0c9a0628b075bc39d110adb931274a9fa4fe",
+        "text_len": 19157
+      },
+      {
+        "url": "https://core.telegram.org",
+        "final_url": "https://core.telegram.org",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:56+00:00",
+        "content_hash": "451d7bd801bef01e448b92f1554e7f2b1143adff1ef97e444333f1a579089912",
+        "text_len": 19108
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 28,
+    "app": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "hint": "developers.facebook.com/docs/whatsapp",
+    "good_pages": [
+      {
+        "url": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+        "final_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:48+00:00",
+        "content_hash": "1d6d8b7bd55206c3f18c7fe6bb52484286dbdbb7447495efbea9798c2cd9463c",
+        "text_len": 18513
+      },
+      {
+        "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+        "final_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:01+00:00",
+        "content_hash": "2356f9467efdd0d7e8400066334b113fd3ba9d0a9622ede6ba288aaf67e8456f",
+        "text_len": 12602
+      },
+      {
+        "url": "https://developers.facebook.com/docs/whatsapp",
+        "final_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:14+00:00",
+        "content_hash": "35a5bbc4a406f7126c18bb06d583f35a1eccc8fe6b7693d6538f855847b7e770",
+        "text_len": 13527
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 29,
+    "app": "Aircall",
+    "category": "Communications and Messaging",
+    "hint": "aircall.io",
+    "good_pages": [
+      {
+        "url": "https://developer.aircall.io/api-references/",
+        "final_url": "https://developers.aircall.io/api-references",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:54+00:00",
+        "content_hash": "e930c4e2eb1e8f24101bcfd68d277d48e0b4c95f23cc5fbd7f8ca6ccd815e450",
+        "text_len": 467328
+      },
+      {
+        "url": "https://aircall.io/pricing/",
+        "final_url": "https://aircall.io/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:58+00:00",
+        "content_hash": "8eed403bab085e6d6c4c25ccc7534c979e9d2bc6411527120b643e97c4659270",
+        "text_len": 18271
+      },
+      {
+        "url": "https://aircall.io",
+        "final_url": "https://aircall.io",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:00+00:00",
+        "content_hash": "23bfbddae43177ed2a2cce1830aee37b166ad5f2a11d28c9d6760fbac86b55a2",
+        "text_len": 8236
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 30,
+    "app": "Vonage",
+    "category": "Communications and Messaging",
+    "hint": "developer.vonage.com",
+    "good_pages": [
+      {
+        "url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+        "final_url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:50+00:00",
+        "content_hash": "48a405a8b0fb6e5f9261f72562966161b6d68717be71436b58ee7de8592ead76",
+        "text_len": 25558
+      },
+      {
+        "url": "https://developer.vonage.com",
+        "final_url": "https://developer.vonage.com/en/home",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:59+00:00",
+        "content_hash": "de0b86f62f2cb7df88854488eac5708140dcc6eb1e62a77d9f3b7fb1a356d3cd",
+        "text_len": 9379
+      },
+      {
+        "url": "https://developer.vonage.com/",
+        "final_url": "https://developer.vonage.com/en/home",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:07+00:00",
+        "content_hash": "de0b86f62f2cb7df88854488eac5708140dcc6eb1e62a77d9f3b7fb1a356d3cd",
+        "text_len": 9379
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://www.vonage.com/communications-apis/pricing/",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:21:55+00:00"
+      },
+      {
+        "url": "https://docs.vonage.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:22:01+00:00"
+      },
+      {
+        "url": "https://developers.vonage.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:22:03+00:00"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "app": "Google Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "developers.google.com/google-ads",
+    "good_pages": [
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/start",
+        "final_url": "https://developers.google.com/google-ads/api/docs/get-started/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:52+00:00",
+        "content_hash": "e96cb07aa821a7141b76665799ad9cfa682a0676d91433d732025992e1831126",
+        "text_len": 13511
+      },
+      {
+        "url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+        "final_url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:55+00:00",
+        "content_hash": "f9f1dbdc0fb4f0821f98753310d17f3046b3e0d1b8237a20e83d0b43403aa99a",
+        "text_len": 12372
+      },
+      {
+        "url": "https://developers.google.com/google-ads",
+        "final_url": "https://developers.google.com/google-ads",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:00+00:00",
+        "content_hash": "38cfbab48cc96f3c407ea455b3a5487ec2d6e7873dc7739f0fd1396322e01167",
+        "text_len": 2363
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 32,
+    "app": "Meta Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "developers.facebook.com/docs/marketing-apis",
+    "good_pages": [
+      {
+        "url": "https://developers.facebook.com/docs/marketing-apis",
+        "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:56+00:00",
+        "content_hash": "ebe196d0e38c71167d95f7a9c1598704adb5d51368ef62c3113f0af52bca59ba",
+        "text_len": 27804
+      },
+      {
+        "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization",
+        "final_url": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authorization",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:05+00:00",
+        "content_hash": "c34a171f7d11b53f7b89643a8674336e3ca44a5b526b39654c1b8f7c2f8d17ba",
+        "text_len": 9307
+      },
+      {
+        "url": "https://developers.facebook.com/",
+        "final_url": "https://developers.facebook.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:18+00:00",
+        "content_hash": "58f17e95d52596420568f439140af52f3dc36def1a9111a2239a7752ac090da8",
+        "text_len": 3444
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://docs.facebook.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:22:08+00:00"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "app": "LinkedIn Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "learn.microsoft.com/linkedin/marketing",
+    "good_pages": [
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:50+00:00",
+        "content_hash": "51fa6078f25493f7150a70e4757ff3668283f4a7669053155f77f8750e5f1e8e",
+        "text_len": 4201
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication",
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:54+00:00",
+        "content_hash": "8ea0790066fc81c8259d3f3a22e920d591579d93bdd84286460e22197d9b61f0",
+        "text_len": 4375
+      },
+      {
+        "url": "https://learn.microsoft.com/linkedin/marketing",
+        "final_url": "https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:59+00:00",
+        "content_hash": "51fa6078f25493f7150a70e4757ff3668283f4a7669053155f77f8750e5f1e8e",
+        "text_len": 4201
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 34,
+    "app": "GoHighLevel",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "highlevel.stoplight.io",
+    "good_pages": [
+      {
+        "url": "https://marketplace.gohighlevel.com/docs/",
+        "final_url": "https://marketplace.gohighlevel.com/docs/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:56+00:00",
+        "content_hash": "749f99b7b1d10ea33d11002c77f422d0ea6a6c08d99bccc1043302325a842dc1",
+        "text_len": 2116
+      },
+      {
+        "url": "https://www.gohighlevel.com/pricing",
+        "final_url": "https://www.gohighlevel.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:05+00:00",
+        "content_hash": "7e70db6c0b43843226bc5dfe5f09764d288138222e1ffea24ac5c13c97c95a6b",
+        "text_len": 9979
+      },
+      {
+        "url": "https://developers.stoplight.io/",
+        "final_url": "https://developers.stoplight.io/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:18+00:00",
+        "content_hash": "97ad5026fcc03ef57fbf9b8bf9b3ed17f4236279c7e2991d6d324db751020654",
+        "text_len": 161
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://highlevel.stoplight.io/docs/integrations",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:21:53+00:00"
+      },
+      {
+        "url": "https://highlevel.stoplight.io",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:07+00:00"
+      },
+      {
+        "url": "https://docs.stoplight.io/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:10+00:00"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "app": "Mailchimp",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "mailchimp.com/developer",
+    "good_pages": [
+      {
+        "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+        "final_url": "https://mailchimp.com/developer/marketing/api-concepts/api-structure",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:58+00:00",
+        "content_hash": "84fe3e475fac05921a3eb101800e2736b4e0d5404cf8054e89a5ec21717d6ef8",
+        "text_len": 2482
+      },
+      {
+        "url": "https://mailchimp.com/developer/marketing/guides/access-user-data-oauth-2/",
+        "final_url": "https://mailchimp.com/developer/marketing/build/start-developing/set-up-an-oauth-app",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:02+00:00",
+        "content_hash": "e259bcc14d9eb338af7290b22e3892a274336cb915b444f175a6fefa780c28bc",
+        "text_len": 7569
+      },
+      {
+        "url": "https://mailchimp.com/pricing/",
+        "final_url": "https://mailchimp.com/pricing/marketing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:05+00:00",
+        "content_hash": "c0470ea18cf339a6980fe3e540178a272bd9004cd5a3050e26d706330d721d13",
+        "text_len": 23407
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 36,
+    "app": "Klaviyo",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "developers.klaviyo.com",
+    "good_pages": [
+      {
+        "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+        "final_url": "https://developers.klaviyo.com/en/docs/authenticate_",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:21:59+00:00",
+        "content_hash": "912f4ff32cc17e84ceb548f0a527fa595efe15387f6ad52092044e0962d88136",
+        "text_len": 13044
+      },
+      {
+        "url": "https://www.klaviyo.com/pricing",
+        "final_url": "https://www.klaviyo.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:03+00:00",
+        "content_hash": "3681fba65405f893add03eea15afb655c2a293fafc94b9ff41717a2a0686d17f",
+        "text_len": 10813
+      },
+      {
+        "url": "https://developers.klaviyo.com",
+        "final_url": "https://developers.klaviyo.com/en",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:07+00:00",
+        "content_hash": "14b2afbaf3abf0766ece140970b0f8910e59d88e235f997b8c0ec5a58229e900",
+        "text_len": 4133
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://developers.klaviyo.com/en/docs/getting_started",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:21:56+00:00"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "app": "systeme.io",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "systeme.io (funnel builder)",
+    "good_pages": [
+      {
+        "url": "https://systeme.io/pricing",
+        "final_url": "https://systeme.io/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:05+00:00",
+        "content_hash": "474684f87e7c8cf91e2dcb8c21c31691d01fb3b7cb9bb34f1efe9450f5ef7d18",
+        "text_len": 8564
+      },
+      {
+        "url": "https://systeme.io",
+        "final_url": "https://systeme.io",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:10+00:00",
+        "content_hash": "3fc4bde0af7b36eefe2094aaa49854661428f4d2365d0e16eb20f279a8725baa",
+        "text_len": 2954
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://developer.systeme.io/reference",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:21:59+00:00"
+      },
+      {
+        "url": "https://docs.systeme.io/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:22:17+00:00"
+      },
+      {
+        "url": "https://developers.systeme.io/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:22:23+00:00"
+      },
+      {
+        "url": "https://developer.systeme.io/",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:22:23+00:00"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "app": "Pinterest",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "developers.pinterest.com",
+    "good_pages": [
+      {
+        "url": "https://developers.pinterest.com/docs/getting-started/introduction/",
+        "final_url": "https://developers.pinterest.com/docs/getting-started/connect-app/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:09+00:00",
+        "content_hash": "6324af8035dcfd57c4f063133819a37de4f725a9b7b9ec43cdab9185facda2e0",
+        "text_len": 3492
+      },
+      {
+        "url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+        "final_url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:14+00:00",
+        "content_hash": "28d7a0680de0601784cb1bc8f2d17417f0e65583cafcfd4266d961b8543349af",
+        "text_len": 23167
+      },
+      {
+        "url": "https://developers.pinterest.com",
+        "final_url": "https://developers.pinterest.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:18+00:00",
+        "content_hash": "0bd12d99892c7de502b2360711b43d75affd5782db48f069c1b8af164de776e7",
+        "text_len": 1740
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 39,
+    "app": "Threads (Meta)",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "developers.facebook.com/docs/threads",
+    "good_pages": [
+      {
+        "url": "https://developers.facebook.com/docs/threads",
+        "final_url": "https://developers.facebook.com/documentation/threads",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:08+00:00",
+        "content_hash": "8130d262ec10cff8a4c6ad2f090913eb95578710c53038c5d7784ca5a2426ad4",
+        "text_len": 2267
+      },
+      {
+        "url": "https://developers.facebook.com/docs/threads/get-started",
+        "final_url": "https://developers.facebook.com/documentation/threads/get-started",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:21+00:00",
+        "content_hash": "6a8980ecb350e86077cd86e2683941ab5f7dd589f7722ef7888b07ee4b9e357a",
+        "text_len": 6833
+      },
+      {
+        "url": "https://developers.facebook.com/",
+        "final_url": "https://developers.facebook.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:18+00:00",
+        "content_hash": "58f17e95d52596420568f439140af52f3dc36def1a9111a2239a7752ac090da8",
+        "text_len": 3444
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://docs.facebook.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:22:08+00:00"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "app": "SendGrid",
+    "category": "Marketing, Ads, Email and Social",
+    "hint": "sendgrid.com",
+    "good_pages": [
+      {
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+        "final_url": "https://www.twilio.com/docs/sendgrid/api-reference",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:04+00:00",
+        "content_hash": "6ecf66778555d533069fa22c2c9c92a27c53cc179b1aba6d71ba68315caed815",
+        "text_len": 16586
+      },
+      {
+        "url": "https://sendgrid.com/en-us/pricing",
+        "final_url": "https://www.twilio.com/en-us/sendgrid",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:16+00:00",
+        "content_hash": "499d313bf336741143bcc260c63696a5131efb8c9e894d0e663f71f98350dd0f",
+        "text_len": 9999
+      },
+      {
+        "url": "https://sendgrid.com",
+        "final_url": "https://www.twilio.com/en-us/sendgrid",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:24+00:00",
+        "content_hash": "499d313bf336741143bcc260c63696a5131efb8c9e894d0e663f71f98350dd0f",
+        "text_len": 9999
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 41,
+    "app": "Shopify",
+    "category": "Ecommerce",
+    "hint": "shopify.dev",
+    "good_pages": [
+      {
+        "url": "https://shopify.dev/docs/api",
+        "final_url": "https://shopify.dev/docs/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:14+00:00",
+        "content_hash": "445ea3fdc13d3f8b16d43ffaca9fcd162d2ad80235c7092ec1e22a24fee0dd7d",
+        "text_len": 8123
+      },
+      {
+        "url": "https://shopify.dev/docs/apps/build/authentication-authorization",
+        "final_url": "https://shopify.dev/docs/apps/build/authentication-authorization",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:18+00:00",
+        "content_hash": "d24a17b1e06c2f6db2f8efd8dcba0740c7d3c654ed0e91736207b37b4ffe3849",
+        "text_len": 11232
+      },
+      {
+        "url": "https://www.shopify.com/pricing",
+        "final_url": "https://www.shopify.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:22+00:00",
+        "content_hash": "f96d647c0ee6fa58e8a1395dbc158bd111c65cf05345f718af675f1067b257df",
+        "text_len": 19129
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 42,
+    "app": "WooCommerce",
+    "category": "Ecommerce",
+    "hint": "woocommerce.com/document/woocommerce-rest-api",
+    "good_pages": [
+      {
+        "url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+        "final_url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:13+00:00",
+        "content_hash": "8b15b69658a198fa3028f2b85c9432d540035ee29b40d507ef85333b221ea35b",
+        "text_len": 768372
+      },
+      {
+        "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+        "final_url": "https://woocommerce.com/document/woocommerce-rest-api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:16+00:00",
+        "content_hash": "55c01e4e563a73796e22ada7c5639ed7bada881c4122c1c33df6ee8746d4093c",
+        "text_len": 5793
+      },
+      {
+        "url": "https://woocommerce.com/document/woocommerce-rest-api",
+        "final_url": "https://woocommerce.com/document/woocommerce-rest-api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:22+00:00",
+        "content_hash": "4a9211c97e7551ca360c27270ddb17ac1ff66c48ac9e5bbe04f135bf1d4a117b",
+        "text_len": 5794
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 43,
+    "app": "BigCommerce",
+    "category": "Ecommerce",
+    "hint": "developer.bigcommerce.com",
+    "good_pages": [
+      {
+        "url": "https://developer.bigcommerce.com/docs/rest",
+        "final_url": "https://docs.bigcommerce.com/developer/api-reference/rest/admin/management/abandoned-carts",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:19+00:00",
+        "content_hash": "9c9dc4af7ed92893baf3f5b4e12880c8bfdf31758781d84bc059ca0d9647e521",
+        "text_len": 82090
+      },
+      {
+        "url": "https://developer.bigcommerce.com/docs/start/authentication",
+        "final_url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:27+00:00",
+        "content_hash": "9c999f5c70c026b6af05f852a5dca0ad409dc4cabeca934ca03fdcf42c3a016c",
+        "text_len": 45387
+      },
+      {
+        "url": "https://www.bigcommerce.com/essentials/pricing/",
+        "final_url": "https://www.bigcommerce.com/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:32+00:00",
+        "content_hash": "e7703e88852f26555984153900dcb2cd6982cdd72ea900f6ec06f6f2515b27f3",
+        "text_len": 18858
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 44,
+    "app": "Salesforce Commerce Cloud",
+    "category": "Ecommerce",
+    "hint": "developer.salesforce.com/docs/commerce",
+    "good_pages": [
+      {
+        "url": "https://developer.salesforce.com/docs/commerce",
+        "final_url": "https://developer.salesforce.com/developer-centers/commerce-cloud",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:26+00:00",
+        "content_hash": "e5712352ad9774a969ec7d6dc778fb8ff8b13ca6e0f2cde754272ba2b2c2fe40",
+        "text_len": 8241
+      },
+      {
+        "url": "https://docs.salesforce.com/",
+        "final_url": "https://docs.salesforce.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:31+00:00",
+        "content_hash": "9c230b8a0b8ef83a9ac1b052851fe277e942ba28c9f064b4c5b82f4e47429535",
+        "text_len": 1020
+      },
+      {
+        "url": "https://developer.salesforce.com/",
+        "final_url": "https://developer.salesforce.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:41+00:00",
+        "content_hash": "10b208eee4df34346d63b34a91787c89779ffec7fb33d971768d039deac814e9",
+        "text_len": 5419
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:17+00:00"
+      },
+      {
+        "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/overview",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:21+00:00"
+      },
+      {
+        "url": "https://developers.salesforce.com/",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:22:34+00:00"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "app": "Magento (Adobe Commerce)",
+    "category": "Ecommerce",
+    "hint": "developer.adobe.com/commerce",
+    "good_pages": [
+      {
+        "url": "https://developer.adobe.com/commerce/webapi/rest/",
+        "final_url": "https://developer.adobe.com/commerce/webapi/rest/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:21+00:00",
+        "content_hash": "6846450f40c368d3c716f84e2d6c95f58c7a09c94891b6f5239cb071324c0d8d",
+        "text_len": 3817
+      },
+      {
+        "url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+        "final_url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:24+00:00",
+        "content_hash": "8e1e46511a13cffaad38c1a95c7c2ecffa2ec57c4c0fbc83ae5be650374ae842",
+        "text_len": 8667
+      },
+      {
+        "url": "https://developer.adobe.com/commerce",
+        "final_url": "https://developer.adobe.com/commerce/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:27+00:00",
+        "content_hash": "092129601a0853b21823f651151541d75ea80b1ebecbbcef9013b800800f146d",
+        "text_len": 1664
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 46,
+    "app": "Squarespace",
+    "category": "Ecommerce",
+    "hint": "developers.squarespace.com",
+    "good_pages": [
+      {
+        "url": "https://developers.squarespace.com/commerce-apis/overview",
+        "final_url": "https://developers.squarespace.com/commerce-apis/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:25+00:00",
+        "content_hash": "35177975f8205dbc7fc2b840d23626ec52a9acb6e994fdcf2eaf7f59a4138200",
+        "text_len": 2336
+      },
+      {
+        "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+        "final_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:29+00:00",
+        "content_hash": "8a5a3d5952ca383a5e2f5d97b8c8e83c2036239647275b666e5dced15c5a80d8",
+        "text_len": 4265
+      },
+      {
+        "url": "https://www.squarespace.com/pricing",
+        "final_url": "https://www.squarespace.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:37+00:00",
+        "content_hash": "64273bb4e52ce100b1d2db969687b64639e38dbae4e789e915c8024a20931368",
+        "text_len": 30772
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 47,
+    "app": "Ecwid",
+    "category": "Ecommerce",
+    "hint": "api-docs.ecwid.com",
+    "good_pages": [
+      {
+        "url": "https://api-docs.ecwid.com/reference/overview",
+        "final_url": "https://docs.ecwid.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:25+00:00",
+        "content_hash": "dd1ce10da9038f524a63bfd723860fa90e51036677b0ad554f1441f23f765d87",
+        "text_len": 3139
+      },
+      {
+        "url": "https://api-docs.ecwid.com/reference/authentication",
+        "final_url": "https://docs.ecwid.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:30+00:00",
+        "content_hash": "dd1ce10da9038f524a63bfd723860fa90e51036677b0ad554f1441f23f765d87",
+        "text_len": 3139
+      },
+      {
+        "url": "https://www.ecwid.com/pricing",
+        "final_url": "https://www.ecwid.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:37+00:00",
+        "content_hash": "cfae54afb40314e29f66e45dec5d6f8171e22076e0dd8e45d34cfcb852d50a26",
+        "text_len": 18570
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 48,
+    "app": "Gumroad",
+    "category": "Ecommerce",
+    "hint": "gumroad.com/api",
+    "good_pages": [
+      {
+        "url": "https://gumroad.com/pricing",
+        "final_url": "https://gumroad.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:33+00:00",
+        "content_hash": "46eac1d10111467c4569386dd919375372fc731a3ab0af84969d8c69d3c84abb",
+        "text_len": 4126
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://app.gumroad.com/api",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:26+00:00"
+      },
+      {
+        "url": "https://gumroad.com/api",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:29+00:00"
+      },
+      {
+        "url": "https://docs.gumroad.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:37+00:00"
+      },
+      {
+        "url": "https://developers.gumroad.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:42+00:00"
+      },
+      {
+        "url": "https://developer.gumroad.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:22:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "app": "Amazon Selling Partner",
+    "category": "Ecommerce",
+    "hint": "developer-docs.amazon.com/sp-api",
+    "good_pages": [
+      {
+        "url": "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api",
+        "final_url": "https://developer-docs.amazon/sp-api/docs/what-is-the-selling-partner-api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:30+00:00",
+        "content_hash": "0d31c00924b8a8060723d6e9293e6f7f1634c07046415465f1708b45e5729255",
+        "text_len": 22910
+      },
+      {
+        "url": "https://developer-docs.amazon.com/sp-api/docs/registering-your-application",
+        "final_url": "https://developer-docs.amazon/sp-api/docs/registering-your-application",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:34+00:00",
+        "content_hash": "d68ba19c4bea232991cefa6dbbfdc061abb64f9b3c24758a279813c42d4d657e",
+        "text_len": 22085
+      },
+      {
+        "url": "https://developer-docs.amazon.com/sp-api",
+        "final_url": "https://developer-docs.amazon/sp-api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:40+00:00",
+        "content_hash": "0feab37bac5669e2cd09aba7578b086f52c02d420a938acb3a420245fd67c658",
+        "text_len": 6257
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 50,
+    "app": "fanbasis",
+    "category": "Ecommerce",
+    "hint": "fanbasis.com",
+    "good_pages": [
+      {
+        "url": "https://www.fanbasis.com/",
+        "final_url": "https://commas.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:31+00:00",
+        "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174",
+        "text_len": 6711
+      },
+      {
+        "url": "https://docs.fanbasis.com/",
+        "final_url": "https://commas.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:50+00:00",
+        "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174",
+        "text_len": 6711
+      },
+      {
+        "url": "https://fanbasis.com/pricing",
+        "final_url": "https://commas.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:10+00:00",
+        "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174",
+        "text_len": 6711
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 51,
+    "app": "DataForSEO",
+    "category": "Data, SEO and Scraping",
+    "hint": "docs.dataforseo.com",
+    "good_pages": [
+      {
+        "url": "https://docs.dataforseo.com/v3/",
+        "final_url": "https://docs.dataforseo.com/v3/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:28+00:00",
+        "content_hash": "cf9f885db77ad730175333beda21fa0f1915c6f667ea34429e84c69a985ea262",
+        "text_len": 13902
+      },
+      {
+        "url": "https://docs.dataforseo.com/v3/auth/",
+        "final_url": "https://docs.dataforseo.com/v3/auth/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:33+00:00",
+        "content_hash": "9b7823e8c2ca14c502cdb183a28bec84ec1d2a520c5dc84c97c71df35daa031b",
+        "text_len": 14206
+      },
+      {
+        "url": "https://dataforseo.com/pricing",
+        "final_url": "https://dataforseo.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:38+00:00",
+        "content_hash": "96686412957874bfc57d6a6e4b796485517f157e760a1a8b5e39a320953620ba",
+        "text_len": 11000
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 52,
+    "app": "SE Ranking",
+    "category": "Data, SEO and Scraping",
+    "hint": "seranking.com/api",
+    "good_pages": [
+      {
+        "url": "https://seranking.com/api/",
+        "final_url": "https://seranking.com/api.html",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:28+00:00",
+        "content_hash": "9fc07702e6419b58861a357a7a803e376f88982b98416734e8957d8101662346",
+        "text_len": 22103
+      },
+      {
+        "url": "https://seranking.com/subscription.html",
+        "final_url": "https://seranking.com/subscription.html",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:36+00:00",
+        "content_hash": "e09ddc0b879a5698834db0d88224b4c9ca62a5aa812c0b2a99f68fe57729aaa9",
+        "text_len": 13403
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://seranking.com/api-documentation/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:22:32+00:00"
+      },
+      {
+        "url": "https://seranking.com/api",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:22:40+00:00"
+      },
+      {
+        "url": "https://docs.seranking.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:22:42+00:00"
+      },
+      {
+        "url": "https://developers.seranking.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:22:44+00:00"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "app": "Ahrefs",
+    "category": "Data, SEO and Scraping",
+    "hint": "ahrefs.com/api",
+    "good_pages": [
+      {
+        "url": "https://docs.ahrefs.com/docs/api/reference/introduction",
+        "final_url": "https://docs.ahrefs.com/en/api/docs/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:28+00:00",
+        "content_hash": "6feb9222d7469dc1c4b440a8e45b85dc598a2802eb036284f672f8ba683963fd",
+        "text_len": 5068
+      },
+      {
+        "url": "https://ahrefs.com/api",
+        "final_url": "https://docs.ahrefs.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:34+00:00",
+        "content_hash": "afd59522ce9551e82e7c58db59187a9207ea1a4fdce3f3f02880d03928f4f31a",
+        "text_len": 3589
+      },
+      {
+        "url": "https://ahrefs.com/pricing",
+        "final_url": "https://ahrefs.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:39+00:00",
+        "content_hash": "764d0bef5bd62dc31381af01b2f0f75e27e20470196415a7131166b5965c42a1",
+        "text_len": 14177
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 54,
+    "app": "MrScraper",
+    "category": "Data, SEO and Scraping",
+    "hint": "docs.mrscraper.com",
+    "good_pages": [
+      {
+        "url": "https://docs.mrscraper.com/",
+        "final_url": "https://docs.mrscraper.com/docs/getting-started/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:36+00:00",
+        "content_hash": "ad72f92648b959440ebb0b24f19c6f8c96dccc5ba5c6113aa859b49eda7e5108",
+        "text_len": 6151
+      },
+      {
+        "url": "https://mrscraper.com/pricing",
+        "final_url": "https://mrscraper.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:43+00:00",
+        "content_hash": "68e41f7166053679af0596fef959ff6cd6cb2b26e43ec5bdfef5e9d1629f9392",
+        "text_len": 9024
+      },
+      {
+        "url": "https://docs.mrscraper.com",
+        "final_url": "https://docs.mrscraper.com/docs/getting-started/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:48+00:00",
+        "content_hash": "ad72f92648b959440ebb0b24f19c6f8c96dccc5ba5c6113aa859b49eda7e5108",
+        "text_len": 6151
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 55,
+    "app": "Apify",
+    "category": "Data, SEO and Scraping",
+    "hint": "docs.apify.com",
+    "good_pages": [
+      {
+        "url": "https://docs.apify.com/api/v2",
+        "final_url": "https://docs.apify.com/api/v2",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:34+00:00",
+        "content_hash": "071f00bb60231c8bcd5133a0fe54d8a407f3fae6e15fefd59da769abe5d5ac97",
+        "text_len": 30384
+      },
+      {
+        "url": "https://apify.com/pricing",
+        "final_url": "https://apify.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:42+00:00",
+        "content_hash": "b282a807d7268e0c034aa70d5b449f9d60309b08a4134423d8a589428363813e",
+        "text_len": 13969
+      },
+      {
+        "url": "https://docs.apify.com",
+        "final_url": "https://docs.apify.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:45+00:00",
+        "content_hash": "c5dac7428cc2a50eaadeb8b3563565e902789402e764552f97a57feae33e88d9",
+        "text_len": 26937
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 56,
+    "app": "Firecrawl",
+    "category": "Data, SEO and Scraping",
+    "hint": "firecrawl.dev",
+    "good_pages": [
+      {
+        "url": "https://docs.firecrawl.dev/introduction",
+        "final_url": "https://docs.firecrawl.dev/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:36+00:00",
+        "content_hash": "307dd2acfe3631a12cb9696b389a25b3c2163996673d6f5aebf3a4fbd2d202be",
+        "text_len": 163042
+      },
+      {
+        "url": "https://docs.firecrawl.dev/api-reference/introduction",
+        "final_url": "https://docs.firecrawl.dev/api-reference/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:39+00:00",
+        "content_hash": "9bc189b7e409de14707b2f59942a9e22b2075d90a6b65fa526106c9f5ec364d1",
+        "text_len": 85352
+      },
+      {
+        "url": "https://www.firecrawl.dev/pricing",
+        "final_url": "https://www.firecrawl.dev/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:44+00:00",
+        "content_hash": "e4b27ef00b93aaa8bd5c7bab4062b9ec497e8eb19413812d997249b12a7b11f3",
+        "text_len": 16907
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 57,
+    "app": "Bright Data",
+    "category": "Data, SEO and Scraping",
+    "hint": "brightdata.com",
+    "good_pages": [
+      {
+        "url": "https://docs.brightdata.com/api-reference/introduction",
+        "final_url": "https://docs.brightdata.com/api-reference/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:43+00:00",
+        "content_hash": "90fe6531003d1e482d5bcbcafadcaadb0da98aae6359e708e6c892e1fa7ddf1f",
+        "text_len": 135768
+      },
+      {
+        "url": "https://brightdata.com/pricing",
+        "final_url": "https://brightdata.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:47+00:00",
+        "content_hash": "7b4885204605810fa3b825df932d70b0b85f4cae3c27f27f704beec8f8bb89c6",
+        "text_len": 6332
+      },
+      {
+        "url": "https://brightdata.com",
+        "final_url": "https://brightdata.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:55+00:00",
+        "content_hash": "e8e9c574ae3e3e11bc70b5c24e623765c62aedb6c94135bb29771c5107a84bf0",
+        "text_len": 13726
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 58,
+    "app": "Sherlock",
+    "category": "Data, SEO and Scraping",
+    "hint": "github.com/sherlock-project/sherlock",
+    "good_pages": [
+      {
+        "url": "https://github.com/sherlock-project/sherlock",
+        "final_url": "https://github.com/sherlock-project/sherlock",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:40+00:00",
+        "content_hash": "8e7a03c4b78a3d780df4bd99e9bdafe68411f6f2fe58b338f17041dd449fd4a9",
+        "text_len": 7243
+      },
+      {
+        "url": "https://docs.github.com/",
+        "final_url": "https://docs.github.com/en",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:54+00:00",
+        "content_hash": "876e238d1f248e19aedbb0bd2158849cba997d8e25c4fa2188fa8484e5b72fb1",
+        "text_len": 1620
+      },
+      {
+        "url": "https://github.com/docs",
+        "final_url": "https://github.com/docs",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:09+00:00",
+        "content_hash": "183475fbe014f7aa765c0eaf0dbcacaa005d0acbe3314e3ffab02199ed9faa3a",
+        "text_len": 4391
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://raw.githubusercontent.com/sherlock-project/sherlock/master/README.md",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:22:45+00:00"
+      },
+      {
+        "url": "https://developers.github.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:01+00:00"
+      },
+      {
+        "url": "https://developer.github.com/",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:05+00:00"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "app": "Waterfall.io",
+    "category": "Data, SEO and Scraping",
+    "hint": "waterfall.io (contact/company intel)",
+    "good_pages": [
+      {
+        "url": "https://waterfall.io/",
+        "final_url": "https://www.waterfall.io/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:47+00:00",
+        "content_hash": "2d512653672881f9634355fbe3c004fd7b119acc39e8031a6f8264450188af4f",
+        "text_len": 8618
+      },
+      {
+        "url": "https://docs.waterfall.io/",
+        "final_url": "https://docs.waterfall.io/v1/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:55+00:00",
+        "content_hash": "7104185c6cf733138a15f52e61c7c5717ab064b8c684ac39e1c2e46ab72eeb5d",
+        "text_len": 43822
+      },
+      {
+        "url": "https://waterfall.io",
+        "final_url": "https://www.waterfall.io/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:11+00:00",
+        "content_hash": "2d512653672881f9634355fbe3c004fd7b119acc39e8031a6f8264450188af4f",
+        "text_len": 8618
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://api.waterfall.io/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:05+00:00"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "app": "Clay",
+    "category": "Data, SEO and Scraping",
+    "hint": "clay.com",
+    "good_pages": [
+      {
+        "url": "https://www.clay.com/university",
+        "final_url": "https://university.clay.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:48+00:00",
+        "content_hash": "4d7ec347ae1ca024f0a5538f24d675d6999c9364eb4336def21d82d83b1a001a",
+        "text_len": 10055
+      },
+      {
+        "url": "https://docs.clay.com/",
+        "final_url": "https://university.clay.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:01+00:00",
+        "content_hash": "4d7ec347ae1ca024f0a5538f24d675d6999c9364eb4336def21d82d83b1a001a",
+        "text_len": 10055
+      },
+      {
+        "url": "https://www.clay.com/pricing",
+        "final_url": "https://www.clay.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:05+00:00",
+        "content_hash": "3b131a74cb9e231890c3932e2546985aaaacf097a87d037621fe09ca24d5097a",
+        "text_len": 27978
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 61,
+    "app": "GitHub",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "docs.github.com/rest",
+    "good_pages": [
+      {
+        "url": "https://docs.github.com/en/rest",
+        "final_url": "https://docs.github.com/en/rest",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:46+00:00",
+        "content_hash": "5219749fe844644d28797720382bc12e30b30e66e52d5adb8c64f48d86524b80",
+        "text_len": 6166
+      },
+      {
+        "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "final_url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:59+00:00",
+        "content_hash": "3875c94715f231c9a78b55f75038487715cfba9052c8bf2c72df18abc74e933a",
+        "text_len": 14654
+      },
+      {
+        "url": "https://github.com/github/github-mcp-server",
+        "final_url": "https://github.com/github/github-mcp-server",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:02+00:00",
+        "content_hash": "3980766982573c20e9a2c43da40db8519ce77f70fcfbc60a255cca3ee77dc03c",
+        "text_len": 108268
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 62,
+    "app": "Vercel",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "vercel.com/docs/rest-api",
+    "good_pages": [
+      {
+        "url": "https://vercel.com/docs/rest-api",
+        "final_url": "https://vercel.com/docs/rest-api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:45+00:00",
+        "content_hash": "6618777e8a68d15518da1ba534cae116a5c293406c51fb01c3249a773992e84a",
+        "text_len": 5196
+      },
+      {
+        "url": "https://vercel.com/docs/rest-api/authentication",
+        "final_url": "https://vercel.com/docs/rest-api/authentication/sso-token-exchange",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:53+00:00",
+        "content_hash": "8ff75480fd5f9f4f26e9116f230fb2a6be83d2027056c6e05f4dd8af309bac99",
+        "text_len": 6795
+      },
+      {
+        "url": "https://vercel.com/docs/mcp",
+        "final_url": "https://vercel.com/docs/mcp",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:59+00:00",
+        "content_hash": "4d31bcb20a5c480b336f86edb413e087daeb107e2b88e06601b36f25bdcfee1f",
+        "text_len": 12252
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 63,
+    "app": "Netlify",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "docs.netlify.com/api",
+    "good_pages": [
+      {
+        "url": "https://docs.netlify.com/api/get-started/",
+        "final_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:49+00:00",
+        "content_hash": "dfe092bed750d2799dcd79747b3487aba10945c0a68ccbd3241ddc3906c087bb",
+        "text_len": 33332
+      },
+      {
+        "url": "https://www.netlify.com/pricing/",
+        "final_url": "https://www.netlify.com/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:55+00:00",
+        "content_hash": "c269ffa96cf5df931d9e521b77e36e63a8cecd6e6d47d3bb03c24ce752a3c914",
+        "text_len": 19604
+      },
+      {
+        "url": "https://docs.netlify.com/api",
+        "final_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:57+00:00",
+        "content_hash": "dfe092bed750d2799dcd79747b3487aba10945c0a68ccbd3241ddc3906c087bb",
+        "text_len": 33332
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 64,
+    "app": "Cloudflare",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "developers.cloudflare.com/api",
+    "good_pages": [
+      {
+        "url": "https://developers.cloudflare.com/api/",
+        "final_url": "https://developers.cloudflare.com/api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:52+00:00",
+        "content_hash": "3c14757c312cde3c23f6bd098297315455cc2e965721a78ee2c690d54006ae24",
+        "text_len": 416969
+      },
+      {
+        "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+        "final_url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:53+00:00",
+        "content_hash": "4df1025ec85b01686c903f67291be4580f335ae016e703be01af0321e6143f8a",
+        "text_len": 7452
+      },
+      {
+        "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+        "final_url": "https://github.com/cloudflare/mcp-server-cloudflare",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:58+00:00",
+        "content_hash": "c03f4c867a4fbcbce126664b90379469be9f82940b4d7a9ff480b9d044b731be",
+        "text_len": 10373
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 65,
+    "app": "Supabase",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "supabase.com/docs",
+    "good_pages": [
+      {
+        "url": "https://supabase.com/docs/reference/api/introduction",
+        "final_url": "https://supabase.com/docs/reference/api/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:52+00:00",
+        "content_hash": "c9197eb84a780bab0d0bebd69f710b3b25e00c52f1fe99cc7fd6e1793f33cdca",
+        "text_len": 13532
+      },
+      {
+        "url": "https://supabase.com/docs/guides/getting-started/mcp",
+        "final_url": "https://supabase.com/docs/guides/ai-tools/mcp",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:57+00:00",
+        "content_hash": "ccd6660978d1cabcb4884acd5994a7fb2485ae7561f8688e477d39bd7fa7f454",
+        "text_len": 23257
+      },
+      {
+        "url": "https://supabase.com/pricing",
+        "final_url": "https://supabase.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:01+00:00",
+        "content_hash": "35ce4ca5fc2c43935168fe9cb3644fa04446919a5cf7f96bd23677d2abc3d499",
+        "text_len": 21234
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 66,
+    "app": "Neo4j",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "neo4j.com/docs/api",
+    "good_pages": [
+      {
+        "url": "https://neo4j.com/pricing/",
+        "final_url": "https://neo4j.com/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:07+00:00",
+        "content_hash": "9cd85db52769ca5220aa3e641168a46098bfbb20312a3605cf46c9cf9aef2522",
+        "text_len": 40558
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://neo4j.com/docs/api/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:22:55+00:00"
+      },
+      {
+        "url": "https://neo4j.com/docs/aura/platform/api/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:00+00:00"
+      },
+      {
+        "url": "https://neo4j.com/docs/api",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:15+00:00"
+      },
+      {
+        "url": "https://docs.neo4j.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:16+00:00"
+      },
+      {
+        "url": "https://developers.neo4j.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:17+00:00"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "app": "Snowflake",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "docs.snowflake.com",
+    "good_pages": [
+      {
+        "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+        "final_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:58+00:00",
+        "content_hash": "15e7d42cb5d83119b9ababe581c576879d60391f62ed9374b4d1735943b69cd4",
+        "text_len": 6908
+      },
+      {
+        "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+        "final_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:04+00:00",
+        "content_hash": "59612cdb32e87ecec0c7dd1ca2806e174b7279c0884f6f33c2e4468a7af6ea4a",
+        "text_len": 12768
+      },
+      {
+        "url": "https://docs.snowflake.com",
+        "final_url": "https://docs.snowflake.com/en/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:10+00:00",
+        "content_hash": "025eecd81158b6d8b19b752cf378a91861e0e4d9eaeccab6850dec7068dbf11e",
+        "text_len": 4057
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 68,
+    "app": "MongoDB Atlas",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "mongodb.com/docs/atlas/api",
+    "good_pages": [
+      {
+        "url": "https://www.mongodb.com/docs/atlas/api/",
+        "final_url": "https://www.mongodb.com/docs/atlas/api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:02+00:00",
+        "content_hash": "c522c40e4ba3834494e1ebf2c8bfb5cfa98d40509957963ce8dada5688272ac2",
+        "text_len": 13622
+      },
+      {
+        "url": "https://www.mongodb.com/docs/atlas/configure-api-access/",
+        "final_url": "https://www.mongodb.com/docs/atlas/configure-api-access/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:07+00:00",
+        "content_hash": "0ea64c1ec8ec0babfe7c926a2035e81fc440e44f7ba698f264383c96bacfd6d2",
+        "text_len": 16696
+      },
+      {
+        "url": "https://mongodb.com/docs/atlas/api",
+        "final_url": "https://www.mongodb.com/docs/atlas/api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:18+00:00",
+        "content_hash": "c522c40e4ba3834494e1ebf2c8bfb5cfa98d40509957963ce8dada5688272ac2",
+        "text_len": 13622
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 69,
+    "app": "Datadog",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "docs.datadoghq.com/api",
+    "good_pages": [
+      {
+        "url": "https://docs.datadoghq.com/api/latest/",
+        "final_url": "https://docs.datadoghq.com/api/latest/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:03+00:00",
+        "content_hash": "efe038010df2f2d4b21a57be8973b813963cda6d203b58ab65467654cc81257c",
+        "text_len": 18275
+      },
+      {
+        "url": "https://docs.datadoghq.com/api/latest/authentication/",
+        "final_url": "https://docs.datadoghq.com/api/latest/authentication/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:05+00:00",
+        "content_hash": "47da32f9f5bbd4ea6f7256c8e018ee52d43ea36c714911ceebb5e6ba77929d01",
+        "text_len": 14750
+      },
+      {
+        "url": "https://docs.datadoghq.com/api",
+        "final_url": "https://docs.datadoghq.com/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:09+00:00",
+        "content_hash": "efe038010df2f2d4b21a57be8973b813963cda6d203b58ab65467654cc81257c",
+        "text_len": 18275
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 70,
+    "app": "Sentry",
+    "category": "Developer, Infra and Data platforms",
+    "hint": "docs.sentry.io/api",
+    "good_pages": [
+      {
+        "url": "https://docs.sentry.io/api/",
+        "final_url": "https://docs.sentry.io/api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:04+00:00",
+        "content_hash": "22f683baa75c9b0eab525277ccc4b7b4fd0b7e732435be256f9863199a6c2219",
+        "text_len": 2146
+      },
+      {
+        "url": "https://docs.sentry.io/api/auth/",
+        "final_url": "https://docs.sentry.io/api/auth/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:06+00:00",
+        "content_hash": "f509d7a5ac1f2162ce24499e622adc80fd5563a89751bbfbb0342bcbca16cced",
+        "text_len": 20712
+      },
+      {
+        "url": "https://docs.sentry.io/product/sentry-mcp/",
+        "final_url": "https://mcp.sentry.dev/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:10+00:00",
+        "content_hash": "fe1ca51556f1b01b8ef863b0399daee9c92afe1a2a765f9796301ae48fcc57f8",
+        "text_len": 2644
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 71,
+    "app": "Notion",
+    "category": "Productivity and Project Management",
+    "hint": "developers.notion.com",
+    "good_pages": [
+      {
+        "url": "https://developers.notion.com/reference/intro",
+        "final_url": "https://developers.notion.com/reference/intro",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:03+00:00",
+        "content_hash": "376efa186f0b62bdaad7a7ad54eb379080faf8df87cfea51d2a4f94223a18b8d",
+        "text_len": 58429
+      },
+      {
+        "url": "https://developers.notion.com/docs/authorization",
+        "final_url": "https://developers.notion.com/guides/authorization/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:08+00:00",
+        "content_hash": "604e2ddf42a573e3b3529d5197b99b523d1b28f40b40bd667cbd6aad7c5b4157",
+        "text_len": 166743
+      },
+      {
+        "url": "https://developers.notion.com/docs/mcp",
+        "final_url": "https://developers.notion.com/guides/mcp/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:13+00:00",
+        "content_hash": "32779c62c890b453f1d3c0509671ae3cc4390a7797351fc60832e70c1bc69989",
+        "text_len": 58965
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 72,
+    "app": "Airtable",
+    "category": "Productivity and Project Management",
+    "hint": "airtable.com/developers",
+    "good_pages": [
+      {
+        "url": "https://airtable.com/developers/web/api/introduction",
+        "final_url": "https://airtable.com/developers/web/api/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:08+00:00",
+        "content_hash": "ce92ac5bc201e3fc45d0a9651f4ebff9dae90673b6961576cfc43607ce774af7",
+        "text_len": 164
+      },
+      {
+        "url": "https://airtable.com/developers/web/api/oauth-reference",
+        "final_url": "https://airtable.com/developers/web/api/oauth-reference",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:11+00:00",
+        "content_hash": "ce92ac5bc201e3fc45d0a9651f4ebff9dae90673b6961576cfc43607ce774af7",
+        "text_len": 164
+      },
+      {
+        "url": "https://airtable.com/developers",
+        "final_url": "https://airtable.com/developers/agents",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:17+00:00",
+        "content_hash": "8f8f603b8168f1f3fe2a2f328339bb230768ad4e62435d4dd60f5aa10964a4aa",
+        "text_len": 4321
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 73,
+    "app": "Linear",
+    "category": "Productivity and Project Management",
+    "hint": "developers.linear.app",
+    "good_pages": [
+      {
+        "url": "https://linear.app/developers/graphql",
+        "final_url": "https://linear.app/developers/graphql",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:08+00:00",
+        "content_hash": "79861ee34c6d544d920b713896f5d2922b1f1500d002883c22480b022ee84c28",
+        "text_len": 11200
+      },
+      {
+        "url": "https://linear.app/developers/oauth-2-0-authentication",
+        "final_url": "https://linear.app/developers/oauth-2-0-authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:12+00:00",
+        "content_hash": "dd0aa7e35aced3fdc374afc390f93525e2f9aa94611a7f0e4e7bec9b398e7065",
+        "text_len": 20386
+      },
+      {
+        "url": "https://linear.app/docs/mcp",
+        "final_url": "https://linear.app/docs/mcp",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:20+00:00",
+        "content_hash": "ae460566c2c92da7bcb507d81424d10dba4aa8835cc5b6ceb4194d9dece8535a",
+        "text_len": 17302
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 74,
+    "app": "Jira",
+    "category": "Productivity and Project Management",
+    "hint": "developer.atlassian.com",
+    "good_pages": [
+      {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+        "final_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:13+00:00",
+        "content_hash": "4414cc93c4738c4d49ada0b4f451091a6d4388ad1c8f3323bb5f02a014100390",
+        "text_len": 14035
+      },
+      {
+        "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+        "final_url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:18+00:00",
+        "content_hash": "b3b5a3e02ef2ea39da85fe1cc808eefd36811b0a4934c028edd44bcd9f4e50e6",
+        "text_len": 34067
+      },
+      {
+        "url": "https://developer.atlassian.com",
+        "final_url": "https://developer.atlassian.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:26+00:00",
+        "content_hash": "105c3859336d3bc6f7621a78b2278f2d1b4eb551fed0f2f45d20cd963c9adf32",
+        "text_len": 415
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 75,
+    "app": "Asana",
+    "category": "Productivity and Project Management",
+    "hint": "developers.asana.com",
+    "good_pages": [
+      {
+        "url": "https://developers.asana.com/docs/overview",
+        "final_url": "https://developers.asana.com/docs/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:14+00:00",
+        "content_hash": "206be0a8af389fd17272ab05b612fcc4160ad0592a3c87c33e1115361b42aab0",
+        "text_len": 7927
+      },
+      {
+        "url": "https://developers.asana.com/docs/oauth",
+        "final_url": "https://developers.asana.com/docs/oauth",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:19+00:00",
+        "content_hash": "5eab28eafe1f1097791352ef37d1b67f7f496adf0bb68ae38497e7abd83cd8d0",
+        "text_len": 27858
+      },
+      {
+        "url": "https://developers.asana.com",
+        "final_url": "https://developers.asana.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:25+00:00",
+        "content_hash": "557c9c1c9a8de7893690d99923cb8de101de4b3b64f156e84aa023ca65cc604c",
+        "text_len": 1826
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 76,
+    "app": "Monday.com",
+    "category": "Productivity and Project Management",
+    "hint": "developer.monday.com",
+    "good_pages": [
+      {
+        "url": "https://developer.monday.com/api-reference/docs/introduction-to-graphql",
+        "final_url": "https://developer.monday.com/api-reference/docs/introduction-to-graphql",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:16+00:00",
+        "content_hash": "b7978c171edaab93601a6526d5e3b40fb3c5375b90a55584d88fef535f820074",
+        "text_len": 11053
+      },
+      {
+        "url": "https://developer.monday.com/api-reference/docs/authentication",
+        "final_url": "https://developer.monday.com/api-reference/docs/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:23+00:00",
+        "content_hash": "0a9b06fa6ee84cbe016371e5adaa6a5f79902edb7ec06ab75731d2c28db90439",
+        "text_len": 7682
+      },
+      {
+        "url": "https://developer.monday.com",
+        "final_url": "https://developer.monday.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:28+00:00",
+        "content_hash": "5e28edf57c9111e9fc9359852eb23340213573e86409c77bde4fe0c096a2888c",
+        "text_len": 4839
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 77,
+    "app": "ClickUp",
+    "category": "Productivity and Project Management",
+    "hint": "clickup.com/api",
+    "good_pages": [
+      {
+        "url": "https://developer.clickup.com/docs/authentication",
+        "final_url": "https://developer.clickup.com/docs/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:19+00:00",
+        "content_hash": "96a48abfbb1b89b6d66340ea85ec4dfbdc85c85b2ba36d36c4832f851a6ae9fc",
+        "text_len": 4663
+      },
+      {
+        "url": "https://clickup.com/api",
+        "final_url": "https://developer.clickup.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:28+00:00",
+        "content_hash": "de81ec0d537fb8e948f024ce7c6f3152d33473d6ab477c6019a61e295cfaf4ba",
+        "text_len": 808
+      },
+      {
+        "url": "https://developer.clickup.com/",
+        "final_url": "https://developer.clickup.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:33+00:00",
+        "content_hash": "de81ec0d537fb8e948f024ce7c6f3152d33473d6ab477c6019a61e295cfaf4ba",
+        "text_len": 808
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://developer.clickup.com/docs/index",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:15+00:00"
+      },
+      {
+        "url": "https://docs.clickup.com/",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:30+00:00"
+      },
+      {
+        "url": "https://developers.clickup.com/",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:32+00:00"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "app": "Coda",
+    "category": "Productivity and Project Management",
+    "hint": "coda.io/developers",
+    "good_pages": [
+      {
+        "url": "https://coda.io/developers/apis/v1",
+        "final_url": "https://docs.superhuman.com/developers/apis/v1",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:25+00:00",
+        "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5",
+        "text_len": 146828
+      },
+      {
+        "url": "https://coda.io/developers",
+        "final_url": "https://docs.superhuman.com/developers/apis/v1",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:34+00:00",
+        "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5",
+        "text_len": 146828
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://coda.io/pricing",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:29+00:00"
+      },
+      {
+        "url": "https://docs.coda.io/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:36+00:00"
+      },
+      {
+        "url": "https://developers.coda.io/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:37+00:00"
+      },
+      {
+        "url": "https://developer.coda.io/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:39+00:00"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "app": "Smartsheet",
+    "category": "Productivity and Project Management",
+    "hint": "smartsheet.com/developers",
+    "good_pages": [
+      {
+        "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+        "final_url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:17+00:00",
+        "content_hash": "22fb16e6b709306e0af41bc1768985da82bc6f8d4b8f5f49ea570c215e759b26",
+        "text_len": 3795
+      },
+      {
+        "url": "https://www.smartsheet.com/pricing",
+        "final_url": "https://www.smartsheet.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:26+00:00",
+        "content_hash": "6570cdfc9ce7c099fcca03e7b67efc166ef2c94c4d732f83707565f58b0b4fba",
+        "text_len": 18982
+      },
+      {
+        "url": "https://smartsheet.com/developers",
+        "final_url": "https://developers.smartsheet.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:33+00:00",
+        "content_hash": "d7a134726c76a674bbb0d2cbbb600718bbb4370685804c1c117fe72318e76ffd",
+        "text_len": 1704
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 80,
+    "app": "Harvest",
+    "category": "Productivity and Project Management",
+    "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+    "good_pages": [
+      {
+        "url": "https://help.getharvest.com/api-v2/",
+        "final_url": "https://help.getharvest.com/api-v2/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:18+00:00",
+        "content_hash": "fc42d76f6fb970044de177e4cd42e83aaea1088dd0fad7102f722ab4b6c0579e",
+        "text_len": 2327
+      },
+      {
+        "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+        "final_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:25+00:00",
+        "content_hash": "31f57b6afa6750070ebdbcef2820e49233b95289a22d5d0eb2a25ccd09c78ba0",
+        "text_len": 9349
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://harvestapp.com",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:27+00:00"
+      },
+      {
+        "url": "https://docs.harvestapp.com/",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:28+00:00"
+      },
+      {
+        "url": "https://developers.harvestapp.com/",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:31+00:00"
+      },
+      {
+        "url": "https://developer.harvestapp.com/",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:32+00:00"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "app": "Stripe",
+    "category": "Finance and Fintech",
+    "hint": "stripe.com/docs/api",
+    "good_pages": [
+      {
+        "url": "https://docs.stripe.com/api",
+        "final_url": "https://docs.stripe.com/api",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:21+00:00",
+        "content_hash": "943423d7e187f00f3585cd996849a525422b5e9608af6b7404f2becd837f5e0f",
+        "text_len": 9617
+      },
+      {
+        "url": "https://docs.stripe.com/api/authentication",
+        "final_url": "https://docs.stripe.com/api/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:27+00:00",
+        "content_hash": "068cbb6c4a0b0c52ebe089d5ad4d26e8baf10ab99a37ac34f365deaa8217ff3a",
+        "text_len": 8702
+      },
+      {
+        "url": "https://docs.stripe.com/mcp",
+        "final_url": "https://docs.stripe.com/mcp",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:30+00:00",
+        "content_hash": "39875d8c5757186d1ed0e9f7766d57d1069588e1291b8c35c13b8e19a2508c40",
+        "text_len": 11180
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 82,
+    "app": "Plaid",
+    "category": "Finance and Fintech",
+    "hint": "plaid.com/docs",
+    "good_pages": [
+      {
+        "url": "https://plaid.com/docs/api/",
+        "final_url": "https://plaid.com/docs/api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:26+00:00",
+        "content_hash": "8a8f52d19bad2ef244a906dbd8e3f191e8179e64bb0a26634834487ffafff9e5",
+        "text_len": 6393
+      },
+      {
+        "url": "https://plaid.com/docs/quickstart/",
+        "final_url": "https://plaid.com/docs/quickstart/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:29+00:00",
+        "content_hash": "2840ecaffdd0d549d675c193e87b9f2f6444041b12fc6a3733362f8757e962b3",
+        "text_len": 13574
+      },
+      {
+        "url": "https://plaid.com/pricing/",
+        "final_url": "https://plaid.com/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:32+00:00",
+        "content_hash": "526504eb395f19a8dfdefe2f7f9474d8f34071705f9e310daf3141c1eb307520",
+        "text_len": 6441
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 83,
+    "app": "Binance",
+    "category": "Finance and Fintech",
+    "hint": "binance-docs.github.io",
+    "good_pages": [],
+    "failures": [
+      {
+        "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/general-api-information",
+        "http_status": 202,
+        "reason": "http_202",
+        "fetched_at": "2026-11-26T13:23:27+00:00"
+      },
+      {
+        "url": "https://binance-docs.github.io/apidocs/spot/en/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:29+00:00"
+      },
+      {
+        "url": "https://binance-docs.github.io",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:30+00:00"
+      },
+      {
+        "url": "https://docs.github.io/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:34+00:00"
+      },
+      {
+        "url": "https://developers.github.io/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:38+00:00"
+      },
+      {
+        "url": "https://developer.github.io/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:41+00:00"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "app": "Paygent Connect",
+    "category": "Finance and Fintech",
+    "hint": "paygent (NMI-powered)",
+    "good_pages": [],
+    "failures": [
+      {
+        "url": "https://www.paygent.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:26+00:00"
+      },
+      {
+        "url": "https://paygentconnect.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:27+00:00"
+      },
+      {
+        "url": "https://secure.nmi.com/merchants/resources/integration/integration_portal.php",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:29+00:00"
+      },
+      {
+        "url": "https://paygent",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:35+00:00"
+      },
+      {
+        "url": "https://docs.paygent/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:37+00:00"
+      },
+      {
+        "url": "https://developers.paygent/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:38+00:00"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "app": "iPayX",
+    "category": "Finance and Fintech",
+    "hint": "ipayx.ai/docs",
+    "good_pages": [],
+    "failures": [
+      {
+        "url": "https://ipayx.ai/docs",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:30+00:00"
+      },
+      {
+        "url": "https://ipayx.ai/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:33+00:00"
+      },
+      {
+        "url": "https://docs.ipayx.ai/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:35+00:00"
+      },
+      {
+        "url": "https://developers.ipayx.ai/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:36+00:00"
+      },
+      {
+        "url": "https://developer.ipayx.ai/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:38+00:00"
+      },
+      {
+        "url": "https://ipayx.ai/pricing",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:42+00:00"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "app": "QuickBooks",
+    "category": "Finance and Fintech",
+    "hint": "developer.intuit.com",
+    "good_pages": [],
+    "failures": [
+      {
+        "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities/account",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:32+00:00"
+      },
+      {
+        "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:37+00:00"
+      },
+      {
+        "url": "https://developer.intuit.com",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:43+00:00"
+      },
+      {
+        "url": "https://docs.intuit.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:44+00:00"
+      },
+      {
+        "url": "https://developers.intuit.com/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:47+00:00"
+      },
+      {
+        "url": "https://developer.intuit.com/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:51+00:00"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "app": "Xero",
+    "category": "Finance and Fintech",
+    "hint": "developer.xero.com",
+    "good_pages": [
+      {
+        "url": "https://developer.xero.com",
+        "final_url": "https://developer.xero.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:39+00:00",
+        "content_hash": "6736bbe39606707d992ab9bd07847e154f1060cf523231231eb3f72797a7d3dc",
+        "text_len": 4628
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://developer.xero.com/documentation/api/accounting/overview",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:30+00:00"
+      },
+      {
+        "url": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:31+00:00"
+      },
+      {
+        "url": "https://developer.xero.com/documentation/guides/oauth2/limits/",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:34+00:00"
+      },
+      {
+        "url": "https://docs.xero.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:40+00:00"
+      },
+      {
+        "url": "https://developers.xero.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:41+00:00"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "app": "Brex",
+    "category": "Finance and Fintech",
+    "hint": "developer.brex.com",
+    "good_pages": [
+      {
+        "url": "https://developer.brex.com/docs/authentication/",
+        "final_url": "https://developer.brex.com/guides/authentication",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:34+00:00",
+        "content_hash": "790c47a893a6da5e93b60d184f9172d462d12a11368f662dd6fe3fe33cd3d19a",
+        "text_len": 2954
+      },
+      {
+        "url": "https://developer.brex.com",
+        "final_url": "https://developer.brex.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:37+00:00",
+        "content_hash": "3799feac3ad587fef252f85ddd831ff1bd968dafee149b845fcfa11fec999797",
+        "text_len": 2092
+      },
+      {
+        "url": "https://developers.brex.com/",
+        "final_url": "https://developer.brex.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:45+00:00",
+        "content_hash": "3799feac3ad587fef252f85ddd831ff1bd968dafee149b845fcfa11fec999797",
+        "text_len": 2092
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://developer.brex.com/docs/readme/",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:31+00:00"
+      },
+      {
+        "url": "https://docs.brex.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:39+00:00"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "app": "Ramp",
+    "category": "Finance and Fintech",
+    "hint": "docs.ramp.com",
+    "good_pages": [
+      {
+        "url": "https://docs.ramp.com/developer-api/v1/overview/introduction",
+        "final_url": "https://docs.ramp.com/developer-api/v1/overview/introduction",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:32+00:00",
+        "content_hash": "8577f710da043a1437b085068aac503c15afb78cf4a5ecd947d3686cf92e497a",
+        "text_len": 880
+      },
+      {
+        "url": "https://docs.ramp.com/developer-api/v1/overview/authorization",
+        "final_url": "https://docs.ramp.com/developer-api/v1/overview/authorization",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:33+00:00",
+        "content_hash": "8577f710da043a1437b085068aac503c15afb78cf4a5ecd947d3686cf92e497a",
+        "text_len": 880
+      },
+      {
+        "url": "https://docs.ramp.com",
+        "final_url": "https://docs.ramp.com",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:36+00:00",
+        "content_hash": "8577f710da043a1437b085068aac503c15afb78cf4a5ecd947d3686cf92e497a",
+        "text_len": 880
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 90,
+    "app": "PitchBook",
+    "category": "Finance and Fintech",
+    "hint": "pitchbook.com (research API)",
+    "good_pages": [],
+    "failures": [
+      {
+        "url": "https://pitchbook.com/products/direct-data/api",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:34+00:00"
+      },
+      {
+        "url": "https://developer.pitchbook.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:35+00:00"
+      },
+      {
+        "url": "https://pitchbook.com",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:39+00:00"
+      },
+      {
+        "url": "https://docs.pitchbook.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:40+00:00"
+      },
+      {
+        "url": "https://developers.pitchbook.com/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:41+00:00"
+      },
+      {
+        "url": "https://pitchbook.com/docs",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:43+00:00"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "app": "NotebookLM",
+    "category": "AI, Research and Media-native",
+    "hint": "cloud.google.com/gemini (Enterprise API)",
+    "good_pages": [
+      {
+        "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+        "final_url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:40+00:00",
+        "content_hash": "c16dc87848d556798e94d02eb781eb5866d9d1d52d311e5e17a24002a7abf069",
+        "text_len": 15438
+      },
+      {
+        "url": "https://cloud.google.com/gemini",
+        "final_url": "https://cloud.google.com/ai/gemini",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:47+00:00",
+        "content_hash": "29fe83fe7525d1078a3cdee9ee5e71b07e4f4a1864b1fc73c406ba3570805240",
+        "text_len": 44902
+      },
+      {
+        "url": "https://developers.google.com/",
+        "final_url": "https://developers.google.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:49+00:00",
+        "content_hash": "2fd5f834f20114f659b9ba28bb5b279a7f50e52cb73285ab4b31342ae27e5e13",
+        "text_len": 8387
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview",
+        "http_status": 404,
+        "reason": "http_404",
+        "fetched_at": "2026-11-26T13:23:42+00:00"
+      },
+      {
+        "url": "https://docs.google.com/",
+        "http_status": 451,
+        "reason": "disallowed_by_robots_txt",
+        "fetched_at": "2026-11-26T13:23:47+00:00"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "app": "Otter AI",
+    "category": "AI, Research and Media-native",
+    "hint": "help.otter.ai (MCP server)",
+    "good_pages": [
+      {
+        "url": "https://otter.ai/pricing",
+        "final_url": "https://otter.ai/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:45+00:00",
+        "content_hash": "e02d5c041f7ea455a646eb140c73f6bccfcaae1fdec6cdd15a32a7d67823f802",
+        "text_len": 10664
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://help.otter.ai/hc/en-us",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:38+00:00"
+      },
+      {
+        "url": "https://help.otter.ai/hc/en-us/articles/40489056718103-Otter-MCP-Server",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:40+00:00"
+      },
+      {
+        "url": "https://help.otter.ai",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:48+00:00"
+      },
+      {
+        "url": "https://docs.otter.ai/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:49+00:00"
+      },
+      {
+        "url": "https://developers.otter.ai/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:49+00:00"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "app": "Fathom",
+    "category": "AI, Research and Media-native",
+    "hint": "fathom.video",
+    "good_pages": [
+      {
+        "url": "https://developers.fathom.ai/",
+        "final_url": "https://developers.fathom.ai/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:38+00:00",
+        "content_hash": "fb809c8ddc1d2324ba36b015b0d24fbbf27f3328d7440ad94c866de762eced61",
+        "text_len": 20601
+      },
+      {
+        "url": "https://fathom.video/pricing",
+        "final_url": "https://www.fathom.ai/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:45+00:00",
+        "content_hash": "0204793fb9b176ffae2588fe2b626c61999964b19c74b29281559a2c5eb2ff85",
+        "text_len": 8933
+      },
+      {
+        "url": "https://help.fathom.video/",
+        "final_url": "https://help.fathom.video/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:47+00:00",
+        "content_hash": "0fda6fb2ac3ed6b90a61407bcaad0c225b11e786c5f1d62460682bb0dde18535",
+        "text_len": 570
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 94,
+    "app": "Consensus",
+    "category": "AI, Research and Media-native",
+    "hint": "consensus.app (OAuth requested)",
+    "good_pages": [
+      {
+        "url": "https://consensus.app/home/api/",
+        "final_url": "https://consensus.app/home/api/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:43+00:00",
+        "content_hash": "cb9a543273263513c1ee364c4c0dec2e537173336474c2f8e1b011144caa3ae5",
+        "text_len": 18655
+      },
+      {
+        "url": "https://consensus.app/pricing/",
+        "final_url": "https://consensus.app/pricing/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:45+00:00",
+        "content_hash": "cd6b716ed2a316321234d9d227f3856c12e7cfa2fb89a443d388b5bae02ffd5d",
+        "text_len": 626
+      }
+    ],
+    "failures": [
+      {
+        "url": "https://consensus.app/docs/",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:40+00:00"
+      },
+      {
+        "url": "https://consensus.app",
+        "http_status": 200,
+        "reason": "empty_or_thin_page",
+        "fetched_at": "2026-11-26T13:23:46+00:00"
+      },
+      {
+        "url": "https://docs.consensus.app/",
+        "http_status": 403,
+        "reason": "http_403",
+        "fetched_at": "2026-11-26T13:23:48+00:00"
+      },
+      {
+        "url": "https://developers.consensus.app/",
+        "http_status": null,
+        "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+        "fetched_at": "2026-11-26T13:23:49+00:00"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "app": "Reducto",
+    "category": "AI, Research and Media-native",
+    "hint": "reducto.ai (document parsing)",
+    "good_pages": [
+      {
+        "url": "https://docs.reducto.ai/overview",
+        "final_url": "https://docs.reducto.ai/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:42+00:00",
+        "content_hash": "b96da23674024d041411e13f8d8fab71de9ac9a52d6dbbcde497a7305231f5c4",
+        "text_len": 5927
+      },
+      {
+        "url": "https://docs.reducto.ai/api-reference/parse",
+        "final_url": "https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:46+00:00",
+        "content_hash": "277754a6798508e580d1f461b7e3480391468a05b376a17f198cc9f90a497dac",
+        "text_len": 26926
+      },
+      {
+        "url": "https://reducto.ai/pricing",
+        "final_url": "https://reducto.ai/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:49+00:00",
+        "content_hash": "ed0032c9550cbdf5b765cfc76d3b1f3a5806054e5af37e82ebc1e7cffeb2e1cf",
+        "text_len": 7440
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 96,
+    "app": "Devin",
+    "category": "AI, Research and Media-native",
+    "hint": "docs.devin.ai (MCP)",
+    "good_pages": [
+      {
+        "url": "https://docs.devin.ai/api-reference/overview",
+        "final_url": "https://docs.devin.ai/api-reference/overview",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:41+00:00",
+        "content_hash": "9c0903ec8492631040f35530aeec0b993eb8c43b19adaf2efd70dfdaddf9cf4e",
+        "text_len": 385070
+      },
+      {
+        "url": "https://docs.devin.ai/work-with-devin/mcp",
+        "final_url": "https://docs.devin.ai/work-with-devin/mcp",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:43+00:00",
+        "content_hash": "78af669384371ba67138b25eeeed94ff8f08bdf35b560391714d78e4c35e3686",
+        "text_len": 456394
+      },
+      {
+        "url": "https://docs.devin.ai",
+        "final_url": "https://docs.devin.ai/get-started/devin-intro",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:46+00:00",
+        "content_hash": "8515e8a3c88e011988ae2e25126eb7291a3a9456dbd317bfc3e43fa071116e07",
+        "text_len": 336927
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 97,
+    "app": "higgsfield",
+    "category": "AI, Research and Media-native",
+    "hint": "higgsfield.ai/cli (content suite)",
+    "good_pages": [
+      {
+        "url": "https://higgsfield.ai/cli",
+        "final_url": "https://higgsfield.ai/cli",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:44+00:00",
+        "content_hash": "b1322d1cf52220f9040d0a6e731e287c84af212ea2912ff3d55ab82c743c0a48",
+        "text_len": 9114
+      },
+      {
+        "url": "https://docs.higgsfield.ai/",
+        "final_url": "https://docs.higgsfield.ai/docs",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:47+00:00",
+        "content_hash": "886c5dae2f86760738f4da01bb968809ca8f5d4da883440c5823bd0249d1f3cb",
+        "text_len": 46827
+      },
+      {
+        "url": "https://higgsfield.ai/",
+        "final_url": "https://higgsfield.ai/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:48+00:00",
+        "content_hash": "54b68f2721fe958bd8e9990974a61346b211ba767fc0cfd4e8ac3f8bb32d1428",
+        "text_len": 6462
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 98,
+    "app": "Mermaid CLI",
+    "category": "AI, Research and Media-native",
+    "hint": "github.com/mermaid-js/mermaid-cli",
+    "good_pages": [
+      {
+        "url": "https://github.com/mermaid-js/mermaid-cli",
+        "final_url": "https://github.com/mermaid-js/mermaid-cli",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:44+00:00",
+        "content_hash": "851940c70939852b351a144a5d5e36a64fe8797240377dd423409a662f6eaeec",
+        "text_len": 10225
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md",
+        "final_url": "https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:46+00:00",
+        "content_hash": "1a1560bc0e5973a0987291740a47696114f3d9c6b0cb90db6370f7922443765d",
+        "text_len": 8474
+      },
+      {
+        "url": "https://docs.github.com/",
+        "final_url": "https://docs.github.com/en",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:22:54+00:00",
+        "content_hash": "876e238d1f248e19aedbb0bd2158849cba997d8e25c4fa2188fa8484e5b72fb1",
+        "text_len": 1620
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 99,
+    "app": "YouTube Transcript",
+    "category": "AI, Research and Media-native",
+    "hint": "transcriptapi.com",
+    "good_pages": [
+      {
+        "url": "https://transcriptapi.com/",
+        "final_url": "https://transcriptapi.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:44+00:00",
+        "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4",
+        "text_len": 15054
+      },
+      {
+        "url": "https://transcriptapi.com/docs",
+        "final_url": "https://transcriptapi.com/docs/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:46+00:00",
+        "content_hash": "68eb3ac6be1593e860b69a7dca66edeed8dc33bc83494d7fdaf030ec521b7c46",
+        "text_len": 1094
+      },
+      {
+        "url": "https://transcriptapi.com/pricing",
+        "final_url": "https://transcriptapi.com/#pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:47+00:00",
+        "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4",
+        "text_len": 15054
+      }
+    ],
+    "failures": []
+  },
+  {
+    "id": 100,
+    "app": "Grain",
+    "category": "AI, Research and Media-native",
+    "hint": "grain.com (meeting notes)",
+    "good_pages": [
+      {
+        "url": "https://grain.com/",
+        "final_url": "https://grain.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:45+00:00",
+        "content_hash": "17a300f48d5592fbf3226fd3750cddf80cd78e70df916c90ed9e0a7b3ccd7e45",
+        "text_len": 10709
+      },
+      {
+        "url": "https://developers.grain.com/",
+        "final_url": "https://developers.grain.com/",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:48+00:00",
+        "content_hash": "b975a47839d602ff517e95fee08269110a5295b9436d48d98ca7797abefe6759",
+        "text_len": 1521
+      },
+      {
+        "url": "https://grain.com/pricing",
+        "final_url": "https://grain.com/pricing",
+        "http_status": 200,
+        "fetched_at": "2026-11-26T13:23:49+00:00",
+        "content_hash": "0aacb1abc2f62f828797d1cd8a5dc32ec05a8448930a107786f3986529c431a3",
+        "text_len": 9886
+      }
+    ],
+    "failures": []
+  }
+]
