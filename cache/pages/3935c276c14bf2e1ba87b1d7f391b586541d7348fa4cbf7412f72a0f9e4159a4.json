@@ -1,0 +1,27 @@
+{
+  "url": "https://developer.brex.com/docs/readme/",
+  "final_url": "https://developer.brex.com/docs/readme",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:23:31 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 e378f7d9572d7f46c15741156467e0a8.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "mBdcXRvQRJcvP50Ky72DZ2vcw8sadOoZYNrpT4maAs3gMyF4wmDjjg==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Error from cloudfront",
+    "x-request-id": "cds-ef20018c-548e-45d0-873b-548c5e241245, cds-ef20018c-548e-45d0-873b-548c5e241245",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:23:31+00:00",
+  "content_hash": "4d28abd4fd45dbb59c172827f5425f0eb84a27d4deac22383fb50fe36feaa0e1",
+  "raw_len": 229927,
+  "text_len": 390,
+  "text": "Skip to content \nAPI \nGuides \nExamples \nNo-Code Options \nSupport \nChangelog \nSearch Ctrl+K \nLogin \n404 \nSomething went missing... \nThe page you were trying to reach doesn't exist or may have been moved. You can go back to the previous page, return to the homepage, or use the search bar to find what you're looking for. \nGo home \nCopyright © Brex LLC 2019–2026. All rights reserved. \nAsk AI",
+  "error": "http_404",
+  "robots_allowed": true
+}

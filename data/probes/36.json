@@ -1,0 +1,33 @@
+{
+  "app_id": 36,
+  "app": "Klaviyo",
+  "probed_at": "2026-11-26T13:27:09+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developers.klaviyo.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": true
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developers.klaviyo.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developers.klaviyo.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://a.klaviyo.com/api/accounts/",
+    "final_url": "https://a.klaviyo.com/api/accounts/",
+    "http_status": 401,
+    "www_authenticate": "Bearer, Klaviyo-API-Key",
+    "content_type": "application/vnd.api+json",
+    "probed_at": "2026-11-26T13:27:09+00:00"
+  },
+  "github_mcp_repos": []
+}

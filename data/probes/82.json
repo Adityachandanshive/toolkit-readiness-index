@@ -1,0 +1,43 @@
+{
+  "app_id": 82,
+  "app": "Plaid",
+  "probed_at": "2026-11-26T13:27:40+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://plaid.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://plaid.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://plaid.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://plaid.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://plaid.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://sandbox.plaid.com/institutions/get",
+    "final_url": "https://sandbox.plaid.com/institutions/get",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:27:40+00:00"
+  },
+  "github_mcp_repos": []
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.dataforseo.com/.well-known/openid-configuration",
+  "final_url": "https://docs.dataforseo.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:27:20 GMT",
+    "content-type": "text/html",
+    "content-length": "146",
+    "connection": "keep-alive"
+  },
+  "fetched_at": "2026-11-26T13:27:19+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

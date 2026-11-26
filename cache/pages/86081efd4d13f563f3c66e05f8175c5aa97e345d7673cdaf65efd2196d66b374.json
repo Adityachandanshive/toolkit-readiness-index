@@ -1,0 +1,33 @@
+{
+  "url": "https://developers.squarespace.com/robots.txt",
+  "final_url": "https://developers.squarespace.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:22 GMT",
+    "content-type": "text/plain",
+    "content-length": "22",
+    "connection": "keep-alive",
+    "accept-ranges": "bytes",
+    "server": "cloudflare",
+    "last-modified": "Tue, 24 Nov 2026 19:53:59 GMT",
+    "cache-control": "public, max-age=0, s-maxage=60, must-revalidate",
+    "zuplo-build": "be5ab419-766e-4aa7-bc6d-f1686a7a96da",
+    "etag": "\"f77c87f977e0fcce05a6df46c885a129\"",
+    "zuplo-trace": "kFlJFaKxl8UE5-YB8KxC-1PEF7oj-EAHhTxw7DbYpFKSOWD_fCCNSQ==",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "zuplo-cache": "Miss from origin",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a60933983ebc7143-BOM"
+  },
+  "fetched_at": "2026-11-26T13:22:22+00:00",
+  "content_hash": "44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a",
+  "raw_len": 22,
+  "text_len": 22,
+  "text": "User-agent: *\nAllow: /",
+  "error": null,
+  "robots_allowed": true
+}

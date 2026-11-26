@@ -1,0 +1,137 @@
+{
+  "id": 80,
+  "app": "Harvest",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+  "category": "Productivity and Project Management",
+  "one_line": "Harvest provides a broad V2 REST API using Personal Access Tokens (Bearer) and OAuth2, with plan limits and webhooks unverified.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Plan/pricing requirements, rate limits, webhooks, and sandbox availability are not stated in fetched excerpts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in the fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "harvest",
+    "source": "https://docs.composio.dev/toolkits/harvest",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://help.getharvest.com/api-v2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:18+00:00",
+      "quoted_snippet": "Welcome to the Harvest API v2 Help Center",
+      "content_hash": "fc42d76f6fb970044de177e4cd42e83aaea1088dd0fad7102f722ab4b6c0579e"
+    },
+    {
+      "url": "https://help.getharvest.com/api-v2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:18+00:00",
+      "quoted_snippet": "This is the current API V2 documentation.",
+      "content_hash": "fc42d76f6fb970044de177e4cd42e83aaea1088dd0fad7102f722ab4b6c0579e"
+    },
+    {
+      "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "The V2 API requires an access token to authenticate requests.",
+      "content_hash": "31f57b6afa6750070ebdbcef2820e49233b95289a22d5d0eb2a25ccd09c78ba0"
+    },
+    {
+      "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "A Personal Access Token which is tied directly to you and is the quickest way to start playing around with the API.",
+      "content_hash": "31f57b6afa6750070ebdbcef2820e49233b95289a22d5d0eb2a25ccd09c78ba0"
+    },
+    {
+      "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "Implementing a full OAuth2 Authentication flow which allows other people to use your Harvest integrations.",
+      "content_hash": "31f57b6afa6750070ebdbcef2820e49233b95289a22d5d0eb2a25ccd09c78ba0"
+    },
+    {
+      "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "We use the Authorization Code flow for server-side authorization.",
+      "content_hash": "31f57b6afa6750070ebdbcef2820e49233b95289a22d5d0eb2a25ccd09c78ba0"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://harvestapp.com",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:27+00:00"
+    },
+    {
+      "url": "https://docs.harvestapp.com/",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:28+00:00"
+    },
+    {
+      "url": "https://developers.harvestapp.com/",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:31+00:00"
+    },
+    {
+      "url": "https://developer.harvestapp.com/",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:32+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Self-serve plan/pricing eligibility, rate limits, webhooks support, and sandbox availability are not stated in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 52,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 12,
+    "total": 52
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Plan/pricing requirements, rate limits, webhooks, and sandbox availability are not stated in fetched text.",
+    "confidence": 0.63
+  },
+  "pass2_notes": "Pass 1 confirmed; Stage 3 unauthenticated probe to /v2/users/me returned 404 (docs specify Harvest-Account-Id and User-Agent headers)."
+}

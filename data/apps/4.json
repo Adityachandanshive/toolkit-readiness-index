@@ -1,0 +1,114 @@
+{
+  "id": 4,
+  "app": "Attio",
+  "hint": "attio.com",
+  "category": "CRM and Sales",
+  "one_line": "Free plan and 14-day Pro trial with broad REST API, OAuth2/API key/Basic/Bearer auth, webhooks, and official Attio MCP server.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "basic",
+    "bearer_token"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Attio MCP (community: kesslerio/attio-mcp-server)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Unpublished OAuth apps are limited to 25 workspaces; numeric rate limits not shown in excerpt (SQL access via API/MCP is gated on lower tiers).",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits guide exists in docs TOC; numeric limits not in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "attio",
+    "source": "https://docs.composio.dev/toolkits/attio",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.92,
+  "evidence": [
+    {
+      "url": "https://docs.attio.com/rest-api/guides/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:15+00:00",
+      "quoted_snippet": "Attio implements the standard OAuth 2.0 specification",
+      "content_hash": "2398fe12ea2faf515d4282c936145d99d190a23e72009d40561eff2eceaa0e54"
+    },
+    {
+      "url": "https://docs.attio.com/rest-api/guides/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:15+00:00",
+      "quoted_snippet": "We also support HTTP Basic Authentication , where the username is the token",
+      "content_hash": "2398fe12ea2faf515d4282c936145d99d190a23e72009d40561eff2eceaa0e54"
+    },
+    {
+      "url": "https://docs.attio.com/rest-api/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:10+00:00",
+      "quoted_snippet": "Attio provides a public REST API which exchanges JSON over HTTPS.",
+      "content_hash": "47f5f6e394d969673fe8e7e5c9cf1594a7b3d578cc09d13417eb0608078b5cab"
+    },
+    {
+      "url": "https://attio.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:23+00:00",
+      "quoted_snippet": "Start for free with plans for every stage of growth",
+      "content_hash": "d49906437745b0ff81ea47903341a466d0d595b7bf8c0b5bc1adf6ff2baa062a"
+    },
+    {
+      "url": "https://attio.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:23+00:00",
+      "quoted_snippet": "API and webhooks MCP server App SDK",
+      "content_hash": "d49906437745b0ff81ea47903341a466d0d595b7bf8c0b5bc1adf6ff2baa062a"
+    },
+    {
+      "url": "https://attio.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:23+00:00",
+      "quoted_snippet": "Start for free with plans for every stage of growth, whether startup or enterprise.",
+      "content_hash": "d49906437745b0ff81ea47903341a466d0d595b7bf8c0b5bc1adf6ff2baa062a"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Attio MCP (listed in docs and pricing)",
+    "buildability": "ready_now",
+    "main_blocker": "Unpublished OAuth apps are limited to 25 workspaces; numeric rate limits not shown in excerpt.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Added 'basic' and 'bearer_token' to auth_methods based on authentication guide excerpt, and prefixed existing_mcp with 'official:'. Stage 3 probe to /v2/objects returned 401 JSON.; Pass 1 missed HTTP Basic authentication and Bearer header usage documented in https://docs.attio.com/rest-api/guides/authentication.; Pass 1 omitted the required 'official:' prefix on existing_mcp."
+}

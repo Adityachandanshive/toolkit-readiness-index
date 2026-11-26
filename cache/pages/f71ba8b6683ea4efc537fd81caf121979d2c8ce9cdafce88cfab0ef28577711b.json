@@ -1,0 +1,31 @@
+{
+  "url": "https://www.ecwid.com/robots.txt",
+  "final_url": "https://www.ecwid.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=UTF-8",
+  "headers": {
+    "content-type": "text/plain; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:22:34 GMT",
+    "strict-transport-security": "max-age=2628000, max-age=15724800",
+    "content-encoding": "gzip",
+    "x-frame-options": "SAMEORIGIN",
+    "set-cookie": "hash=0; expires=Wed, 24 Feb 2027 13:22:34 GMT; Max-Age=7776000; path=/; domain=.ecwid.com, =;Domain=ecwid.com, userCountryCode=IN;Domain=ecwid.com;SameSite=None;Secure, userCountryRegionCode=MH;Domain=ecwid.com;SameSite=None;Secure",
+    "x-w3tc-cdn": "cf",
+    "link": "<https://www.ecwid.com/wp-json/>; rel=\"https://api.w.org/\"",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 c1a50678c80d9d0a7ec4bc908d3a82e4.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P6",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-amz-cf-id": "UgKdtplA92PznSG7F-TYTmruMqlpgb3ywU4PpnCbOw2Q54m6rk3uZQ=="
+  },
+  "fetched_at": "2026-11-26T13:22:34+00:00",
+  "content_hash": "4f590d1a4c412add551fc2f762aed292a4d117cbef1601a4bfce663f43928a39",
+  "raw_len": 616,
+  "text_len": 616,
+  "text": "User-agent: *\r\nAllow: /wp-admin/admin-ajax.php\r\nDisallow: /wp-content/plugins/\r\nDisallow: /readme.html\r\nDisallow: /wp-content/cache/\r\nDisallow: /search/\r\nDisallow: /playground/\r\nDisallow: /wp-admin/\r\nDisallow: /tracking-test*\r\nDisallow: /welcome-back*\r\nDisallow: /cloverwelcome-getstarted*\r\nDisallow: /apps/featured/kliken-marketing*\r\nDisallow: /*/apps/featured/kliken-marketing*\r\n\r\nUser-agent: 008\r\nDisallow: /\r\n\r\nUser-agent: Googlebot\r\nAllow: /\r\n\r\nUser-agent: AdsBot-Google\r\nAllow: /\r\n\r\nUser-agent: Googlebot-Image\r\nAllow: /\r\n\r\nSitemap: https://www.ecwid.com/sitemap.xml\r\nSitemap: https://www.ecwid.com/sitemap.rss",
+  "error": null,
+  "robots_allowed": true
+}

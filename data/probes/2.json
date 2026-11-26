@@ -1,0 +1,43 @@
+{
+  "app_id": 2,
+  "app": "HubSpot",
+  "probed_at": "2026-11-26T13:27:00+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developers.hubspot.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.hubspot.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.hubspot.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developers.hubspot.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developers.hubspot.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.hubapi.com/crm/v3/objects/contacts",
+    "final_url": "https://api.hubapi.com/crm/v3/objects/contacts",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json;charset=utf-8",
+    "probed_at": "2026-11-26T13:27:00+00:00"
+  },
+  "github_mcp_repos": []
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://help.fathom.video/",
+  "final_url": "https://help.fathom.video/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "connection": "keep-alive",
+    "content-length": "102097",
+    "content-type": "text/html",
+    "etag": "\"a74903b1619cfe45c38ab3eb2d6c979b\"",
+    "vary": "Accept-Language",
+    "accept-ranges": "bytes",
+    "date": "Thu, 26 Nov 2026 00:25:50 GMT",
+    "age": "46678",
+    "last-modified": "Wed, 25 Nov 2026 21:24:20 GMT",
+    "cache-control": "no-cache, must-revalidate",
+    "x-served-by": "cache-bom-vanm7210048-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:47+00:00",
+  "content_hash": "0fda6fb2ac3ed6b90a61407bcaad0c225b11e786c5f1d62460682bb0dde18535",
+  "raw_len": 102097,
+  "text_len": 570,
+  "text": "Help Center Help Center \nSecurity & Compliance \nContact Support \nWelcome! We're here to help. \nResults \nNo results found \nMore results \nWe use cookies to analyze website traffic and help improve our visitor experience. Privacy Policy \nReject \nAccept \nProduct Updates \n2 articles \nGetting Started \n16 articles \nSettings \n14 articles \nUsing Fathom on a Call \n2 articles \nUsing Fathom After a Call \n14 articles \nIntegrations \n10 articles \nTeams Pricing Plans \n30 articles \nFAQs \n32 articles \nTroubleshooting \n11 articles \nCookie preferences \nTerms of Service Privacy Policy",
+  "error": null,
+  "robots_allowed": true
+}

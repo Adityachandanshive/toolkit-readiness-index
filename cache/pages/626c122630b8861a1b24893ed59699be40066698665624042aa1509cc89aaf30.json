@@ -1,0 +1,32 @@
+{
+  "url": "https://developer.adobe.com/commerce",
+  "final_url": "https://developer.adobe.com/commerce/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "connection": "keep-alive",
+    "content-length": "2766",
+    "content-type": "text/html; charset=utf-8",
+    "last-modified": "Wed, 25 Nov 2026 16:56:32 GMT",
+    "content-encoding": "gzip",
+    "via": "1.1 varnish, 1.1 varnish, 1.1 varnish, 1.1 varnish",
+    "cache-control": "max-age=7200, must-revalidate",
+    "iob": "h",
+    "accept-ranges": "bytes",
+    "age": "14604",
+    "date": "Thu, 26 Nov 2026 13:22:28 GMT",
+    "x-served-by": "cache-iad-kcgs7200145-IAD, cache-iad-kcgs7200145-IAD, cache-bom-vanm7210088-BOM, cache-bom-vanm7210098-BOM",
+    "x-cache": "MISS, HIT, MISS, HIT",
+    "x-cache-hits": "0, 13, 0, 0",
+    "x-timer": "S1795699348.170788,VS0,VE1",
+    "vary": "Accept-Encoding,X-Forwarded-Host",
+    "strict-transport-security": "max-age=31557600"
+  },
+  "fetched_at": "2026-11-26T13:22:27+00:00",
+  "content_hash": "092129601a0853b21823f651151541d75ea80b1ebecbbcef9013b800800f146d",
+  "raw_len": 16687,
+  "text_len": 1664,
+  "text": ":experiencecloud: \nBuild your commerce vision \nAdobe provides developers with software, tools, and services to customize and extend Adobe Commerce to support multichannel, global commerce for B2B and B2C, and integrate with backend systems. \nTake a product tour \nGet Developer Docs \nGet Merchant Docs \nGet Operations Docs \nMeet the newest Adobe Commerce offerings \nLearn how Adobe Commerce as a Cloud Service and Adobe Commerce Optimizer can help you deliver high-impact shopping experiences and reduce operational costs. \nCommerce as a Cloud Service \nCommerce Optimizer \nLearn about the new AI developer tools \nUse the AI developer tools to create new Adobe Developer App Builder applications or convert existing extensions to applications. \nLearn more \nEvent-driven integrations \nBuild a personalized commerce powerhouse by adding Adobe Experience Cloud products to Adobe Commerce. \nCustomizable storefronts \nOur new Edge Delivery Services, Commerce dropins, and Content blocks are now combined to create the fastest shops on the web. \nAPI-first Commerce \nMake innovation a constant with a secure, scalable, and extensible commerce platform. \nDeveloper playground \nAn API playground for hands-on learning \nView code samples \nExtensibility use cases for Adobe Commerce \nAccess on-demand training \nTraining to take your career to the next level \nGet Developer Certification \nGrow your skills and get hired by partners \nWhat's new with Adobe Commerce \nSee the latest new features and innovations \nGet started integrating your systems with Adobe Commerce \nAccelerate Adobe Commerce integrations with enterprise systems using the integration starter kit. \nGet started",
+  "error": null,
+  "robots_allowed": true
+}

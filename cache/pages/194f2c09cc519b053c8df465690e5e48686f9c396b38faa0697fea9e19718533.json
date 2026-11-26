@@ -1,0 +1,32 @@
+{
+  "url": "https://developers.binance.com/swagger.json",
+  "final_url": "https://developers.binance.com/swagger.json",
+  "http_status": 404,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "0",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:27:35 GMT",
+    "strict-transport-security": "max-age=31536000; includeSubdomains",
+    "k8scluster": "master",
+    "x-envoy-upstream-service-time": "0",
+    "x-gateway": "traefik",
+    "x-trace-id": "7198cdc14ef14007b79adf7f03d3f953",
+    "x-traefik-duration": "1.00",
+    "x-frame-options": "SAMEORIGIN",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "origin-when-cross-origin",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 f2ed20ce8c15acb95905bec6b556d148.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P11",
+    "x-amz-cf-id": "KUOx81wYFBO7xE7uyPg9aYsuXhcCnbPn7fpxfgJJxEegvQKdpGjpPw=="
+  },
+  "fetched_at": "2026-11-26T13:27:34+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

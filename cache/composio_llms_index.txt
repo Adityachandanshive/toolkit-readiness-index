@@ -1,0 +1,498 @@
+# Composio Documentation
+
+> Composio powers 1,500+ apps, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
+
+For a shorter routing map, start at [llms.txt](https://docs.composio.dev/llms.txt).
+
+## Get Started
+
+- [Build and operate AI agents](https://docs.composio.dev/docs.md): Give your agents tools, managed authentication, and secure execution. Get started with the SDK, CLI, or MCP.
+- [Quickstart](https://docs.composio.dev/docs/quickstart.md): Build an agent that discovers and runs Composio tools
+- [Agent plugins](https://docs.composio.dev/docs/agent-plugins.md): Install Composio for Codex or Claude Code
+- [Build with the Composio skill](https://docs.composio.dev/docs/using-composio-skill.md): Let your coding agent add, configure, or troubleshoot Composio in an existing project
+- [Composio CLI](https://docs.composio.dev/docs/cli.md): Use the Composio CLI from Codex, Claude Code, or your terminal for agent workflows and development.
+- [Composio Connect](https://docs.composio.dev/docs/composio-connect.md): Connect Composio to an existing MCP client without using the SDK
+
+### SDKs and frameworks
+
+- [SDKs and frameworks](https://docs.composio.dev/docs/providers.md): Composio works with any AI framework. Pick your preferred SDK to get started.
+- [Anthropic](https://docs.composio.dev/docs/providers/anthropic.md): Build an agent with Claude and enable it to use 1,500+ apps with Composio.
+- [OpenAI](https://docs.composio.dev/docs/providers/openai.md): Build an agent with OpenAI and enable it to use 1,500+ apps with Composio.
+- [Vercel AI SDK](https://docs.composio.dev/docs/providers/vercel.md): Build an agent with Vercel AI SDK and enable it to use 1,500+ apps with Composio.
+- [Pi](https://docs.composio.dev/docs/providers/pi.md): Use Composio tools inside Pi coding-agent sessions.
+- [Eve](https://docs.composio.dev/docs/providers/eve.md): Use Composio tools inside eve agents.
+- [Google](https://docs.composio.dev/docs/providers/google.md): Build an agent with Gemini or Google ADK and enable it to use 1,500+ apps with Composio.
+- [TypeSafe](https://docs.composio.dev/docs/providers/typesafe.md): Choose Composio tools with TypeSafe's Jev model, complete missing arguments, and execute the resulting decision.
+- [LangChain](https://docs.composio.dev/docs/providers/langchain.md): Build an agent with LangChain or LangGraph and enable it to use 1,500+ apps with Composio.
+- [AutoGen](https://docs.composio.dev/docs/providers/autogen.md): Build an agent with AutoGen and enable it to use 1,500+ apps with Composio.
+- [CrewAI](https://docs.composio.dev/docs/providers/crewai.md): Build an agent with CrewAI and enable it to use 1,500+ apps with Composio.
+- [LlamaIndex](https://docs.composio.dev/docs/providers/llamaindex.md): Build an agent with LlamaIndex and enable it to use 1,500+ apps with Composio.
+- [Mastra](https://docs.composio.dev/docs/providers/mastra.md): Build an agent with Mastra and enable it to use 1,500+ apps with Composio.
+
+#### Custom providers
+
+- [Custom Providers](https://docs.composio.dev/docs/providers/custom-providers.md): Build an agent with any framework and enable it to use 1,500+ apps with Composio.
+- [TypeScript Custom Provider](https://docs.composio.dev/docs/providers/custom-providers/typescript.md): Build an agent with any TypeScript framework and enable it to use 1,500+ apps with Composio.
+- [Python Custom Provider](https://docs.composio.dev/docs/providers/custom-providers/python.md): Build an agent with any Python framework and enable it to use 1,500+ apps with Composio.
+
+### Agent setup
+
+- [Overview](https://docs.composio.dev/docs/agent-setup.md): Set up your coding agent to build with Composio Platform
+- [Authenticate an unattended agent](https://docs.composio.dev/docs/agent-setup/unattended-authentication.md): Obtain a Composio API key without a browser, configure your application, and verify a live tool call.
+- [Clients](https://docs.composio.dev/docs/agent-setup/clients.md): Install the Composio Agent Skill in popular coding agents
+
+## Core concepts
+
+- [Instant Tools](https://docs.composio.dev/docs/instant-tools.md): Give your agent supported tools without asking every user to connect a provider account
+- [Toolkits](https://docs.composio.dev/docs/toolkits.md): How toolkits group app tools, and how your agent discovers, authenticates, and uses them in a session
+- [Triggers](https://docs.composio.dev/docs/triggers.md): React to events in connected apps. Composio delivers them to your app as structured payloads.
+- [Skills](https://docs.composio.dev/docs/skills.md): Execution playbooks Composio derives from real usage, returned to your agent by session search so it spends fewer tokens and fewer retries getting a task right
+
+### Sessions
+
+- [Sessions overview](https://docs.composio.dev/docs/sessions.md): Understand sessions and find the guide for creating, configuring, and using them
+- [Create and reuse](https://docs.composio.dev/docs/sessions/create-and-reuse.md): Create, resume, or delete a session for your user
+- [Restrict tool access](https://docs.composio.dev/docs/sessions/tool-access.md): Enable toolkits, filter tools and tags, and require approval
+- [Saved session policies](https://docs.composio.dev/docs/sessions/saved-session-policies.md): Start or update sessions from a saved, named access policy you build in the Composio Dashboard
+- [Load tools](https://docs.composio.dev/docs/sessions/loading-tools.md): Choose meta tools, preload specific tools, or use the direct tools preset
+- [Select connections](https://docs.composio.dev/docs/sessions/connections.md): Choose auth configs and connected accounts for a session
+- [Set sandbox options](https://docs.composio.dev/docs/sessions/sandbox-settings.md): Disable the sandbox or choose its compute tier for a session
+- [Update a session](https://docs.composio.dev/docs/sessions/updating-sessions.md): Read and patch session configuration, resolve conflicts, and inspect history
+- [Execute session tools](https://docs.composio.dev/docs/sessions/executing-tools.md): Run tools through a session and handle results and requests for user input
+
+### Hooks
+
+- [Overview](https://docs.composio.dev/docs/hooks.md): Control your agent's tool calls before a tool runs and after it returns
+- [Custom prompt checks](https://docs.composio.dev/docs/hooks/custom-prompt-checks.md): Block tool calls and tool results that match a condition you write in natural language
+- [Prompt injection detection](https://docs.composio.dev/docs/hooks/prompt-injection-detection.md): Block prompt injection in tool results before it reaches your agent
+- [Webhooks](https://docs.composio.dev/docs/hooks/webhooks.md): Allow, block, or modify your agent's tool calls from an endpoint you host
+
+### Apps and toolkits
+
+- [Apps vs toolkits](https://docs.composio.dev/docs/apps-and-toolkits.md): What a toolkit is, how an App groups the toolkits that exist for one product, and why sibling toolkits never share a connection
+- [What are Provider MCPs](https://docs.composio.dev/docs/apps-and-toolkits/provider-mcps.md): How Provider MCP toolkits use a product's hosted MCP server, with separate tool slugs and authentication
+- [Composio Built vs Provider MCPs](https://docs.composio.dev/docs/apps-and-toolkits/composio-built-vs-provider-mcp.md): Which toolkit to use when a product ships more than one, such as notion or notion_mcp, decided from auth, triggers, and tool coverage
+
+### Authentication
+
+- [Authentication](https://docs.composio.dev/docs/authentication.md): How Composio connects each user's accounts, where their credentials live, and how your app and model act on them without receiving OAuth tokens
+- [Managed authentication for your own tools](https://docs.composio.dev/docs/authentication/managed-auth-for-custom-tools.md): Connect each user's accounts and call provider APIs from your own tools without handling OAuth tokens
+- [Manual auth management](https://docs.composio.dev/docs/authentication/manually-authenticating.md): Authenticate and manage user connections to toolkits outside of chat
+- [Managing multiple connected accounts](https://docs.composio.dev/docs/authentication/managing-multiple-connected-accounts.md): Handle users with multiple accounts for the same toolkit using multi-account mode and aliases
+- [When a session can't find a connected account](https://docs.composio.dev/docs/authentication/session-cant-find-account.md): Diagnose user ID, status, and auth config mismatches, then reconnect the account under the right user
+- [Importing existing connections](https://docs.composio.dev/docs/authentication/importing-existing-connections.md): Pass existing API keys, bearer tokens, or other credentials into Composio so your users don't need to re-authenticate
+- [Programmatic auth configs](https://docs.composio.dev/docs/authentication/programmatic-auth-configs.md): Create auth configs in code and pass them to a session
+- [Controlling scopes](https://docs.composio.dev/docs/authentication/controlling-scopes.md): Override the default OAuth scopes Composio requests for a toolkit
+- [White-labeling authentication](https://docs.composio.dev/docs/authentication/white-labeling-authentication.md): Brand hosted Connect Link or build your own connection UI with custom OAuth apps and explicit callback-domain limits
+
+## Governance
+
+- [Per-action permissions](https://docs.composio.dev/docs/governance/action-permissions.md): Restrict which tools an agent can run in each session, and see where Composio enforces that policy
+- [Tool hints](https://docs.composio.dev/docs/governance/tool-hints.md): How Composio classifies each tool by the action it takes, and how sessions use those hints
+- [Approvals](https://docs.composio.dev/docs/governance/approvals.md): Ask the user before your agent runs the tools you choose
+- [Firewall](https://docs.composio.dev/docs/firewall.md): Block tool calls and tool results you don't want your agent to act on
+
+## Guides
+
+- [Design a consumer agent with Composio](https://docs.composio.dev/docs/consumer-agents.md): Structure users, projects, sessions, and authentication for a consumer agent
+- [Design a B2B agent with Composio](https://docs.composio.dev/docs/b2b-agents.md): Structure tenants, members, projects, sessions, and connections for a B2B agent
+- [Move from prototype to production](https://docs.composio.dev/docs/production-readiness.md): Review the identity, environment, authentication, security, and reliability decisions required for production
+- [Using sessions via MCP](https://docs.composio.dev/docs/sessions-via-mcp.md): Build an application that exposes a Composio session to an MCP-compatible client
+
+### Sandboxes
+
+- [Remote sandbox](https://docs.composio.dev/docs/sandbox/remote.md): A persistent Python sandbox where your agent writes code, calls tools programmatically, and processes data
+- [Local sandbox](https://docs.composio.dev/docs/sandbox/local.md): Run Composio tools in a sandbox you own (your filesystem, your shell, your security boundary), while Composio keeps managed auth and tool discovery.
+
+### Extend sessions
+
+- [Proxy execute](https://docs.composio.dev/docs/extending-sessions/proxy-execute.md): Call any API endpoint on a toolkit from a session and let Composio inject the authenticated credentials for you
+- [Local Tools and Toolkits](https://docs.composio.dev/docs/extending-sessions/local-tools-and-toolkits.md): Define local tools that run in-process alongside remote Composio tools
+- [Shared connections](https://docs.composio.dev/docs/extending-sessions/shared-connections.md): Make a connected account usable by multiple users with a per-user access control list
+- [Custom MCP](https://docs.composio.dev/docs/extending-sessions/custom-mcp.md): Use tools from a remote MCP server in Composio sessions
+
+### Set up triggers
+
+- [Creating triggers](https://docs.composio.dev/docs/setting-up-triggers/creating-triggers.md): Activate a trigger for a user so events start flowing
+- [Receiving events](https://docs.composio.dev/docs/setting-up-triggers/subscribing-to-events.md): Get trigger events locally with an SDK subscription or in production over your webhook URL
+- [Managing triggers](https://docs.composio.dev/docs/setting-up-triggers/managing-triggers.md): List, enable, disable, and delete trigger instances
+- [Custom OAuth webhooks](https://docs.composio.dev/docs/setting-up-triggers/custom-oauth-webhooks.md): Register Composio's ingress URL when you bring your own OAuth app
+- [Troubleshooting triggers](https://docs.composio.dev/docs/setting-up-triggers/troubleshooting.md): Find where events stop between your provider, Composio, and your webhook handler
+
+### Production readiness
+
+- [Managed vs custom auth](https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app.md): Decide when to use Composio managed authentication and how to configure your own credentials
+- [/reference/rate-limits](https://docs.composio.dev/reference/rate-limits.md)
+- [Avoid and recover from rate limits](https://docs.composio.dev/docs/poc-to-prod/avoid-rate-limits.md): Tell Composio limits from provider quotas, retry with backoff, and shape tool traffic so you hit fewer limits
+- [Stream logs to a SIEM](https://docs.composio.dev/docs/poc-to-prod/stream-logs-to-a-siem.md): Pull Composio tool execution logs into your SIEM or observability platform with a scheduled collector.
+
+### Deployment options
+
+- [Deployment options](https://docs.composio.dev/docs/deployment.md): Where Composio runs, who operates it, and where your credentials are stored, compared for Composio Cloud and BYOC.
+- [Bring your own cloud (BYOC)](https://docs.composio.dev/docs/deployment/byoc.md): Run Composio in your own AWS, Google Cloud, or Azure account. Composio operates the deployment, tool calls and credentials stay in your account, and your team approves every release and support session.
+- [Architecture](https://docs.composio.dev/docs/deployment/byoc-architecture.md): The reference architecture for Composio BYOC on AWS, with its services, network, private connectivity, and outbound traffic, and what to prepare before you install. Composio also deploys BYOC on Google Cloud and Azure.
+
+## Security and Compliance
+
+- [Security overview](https://docs.composio.dev/docs/security/overview.md): Start a security and compliance review of Composio with links to data handling, credential architecture, controls, and review evidence.
+- [Compliance, Data Retention, and Model Training](https://docs.composio.dev/docs/security/vendor-security-review.md): Public guidance for data retention, model training, compliance, and enterprise security reviews.
+- [Token custody and credential isolation](https://docs.composio.dev/docs/security/token-custody.md): How Composio protects provider credentials, scopes session account selection, uses credentials during execution, and how your backend authorizes direct calls.
+- [Data retention and handling](https://docs.composio.dev/docs/security/data-retention.md): The standard retention policy for every plan. What Composio stores from tool calls, how long logs and files are retained, and where your data flows.
+- [Zero Data Retention](https://docs.composio.dev/docs/security/zero-data-retention.md): What Zero Data Retention covers, what Composio still stores, what it does not cover, and how organization admins turn it on.
+- [Audit logs](https://docs.composio.dev/docs/security/audit-logs.md): See who changed your organization's members, projects, API keys, webhook subscriptions, and session configs, and when.
+- [Outbound IP addresses](https://docs.composio.dev/docs/security/outbound-ips.md): The IP addresses Composio uses to reach connected services, for apps and integrations that only accept requests from trusted IPs.
+
+## Migration
+
+### Migration guides
+
+- [Migration guides](https://docs.composio.dev/docs/migration-guide.md): Guides for migrating to newer versions of Composio
+- [Migrate from No Auth to Instant](https://docs.composio.dev/docs/migration-guide/no-auth-to-instant.md): Move shared-access workflows to Instant with your existing agents and Sessions
+- [Move to your own OAuth app](https://docs.composio.dev/docs/migration-guide/managed-to-own-app.md): Register your own OAuth app, route new connections to it, reconnect existing users, and recreate their triggers
+- [Move Slack to the Standard managed app](https://docs.composio.dev/docs/migration-guide/slack-legacy-to-standard.md): Create a Slack auth config on the Standard managed app, reconnect existing users, and recreate their triggers
+- [Migrating from Direct Tools to Sessions](https://docs.composio.dev/docs/migration-guide/direct-to-sessions.md): Move from direct tool execution to the sessions paradigm
+- [Migrating from MCP servers to Sessions](https://docs.composio.dev/docs/migration-guide/mcp-servers-to-sessions.md): Move from per-toolkit MCP server configs to the sessions paradigm
+- [Migrating from Experimental Tool Router](https://docs.composio.dev/docs/migration-guide/tool-router-beta.md): Migrate from the experimental tool router to Composio sessions
+- [Toolkit versioning migration](https://docs.composio.dev/docs/migration-guide/toolkit-versioning.md): Migrate to the new toolkit versioning system
+- [Our next generation SDKs](https://docs.composio.dev/docs/migration-guide/new-sdk.md): Learn more about Composio's next generation SDKs and how to migrate
+
+## Examples
+
+- [Run a Composio agent on Cloudflare Workers](https://docs.composio.dev/examples/cloudflare-workers.md): Deploy an authenticated TypeScript endpoint that reads Hacker News with Composio and OpenAI.
+- [Analyze a CSV and download a report](https://docs.composio.dev/examples/csv-report-agent.md): Upload sales data to a session sandbox, ask an agent to calculate totals, and download its report.
+- [Combine your own tools with Composio](https://docs.composio.dev/examples/custom-tools.md): Enrich a public Hacker News profile with an internal research note using remote and local tools in one agent.
+- [Run an agent when an email arrives](https://docs.composio.dev/examples/email-triggered-agent.md): Verify Gmail trigger webhooks, route them to the connected user, and run an agent that summarizes each event.
+- [Build a Slack bot that can do work with you and your team](https://docs.composio.dev/examples/general-agent-with-pi.md): Build a general-purpose agent with Pi and Composio, then drop it into Slack so a whole team can use it. Triggers, per-user sessions, a shared workspace connection, redirected auth links, and raw API access.
+- [Integrate Composio into an existing harness](https://docs.composio.dev/examples/harness-integration.md): You already have a planner and tool search. This wires Composio in underneath them: list toolkits, connect the ones a user picks, load raw schemas into your own index, and execute by slug. Four calls your code makes, with no agent inside your agent.
+- [iMessage local toolkit with eve](https://docs.composio.dev/examples/imessage-agent.md): Walk through an agent that texts on your behalf from your own Mac. A Composio local toolkit wraps iMessage in-process, and the eve provider puts it on the same session as the whole Composio catalog.
+- [Examples](https://docs.composio.dev/examples.md): End-to-end guides that build real agents with Composio.
+- [Review pull requests in a sandbox you own](https://docs.composio.dev/examples/local-sandbox-pr-reviewer.md): Composio usually runs your tools for you. A local sandbox is for when you need to run them yourself, on your filesystem, in your shell, inside your security boundary. Build a GitHub PR reviewer that runs checks in a sandbox you own and posts one grounded comment.
+- [Use multiple accounts in one agent](https://docs.composio.dev/examples/multiple-accounts.md): Connect work and personal Gmail accounts, label them with aliases, and make account selection explicit.
+- [Build a Python research agent with MCP](https://docs.composio.dev/examples/python-mcp-agents.md): Read a public Hacker News profile with CrewAI or LangChain through a Composio session's MCP endpoint.
+- [Restrict Gmail connections to an email domain](https://docs.composio.dev/examples/restrict-gmail-domain.md): Check the connected Gmail address before giving an agent access, and disable connections outside your allowed domain.
+- [TypeScript and Python SDK examples](https://docs.composio.dev/examples/sdk-examples.md): Find runnable Composio examples by task, with links to source code and the relevant guide.
+- [Daily standup bot](https://docs.composio.dev/examples/standup-slackbot.md): A Slack bot that writes each teammate's standup from their own connected tools. Build your own white-labelled bot, give it native Slack interactions with Composio's proxy, and let a tool-router agent write the draft.
+- [Choose and run tools with TypeSafe](https://docs.composio.dev/examples/typesafe-tool-selection.md): Use Jev to select a Hacker News tool, complete a partial call with a known username, and execute it through Composio.
+
+## Knowledge Base
+
+- https://docs.composio.dev/kb
+- https://docs.composio.dev/kb/search
+- https://docs.composio.dev/kb/topic/authentication-and-connected-accounts
+- https://docs.composio.dev/kb/topic/tools-actions-and-execution
+- https://docs.composio.dev/kb/topic/triggers-and-workflows
+- https://docs.composio.dev/kb/topic/sdk-api-and-mcp
+- https://docs.composio.dev/kb/topic/account-billing-and-security
+- https://docs.composio.dev/kb/toolkits
+- https://docs.composio.dev/kb/toolkit/gmail
+- https://docs.composio.dev/kb/toolkit/github
+- https://docs.composio.dev/kb/toolkit/googlecalendar
+- https://docs.composio.dev/kb/toolkit/notion
+- https://docs.composio.dev/kb/toolkit/googlesheets
+- https://docs.composio.dev/kb/toolkit/slack
+- https://docs.composio.dev/kb/toolkit/supabase
+- https://docs.composio.dev/kb/toolkit/outlook
+- https://docs.composio.dev/kb/toolkit/perplexityai
+- https://docs.composio.dev/kb/toolkit/twitter
+- https://docs.composio.dev/kb/toolkit/googledrive
+- https://docs.composio.dev/kb/toolkit/googledocs
+- https://docs.composio.dev/kb/toolkit/hubspot
+- https://docs.composio.dev/kb/toolkit/linear
+- https://docs.composio.dev/kb/toolkit/airtable
+- https://docs.composio.dev/kb/toolkit/serpapi
+- https://docs.composio.dev/kb/toolkit/jira
+- https://docs.composio.dev/kb/toolkit/firecrawl
+- https://docs.composio.dev/kb/toolkit/tavily
+- https://docs.composio.dev/kb/toolkit/youtube
+- https://docs.composio.dev/kb/toolkit/slackbot
+- https://docs.composio.dev/kb/toolkit/canvas
+- https://docs.composio.dev/kb/toolkit/googletasks
+- https://docs.composio.dev/kb/toolkit/discord
+- https://docs.composio.dev/kb/toolkit/figma
+- https://docs.composio.dev/kb/toolkit/reddit
+- https://docs.composio.dev/kb/toolkit/wrike
+- https://docs.composio.dev/kb/toolkit/snowflake
+- https://docs.composio.dev/kb/toolkit/microsoft_teams
+- https://docs.composio.dev/kb/toolkit/asana
+- https://docs.composio.dev/kb/toolkit/shopify
+- https://docs.composio.dev/kb/toolkit/linkedin
+- https://docs.composio.dev/kb/toolkit/google_maps
+- https://docs.composio.dev/kb/toolkit/one_drive
+- https://docs.composio.dev/kb/toolkit/docusign
+- https://docs.composio.dev/kb/toolkit/discordbot
+- https://docs.composio.dev/kb/toolkit/salesforce
+- https://docs.composio.dev/kb/toolkit/calendly
+- https://docs.composio.dev/kb/toolkit/trello
+- https://docs.composio.dev/kb/toolkit/apollo
+- https://docs.composio.dev/kb/toolkit/posthog
+- https://docs.composio.dev/kb/toolkit/clickup
+- https://docs.composio.dev/kb/toolkit/stripe
+- https://docs.composio.dev/kb/toolkit/klaviyo
+- https://docs.composio.dev/kb/toolkit/mailchimp
+- https://docs.composio.dev/kb/toolkit/attio
+- https://docs.composio.dev/kb/toolkit/googlemeet
+- https://docs.composio.dev/kb/toolkit/zoho
+- https://docs.composio.dev/kb/toolkit/dropbox
+- https://docs.composio.dev/kb/toolkit/confluence
+- https://docs.composio.dev/kb/toolkit/ahrefs
+- https://docs.composio.dev/kb/toolkit/googlebigquery
+- https://docs.composio.dev/kb/toolkit/monday
+- https://docs.composio.dev/kb/toolkit/pipedrive
+- https://docs.composio.dev/kb/toolkit/whatsapp
+- https://docs.composio.dev/kb/toolkit/zendesk
+- https://docs.composio.dev/kb/toolkit/googlesuper
+- https://docs.composio.dev/kb/toolkit/zoom
+- https://docs.composio.dev/kb/toolkit/servicenow
+- https://docs.composio.dev/kb/toolkit/googleads
+- https://docs.composio.dev/kb/toolkit/share_point
+- https://docs.composio.dev/kb/toolkit/launch_darkly
+- https://docs.composio.dev/kb/toolkit/netsuite
+- https://docs.composio.dev/kb/toolkit/zoho_books
+- https://docs.composio.dev/kb/toolkit/facebook
+- https://docs.composio.dev/kb/toolkit/canva
+- https://docs.composio.dev/kb/toolkit/webflow
+- https://docs.composio.dev/kb/toolkit/google_analytics
+- https://docs.composio.dev/kb/toolkit/ynab
+- https://docs.composio.dev/kb/toolkit/kommo
+- https://docs.composio.dev/kb/toolkit/gong
+- https://docs.composio.dev/kb/toolkit/xero
+- https://docs.composio.dev/kb/toolkit/zoho_mail
+- https://docs.composio.dev/kb/toolkit/intercom
+- https://docs.composio.dev/kb/toolkit/databricks
+- https://docs.composio.dev/kb/toolkit/digital_ocean
+- https://docs.composio.dev/kb/toolkit/excel
+- https://docs.composio.dev/kb/toolkit/fathom
+- https://docs.composio.dev/kb/toolkit/gemini
+- https://docs.composio.dev/kb/toolkit/google_classroom
+- https://docs.composio.dev/kb/toolkit/googleslides
+- https://docs.composio.dev/kb/toolkit/granola_mcp
+- https://docs.composio.dev/kb/toolkit/instagram
+- https://docs.composio.dev/kb/toolkit/kickbox
+- https://docs.composio.dev/kb/toolkit/marketstack
+- https://docs.composio.dev/kb/toolkit/onenote
+- https://docs.composio.dev/kb/toolkit/odoo
+- https://docs.composio.dev/kb/toolkit/openai
+- https://docs.composio.dev/kb/toolkit/quickbooks
+- https://docs.composio.dev/kb/toolkit/snapchat
+- https://docs.composio.dev/kb/toolkit/spotify
+- https://docs.composio.dev/kb/toolkit/tiktok
+
+- [Knowledge Base](https://docs.composio.dev/kb.md): Verified troubleshooting guides and answers for building with Composio.
+- [Consumer and Developer Project Boundaries](https://docs.composio.dev/kb/guide/consumer-project-boundaries-and-auth-selection.md): Public support knowledge for Consumer and Developer Project Boundaries.
+- [Delete a Composio organization](https://docs.composio.dev/kb/guide/dashboard-account-deletion.md): Current self-service path and safety checks for organization deletion.
+- [Manage Platform auth configs](https://docs.composio.dev/kb/guide/dashboard-auth-configs-navigation.md): Current dashboard steps for creating and managing Platform auth configs.
+- [Composio For You navigation](https://docs.composio.dev/kb/guide/dashboard-for-you-navigation.md): Current navigation for connecting apps and agents in Composio For You.
+- [Dashboard Log Storage](https://docs.composio.dev/kb/guide/dashboard-log-storage.md): Public behavior of the project Log storage setting.
+- [Dashboard MFA Setup](https://docs.composio.dev/kb/guide/dashboard-login-restrictions.md): Public guidance for completing dashboard MFA setup.
+- [Composio dashboard navigation](https://docs.composio.dev/kb/guide/dashboard-navigation-overview.md): Current navigation map for Composio Platform and Composio For You.
+- [Organization Members and Roles](https://docs.composio.dev/kb/guide/dashboard-org-members.md): What the Admin, Member (Developer), and Viewer roles can do in Composio For You and Platform, and how to transfer organization control.
+- [Platform project settings](https://docs.composio.dev/kb/guide/dashboard-project-settings-navigation.md): Current navigation for Platform project configuration and organization settings.
+- [Debug Platform tools, triggers, users, and sessions](https://docs.composio.dev/kb/guide/dashboard-tool-trigger-logs-navigation.md): Current dashboard paths for inspecting Platform execution state and support identifiers.
+- [Current Support FAQs](https://docs.composio.dev/kb/guide/faqs.md): Public answers for recurring Composio support issues.
+- [Hermes MCP](https://docs.composio.dev/kb/guide/mcp-mcp-hermes.md): Public support knowledge for Hermes MCP.
+- [Tool Router Files](https://docs.composio.dev/kb/guide/mcp-tool-router-files.md): Public guidance for passing Tool Router session files to toolkit actions.
+- [Tool Router Sessions](https://docs.composio.dev/kb/guide/mcp-tool-router-sessions.md): Public setup guidance for creating and using Tool Router sessions.
+- [Connected Accounts](https://docs.composio.dev/kb/guide/platform-connected-accounts.md): Public support knowledge for Connected Accounts.
+- [Custom Connection Data Field Names](https://docs.composio.dev/kb/guide/platform-custom-connection-data-fields.md): Public support knowledge for Custom Connection Data Field Names.
+- [File Download Storage and Expiry](https://docs.composio.dev/kb/guide/platform-file-storage.md): Public guidance for staged files, signed download URLs, retention, and size questions.
+- [Google OAuth setup and consent](https://docs.composio.dev/kb/guide/platform-google-oauth.md): Shared OAuth setup and consent guidance for Google toolkits.
+- [Microsoft OAuth scopes and tenant consent](https://docs.composio.dev/kb/guide/platform-microsoft-oauth.md): Shared OAuth scope and tenant-consent guidance for Microsoft toolkits.
+- [Platform Pagination](https://docs.composio.dev/kb/guide/platform-pagination.md): Public guidance for endpoint-specific list limits and cursor pagination.
+- [Move a Composio Integration from Prototype to Production](https://docs.composio.dev/kb/guide/platform-production-readiness.md): Public guidance for production user identity, environment isolation, authentication, sessions, and trigger delivery.
+- [Project API Key Permissions](https://docs.composio.dev/kb/guide/platform-project-api-key-permissions.md): Public guidance for scoped Project API key permissions.
+- [Platform API Rate Limits](https://docs.composio.dev/kb/guide/platform-rate-limits.md): Public guidance for organization-level Composio API limits and 429 handling.
+- [Support Routing](https://docs.composio.dev/kb/guide/platform-routing.md): Public routing for hiring, compliance, and toolkit feature requests.
+- [Self-hosted Helm installations](https://docs.composio.dev/kb/guide/platform-self-hosted-helm.md): Troubleshoot self-hosted Composio installations that your team runs with Helm.
+- [Create Read-Only and Restricted Composio Sessions](https://docs.composio.dev/kb/guide/platform-session-tool-policies.md): Public guidance for limiting session tool access with tags, exact tool allowlists, OAuth scopes, and sandbox controls.
+- [Tool Router Workbench Retention](https://docs.composio.dev/kb/guide/platform-tool-router-workbench.md): Public support knowledge for Tool Router Workbench Retention.
+- [Triggers](https://docs.composio.dev/kb/guide/platform-triggers.md): Public trigger catalog and webhook delivery guidance.
+- [Tool Execution Retries](https://docs.composio.dev/kb/guide/sdk-tool-execution-retries.md): Public support knowledge for Tool Execution Retries.
+- [TypeScript Tool Schema Definitions](https://docs.composio.dev/kb/guide/sdk-tool-schemas.md): Public guidance for dangling JSON Schema references in older TypeScript SDK versions.
+- [Ahrefs](https://docs.composio.dev/kb/guide/toolkits-ahrefs.md): Public support knowledge for Ahrefs.
+- [Airtable](https://docs.composio.dev/kb/guide/toolkits-airtable.md): Public support knowledge for Airtable.
+- [Apollo](https://docs.composio.dev/kb/guide/toolkits-apollo.md): Public support knowledge for Apollo.
+- [Asana](https://docs.composio.dev/kb/guide/toolkits-asana.md): Public support knowledge for Asana.
+- [Attio](https://docs.composio.dev/kb/guide/toolkits-attio.md): Public support knowledge for Attio.
+- [Browser Tool](https://docs.composio.dev/kb/guide/toolkits-browser-tool.md): Public support knowledge for Browser Tool.
+- [Calendly](https://docs.composio.dev/kb/guide/toolkits-calendly.md): Public support knowledge for Calendly.
+- [Canva](https://docs.composio.dev/kb/guide/toolkits-canva.md): Public support knowledge for Canva.
+- [Canvas](https://docs.composio.dev/kb/guide/toolkits-canvas.md): Public support knowledge for Canvas.
+- [ClickUp](https://docs.composio.dev/kb/guide/toolkits-clickup.md): Public support knowledge for ClickUp.
+- [Confluence](https://docs.composio.dev/kb/guide/toolkits-confluence.md): Public support knowledge for Confluence.
+- [Databricks](https://docs.composio.dev/kb/guide/toolkits-databricks.md): Public support knowledge for Databricks.
+- [DigitalOcean authentication](https://docs.composio.dev/kb/guide/toolkits-digital-ocean.md): Current authentication choices for the DigitalOcean toolkit.
+- [Discord](https://docs.composio.dev/kb/guide/toolkits-discord.md): Public support knowledge for Discord.
+- [Discord Bot](https://docs.composio.dev/kb/guide/toolkits-discordbot.md): Public support knowledge for Discord Bot.
+- [DocuSign](https://docs.composio.dev/kb/guide/toolkits-docusign.md): Public support knowledge for DocuSign.
+- [Dropbox](https://docs.composio.dev/kb/guide/toolkits-dropbox.md): Public support knowledge for Dropbox.
+- [Excel](https://docs.composio.dev/kb/guide/toolkits-excel.md): Public support knowledge for Excel.
+- [Facebook](https://docs.composio.dev/kb/guide/toolkits-facebook.md): Public support knowledge for Facebook.
+- [Fathom](https://docs.composio.dev/kb/guide/toolkits-fathom.md): Public support knowledge for Fathom.
+- [Figma](https://docs.composio.dev/kb/guide/toolkits-figma.md): Public support knowledge for Figma.
+- [Firecrawl](https://docs.composio.dev/kb/guide/toolkits-firecrawl.md): Public support knowledge for Firecrawl.
+- [Gemini](https://docs.composio.dev/kb/guide/toolkits-gemini.md): Public support knowledge for Gemini.
+- [GitHub](https://docs.composio.dev/kb/guide/toolkits-github.md): Public support knowledge for GitHub.
+- [Gmail](https://docs.composio.dev/kb/guide/toolkits-gmail.md): Public support knowledge for Gmail.
+- [Gong](https://docs.composio.dev/kb/guide/toolkits-gong.md): Public support knowledge for Gong.
+- [Google Analytics](https://docs.composio.dev/kb/guide/toolkits-google-analytics.md): Public support knowledge for Google Analytics.
+- [Google Calendar](https://docs.composio.dev/kb/guide/toolkits-google-calendar.md): Public support knowledge for Google Calendar.
+- [Google Classroom](https://docs.composio.dev/kb/guide/toolkits-google-classroom.md): Public OAuth and connection troubleshooting for Google Classroom.
+- [Google Maps](https://docs.composio.dev/kb/guide/toolkits-google-maps.md): Public support knowledge for Google Maps.
+- [Google Ads](https://docs.composio.dev/kb/guide/toolkits-googleads.md): Public support knowledge for Google Ads.
+- [Google BigQuery](https://docs.composio.dev/kb/guide/toolkits-googlebigquery.md): Current authentication guidance for the Google BigQuery toolkit.
+- [Google Docs](https://docs.composio.dev/kb/guide/toolkits-googledocs.md): Public support knowledge for Google Docs.
+- [Google Drive](https://docs.composio.dev/kb/guide/toolkits-googledrive.md): Public support knowledge for Google Drive.
+- [Google Meet](https://docs.composio.dev/kb/guide/toolkits-googlemeet.md): Public support knowledge for Google Meet.
+- [Google Sheets](https://docs.composio.dev/kb/guide/toolkits-googlesheets.md): Public support knowledge for Google Sheets.
+- [Google Slides](https://docs.composio.dev/kb/guide/toolkits-googleslides.md): Public support knowledge for Google Slides.
+- [Google Super](https://docs.composio.dev/kb/guide/toolkits-googlesuper.md): Public support knowledge for Google Super.
+- [Google Tasks](https://docs.composio.dev/kb/guide/toolkits-googletasks.md): Public OAuth, connection, and quota troubleshooting for Google Tasks.
+- [Granola MCP](https://docs.composio.dev/kb/guide/toolkits-granola-mcp.md): Public behavior and schema guidance for the official Granola MCP server.
+- [HubSpot](https://docs.composio.dev/kb/guide/toolkits-hubspot.md): Public support knowledge for HubSpot.
+- [Instagram](https://docs.composio.dev/kb/guide/toolkits-instagram.md): Public support knowledge for Instagram.
+- [Intercom](https://docs.composio.dev/kb/guide/toolkits-intercom.md): Public support knowledge for Intercom.
+- [Jira](https://docs.composio.dev/kb/guide/toolkits-jira.md): Public support knowledge for Jira.
+- [Kickbox](https://docs.composio.dev/kb/guide/toolkits-kickbox.md): Public support knowledge for Kickbox.
+- [Klaviyo](https://docs.composio.dev/kb/guide/toolkits-klaviyo.md): Public support knowledge for Klaviyo.
+- [Kommo](https://docs.composio.dev/kb/guide/toolkits-kommo.md): Public authentication and subdomain troubleshooting for Kommo.
+- [LaunchDarkly](https://docs.composio.dev/kb/guide/toolkits-launch-darkly.md): Public support knowledge for LaunchDarkly.
+- [Linear](https://docs.composio.dev/kb/guide/toolkits-linear.md): Public trigger configuration guidance for Linear.
+- [LinkedIn](https://docs.composio.dev/kb/guide/toolkits-linkedin.md): Public support knowledge for LinkedIn.
+- [Mailchimp](https://docs.composio.dev/kb/guide/toolkits-mailchimp.md): Public support knowledge for Mailchimp.
+- [Marketstack](https://docs.composio.dev/kb/guide/toolkits-marketstack.md): Public support knowledge for Marketstack.
+- [Microsoft Teams](https://docs.composio.dev/kb/guide/toolkits-microsoft-teams.md): Public support knowledge for Microsoft Teams.
+- [Monday](https://docs.composio.dev/kb/guide/toolkits-monday.md): Public support knowledge for Monday.
+- [NetSuite](https://docs.composio.dev/kb/guide/toolkits-netsuite.md): Public support knowledge for NetSuite.
+- [Notion](https://docs.composio.dev/kb/guide/toolkits-notion.md): Public support knowledge for Notion.
+- [Odoo](https://docs.composio.dev/kb/guide/toolkits-odoo.md): Public troubleshooting guidance for Odoo tools.
+- [OneDrive](https://docs.composio.dev/kb/guide/toolkits-one-drive.md): Public support knowledge for OneDrive.
+- [Microsoft OneNote](https://docs.composio.dev/kb/guide/toolkits-onenote.md): Current authentication setup for the Microsoft OneNote toolkit.
+- [OpenAI](https://docs.composio.dev/kb/guide/toolkits-openai.md): Public support knowledge for OpenAI.
+- [Outlook](https://docs.composio.dev/kb/guide/toolkits-outlook.md): Public support knowledge for Outlook.
+- [Perplexity AI authentication](https://docs.composio.dev/kb/guide/toolkits-perplexityai.md): Current API-key setup for the Perplexity AI toolkit.
+- [Pipedrive](https://docs.composio.dev/kb/guide/toolkits-pipedrive.md): Public support knowledge for Pipedrive.
+- [PostHog](https://docs.composio.dev/kb/guide/toolkits-posthog.md): Public support knowledge for PostHog.
+- [QuickBooks](https://docs.composio.dev/kb/guide/toolkits-quickbooks.md): Public support knowledge for QuickBooks.
+- [Reddit](https://docs.composio.dev/kb/guide/toolkits-reddit.md): Public support knowledge for Reddit.
+- [Salesforce](https://docs.composio.dev/kb/guide/toolkits-salesforce.md): Public support knowledge for Salesforce.
+- [SerpApi](https://docs.composio.dev/kb/guide/toolkits-serpapi.md): Public support knowledge for SerpApi.
+- [ServiceNow authentication](https://docs.composio.dev/kb/guide/toolkits-servicenow.md): Current instance-specific authentication setup for ServiceNow.
+- [SharePoint](https://docs.composio.dev/kb/guide/toolkits-sharepoint.md): Public support knowledge for SharePoint.
+- [Shopify](https://docs.composio.dev/kb/guide/toolkits-shopify.md): Public support knowledge for Shopify.
+- [Slack](https://docs.composio.dev/kb/guide/toolkits-slack.md): Public support knowledge for Slack.
+- [Slackbot](https://docs.composio.dev/kb/guide/toolkits-slackbot.md): Public support knowledge for Slackbot.
+- [Snapchat authentication](https://docs.composio.dev/kb/guide/toolkits-snapchat.md): Current customer-owned OAuth setup for the Snapchat toolkit.
+- [Snowflake](https://docs.composio.dev/kb/guide/toolkits-snowflake.md): Public support knowledge for Snowflake.
+- [Spotify](https://docs.composio.dev/kb/guide/toolkits-spotify.md): Public support knowledge for Spotify.
+- [Stripe](https://docs.composio.dev/kb/guide/toolkits-stripe.md): Public support knowledge for Stripe.
+- [Supabase](https://docs.composio.dev/kb/guide/toolkits-supabase.md): Public support knowledge for Supabase.
+- [Tavily](https://docs.composio.dev/kb/guide/toolkits-tavily.md): Public support knowledge for Tavily.
+- [TikTok](https://docs.composio.dev/kb/guide/toolkits-tiktok.md): Public support knowledge for TikTok.
+- [Trello](https://docs.composio.dev/kb/guide/toolkits-trello.md): Public support knowledge for Trello.
+- [Twitter](https://docs.composio.dev/kb/guide/toolkits-twitter.md): Public support knowledge for Twitter.
+- [Webflow](https://docs.composio.dev/kb/guide/toolkits-webflow.md): Public support knowledge for Webflow.
+- [WhatsApp](https://docs.composio.dev/kb/guide/toolkits-whatsapp.md): Public support knowledge for WhatsApp.
+- [Wrike](https://docs.composio.dev/kb/guide/toolkits-wrike.md): Public support knowledge for Wrike.
+- [Xero](https://docs.composio.dev/kb/guide/toolkits-xero.md): Public support knowledge for Xero.
+- [YNAB authentication](https://docs.composio.dev/kb/guide/toolkits-ynab.md): Current OAuth setup for the YNAB toolkit.
+- [YouTube](https://docs.composio.dev/kb/guide/toolkits-youtube.md): Public support knowledge for YouTube.
+- [Zendesk](https://docs.composio.dev/kb/guide/toolkits-zendesk.md): Public support knowledge for Zendesk.
+- [Zoho Books](https://docs.composio.dev/kb/guide/toolkits-zoho-books.md): Public support knowledge for Zoho Books.
+- [Zoho Mail](https://docs.composio.dev/kb/guide/toolkits-zoho-mail.md): Public support knowledge for Zoho Mail.
+- [Zoho](https://docs.composio.dev/kb/guide/toolkits-zoho.md): Public support knowledge for Zoho.
+- [Zoom](https://docs.composio.dev/kb/guide/toolkits-zoom.md): Public support knowledge for Zoom.
+
+## API Reference (v3.1, current)
+
+- [Errors](https://docs.composio.dev/reference/errors.md): Composio API error codes, HTTP status codes, and troubleshooting guide
+- [Overview](https://docs.composio.dev/reference.md): Composio REST API and SDK reference for AI agent tool execution, authentication, and integrations
+- [Rate Limits](https://docs.composio.dev/reference/rate-limits.md): Distinguish Composio API limits from provider quotas and recover from 429 errors
+- [Overview](https://docs.composio.dev/reference/authenticating-to-composio.md): Authenticate requests to the Composio API with an API key
+- [Scoped Project API Key](https://docs.composio.dev/reference/authenticating-to-composio/project-api-key-permissions.md): Choose which project resources a scoped API key can access.
+- [API Keys](https://docs.composio.dev/reference/api-reference/api-keys.md): API key management
+- [Connected Accounts](https://docs.composio.dev/reference/api-reference/connected-accounts.md): Connected account management
+- [Files](https://docs.composio.dev/reference/api-reference/files.md): File management
+- [Auth Configs](https://docs.composio.dev/reference/api-reference/auth-configs.md): Authentication configuration management
+- [Logs](https://docs.composio.dev/reference/api-reference/logs.md): Logging and monitoring
+- [MCP](https://docs.composio.dev/reference/api-reference/mcp.md): MCP server management
+- [Organization](https://docs.composio.dev/reference/api-reference/organization.md): Organization management
+- [Organization Management](https://docs.composio.dev/reference/api-reference/organization-management.md): Organization Management API endpoints
+- [Projects](https://docs.composio.dev/reference/api-reference/projects.md): Projects API endpoints
+- [Session Webhooks](https://docs.composio.dev/reference/api-reference/session-webhooks.md): Requests Composio sends to your session webhook URL during a tool call, and the answer it waits for
+- [Toolkits](https://docs.composio.dev/reference/api-reference/toolkits.md): Toolkit and tool management
+- [Sessions (prev Tool Router)](https://docs.composio.dev/reference/api-reference/tool-router.md): (Labs) Tool router endpoints
+- [Tools](https://docs.composio.dev/reference/api-reference/tools.md): Tool execution endpoints
+- [Triggers](https://docs.composio.dev/reference/api-reference/triggers.md): Trigger management and execution
+- [Webhook Endpoints](https://docs.composio.dev/reference/api-reference/webhook-endpoints.md): Per-OAuth-app webhook ingress endpoints. Inbound URLs the provider posts to, plus signing secret storage and verification.
+- [Webhook Subscriptions](https://docs.composio.dev/reference/api-reference/webhook-subscriptions.md): Webhook delivery subscriptions. Outbound URLs Composio posts trigger events to, plus signing secret rotation and event-type filters.
+- [Webhook Events](https://docs.composio.dev/reference/api-reference/webhook-events.md): Events delivered by Composio to your registered webhook endpoints
+
+## API Reference (v3.0, legacy — supported, not for new code)
+
+- [Authentication](https://docs.composio.dev/reference/v3/authentication.md): How to authenticate with Composio APIs using project and organization API keys
+- [Errors](https://docs.composio.dev/reference/v3/errors.md): Composio API error codes, HTTP status codes, and troubleshooting guide
+- [Overview](https://docs.composio.dev/reference/v3.md): Composio REST API and SDK reference for AI agent tool execution, authentication, and integrations
+- [Rate Limits](https://docs.composio.dev/reference/v3/rate-limits.md): Distinguish Composio API limits from provider quotas and recover from 429 errors
+- [Auth Configs](https://docs.composio.dev/reference/v3/api-reference/auth-configs.md): Authentication configuration management
+- [Files](https://docs.composio.dev/reference/v3/api-reference/files.md): File management
+- [MCP](https://docs.composio.dev/reference/v3/api-reference/mcp.md): MCP server management
+- [Connected Accounts](https://docs.composio.dev/reference/v3/api-reference/connected-accounts.md): Connected account management
+- [Organization Management](https://docs.composio.dev/reference/v3/api-reference/organization-management.md): Organization Management API endpoints
+- [Projects](https://docs.composio.dev/reference/v3/api-reference/projects.md): Projects API endpoints
+- [Sessions (prev Tool Router)](https://docs.composio.dev/reference/v3/api-reference/tool-router.md): (Labs) Tool router endpoints
+- [Toolkits](https://docs.composio.dev/reference/v3/api-reference/toolkits.md): Toolkit and tool management
+- [Tools](https://docs.composio.dev/reference/v3/api-reference/tools.md): Tool execution endpoints
+- [Triggers](https://docs.composio.dev/reference/v3/api-reference/triggers.md): Trigger management and execution
+- [Webhook Endpoints](https://docs.composio.dev/reference/v3/api-reference/webhook-endpoints.md): Per-OAuth-app webhook ingress endpoints. Inbound URLs the provider posts to, plus signing secret storage and verification.
+- [Webhook Subscriptions](https://docs.composio.dev/reference/v3/api-reference/webhook-subscriptions.md): Webhook delivery subscriptions. Outbound URLs Composio posts trigger events to, plus signing secret rotation and event-type filters.
+
+## SDK and product reference (version-independent)
+
+- [Glossary](https://docs.composio.dev/reference/glossary.md): Definitions of key Composio terms and concepts.
+- [AuthConfigs](https://docs.composio.dev/reference/sdk-reference/python/auth-configs.md): Manage authentication configurations.
+- [Composio](https://docs.composio.dev/reference/sdk-reference/python/composio.md): Composio SDK for Python.  Generic parameters: TTool: The individual tool type returned by the provider (e.g., ChatCompletionToolParam for OpenAI). ...
+- [ConnectedAccounts](https://docs.composio.dev/reference/sdk-reference/python/connected-accounts.md): Manage connected accounts.  This class is used to manage connected accounts in the Composio SDK. These are used to authenticate with third-party se...
+- [Python SDK Reference](https://docs.composio.dev/reference/sdk-reference/python.md): API reference for the Composio Python SDK
+- [MCP](https://docs.composio.dev/reference/sdk-reference/python/mcp.md): MCP (Model Control Protocol) class. Provides enhanced MCP server operations  This matches the TypeScript ExperimentalMCP class functionality.
+- [Session](https://docs.composio.dev/reference/sdk-reference/python/session.md): A Composio session — the object returned by `composio.create(...)` / `composio.use(...)`. Use it to fetch session-scoped tools, authorize toolkits,...
+- [Toolkits](https://docs.composio.dev/reference/sdk-reference/python/toolkits.md): Toolkits are a collectiono of tools that can be used to perform various tasks. They're conceptualized as a set of tools. Ex: Github toolkit can per...
+- [Tools](https://docs.composio.dev/reference/sdk-reference/python/tools.md): Tools class definition  This class is used to manage tools in the Composio SDK. It provides methods to list, get, and execute tools.  Generic Param...
+- [Triggers](https://docs.composio.dev/reference/sdk-reference/python/triggers.md): Triggers (instance) class
+- [AuthConfigs](https://docs.composio.dev/reference/sdk-reference/typescript/auth-configs.md): AuthConfigs class  This class is used to manage authentication configurations in the Composio SDK. Auth configs are used to configure authentication providers and settings.
+- [Composio](https://docs.composio.dev/reference/sdk-reference/typescript/composio.md): This is the core class for Composio. It is used to initialize the Composio SDK and provide a global configuration.
+- [ConnectedAccounts](https://docs.composio.dev/reference/sdk-reference/typescript/connected-accounts.md): ConnectedAccounts class  This class is used to manage connected accounts in the Composio SDK. Connected accounts are used to authenticate with third-party services.
+- [CustomToolkits](https://docs.composio.dev/reference/sdk-reference/typescript/custom-toolkits.md): `composio.customToolkits` — toolkits your project registers from its own app or MCP server, with their own auth configs and connected accounts.  These live on the Composio platform. They are unrelated to the in-process toolkits built with `experimental_createToolkit()`, which run inside your application.
+- [Experimental](https://docs.composio.dev/reference/sdk-reference/typescript/experimental.md): Experimental class reference
+- [TypeScript SDK Reference](https://docs.composio.dev/reference/sdk-reference/typescript.md): Complete API reference for the Composio TypeScript SDK (@composio/core).
+- [Keyring](https://docs.composio.dev/reference/sdk-reference/typescript/keyring.md): `composio.keyring` — the organization's customer-managed keyring.
+- [Logs](https://docs.composio.dev/reference/sdk-reference/typescript/logs.md): `composio.logs` — tool-execution logs.
+- [MCP](https://docs.composio.dev/reference/sdk-reference/typescript/mcp.md): MCP (Model Control Protocol) class Handles MCP server operations. When `config.experimental.mcp` is enabled, this class augments the features of `composio.mcp`.
+- [RemoteFile](https://docs.composio.dev/reference/sdk-reference/typescript/remote-file.md): Represents a file stored in a tool router session's file mount. Provides methods to fetch, save, and work with the file content.
+- [SessionConfigs](https://docs.composio.dev/reference/sdk-reference/typescript/session-configs.md): `composio.sessionConfigs` — saved, reusable Session configs.  A Session config is a named access policy (`sc_…`) built in the Composio Dashboard under Sessions → Configs. Pass its id as `experimental.sessionConfigId` to `composio.sessions.create()` or `session.update()` to apply it.  These endpoints require Session configs to be enabled for the project; otherwise the backend returns 403.
+- [Session files](https://docs.composio.dev/reference/sdk-reference/typescript/session-files.md): File mount for a Composio session, reached via `session.experimental.files` on a session created with `composio.sessions.create(...)`. Upload, list, download, and delete files scoped to a single session.
+- [Session](https://docs.composio.dev/reference/sdk-reference/typescript/session.md): A Composio session — the object returned by `composio.sessions.create(...)` and `composio.sessions.use(...)` (also reachable via the top-level `composio.create(...)` / `composio.use(...)` aliases).  This is the canonical session surface. Use it to fetch session-scoped tools, authorize toolkits, search, and execute tools. The public return type is `Session` (with `mcp` surfaced, returned when `{ mcp: true }` is passed) or `SessionWithoutMcp` (the default, with `mcp` omitted from the type); this class is the concrete runtime form behind both.
+- [Sessions](https://docs.composio.dev/reference/sdk-reference/typescript/sessions.md): First-class API for creating and reusing Composio sessions.  `composio.sessions.create(...)` is the canonical session creation entrypoint. The top-level `composio.create(...)` method remains as a backwards-compatible alias for `composio.sessions.create(...)`.
+- [Toolkits](https://docs.composio.dev/reference/sdk-reference/typescript/toolkits.md): Toolkits class  Toolkits are a collection of tools that can be used to perform various tasks. This is similar/replacement of `apps` in the Composio API.
+- [Tools](https://docs.composio.dev/reference/sdk-reference/typescript/tools.md): This class is used to manage tools in the Composio SDK. It provides methods to list, get, and execute tools.
+- [Triggers](https://docs.composio.dev/reference/sdk-reference/typescript/triggers.md): Trigger (Instance) class
+- [Usage](https://docs.composio.dev/reference/sdk-reference/typescript/usage.md): `composio.experimental.usage` — metering for the project the API key belongs to. **Experimental — shape may change in future releases.**
+- [WebhookEndpoints](https://docs.composio.dev/reference/sdk-reference/typescript/webhook-endpoints.md): `composio.webhooks.endpoints` — inbound webhook endpoints. Each endpoint is the ingress URL Composio exposes for one toolkit + OAuth app pair, which you register with the third-party provider so it can push events to Composio.
+- [WebhookSubscriptions](https://docs.composio.dev/reference/sdk-reference/typescript/webhook-subscriptions.md): `composio.webhooks.subscriptions` — the project's outbound webhook subscription. The API allows one subscription per project; every response includes the signing `secret` used to verify deliveries with `composio.triggers.verifyWebhook()` / `composio.triggers.parse()`.
+- [Webhooks](https://docs.composio.dev/reference/sdk-reference/typescript/webhooks.md): `composio.webhooks` namespace.  - `subscriptions`: the project's outbound webhook subscription (where  Composio delivers trigger and lifecycle events). - `endpoints`: inbound ingress URLs for third-party providers, one per  toolkit + OAuth app pair.
+
+## Toolkits
+
+- [Toolkits](https://docs.composio.dev/toolkits.md): Browse all toolkits supported by Composio
+- [Managed OAuth apps](https://docs.composio.dev/toolkits/managed-auth.md): Check whether Composio provides the OAuth app for a toolkit or you need to register your own
+- [Get Tool Schemas](https://docs.composio.dev/toolkits/meta-tools/get_tool_schemas.md): Retrieve input schemas for tools by slug
+- [Meta Tools](https://docs.composio.dev/toolkits/meta-tools.md): The system tools every Composio session gives your agent to discover, authenticate, execute, and process tools at runtime.
+- [Manage Connections](https://docs.composio.dev/toolkits/meta-tools/manage_connections.md): Create or manage connections to user's apps
+- [Multi Execute Tool](https://docs.composio.dev/toolkits/meta-tools/multi_execute_tool.md): Fast and parallel tool executor for tools discovered through COMPOSIO_SEARCH_TOOLS
+- [Proxy Execute](https://docs.composio.dev/toolkits/meta-tools/proxy_execute.md): Send a raw HTTP request to a connected app's own API, authenticated with the user's connected account for that toolkit
+- [Remote Bash Tool](https://docs.composio.dev/toolkits/meta-tools/remote_bash_tool.md): Execute bash commands in a REMOTE sandbox for file operations, data processing, and system tasks
+- [Remote Workbench](https://docs.composio.dev/toolkits/meta-tools/remote_workbench.md): Use this persistent Jupyter sandbox only for remote files or scripted bulk tool executions
+- [Search Tools](https://docs.composio.dev/toolkits/meta-tools/search_tools.md): Discovers the right tools across 1,500+ toolkits for a task and returns them with an execution plan, connect...
+
+## Full Documentation
+
+- [Full documentation](https://docs.composio.dev/llms-full.txt): All current page bodies.

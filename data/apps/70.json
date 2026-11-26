@@ -1,0 +1,96 @@
+{
+  "id": 70,
+  "app": "Sentry",
+  "hint": "docs.sentry.io/api",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Sentry provides a free-quota self-serve REST API with Bearer token and OAuth2 auth plus an official MCP server.",
+  "auth_methods": [
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://mcp.sentry.dev/mcp",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limits doc is linked in the API sidebar and llms.txt; numeric limits are not in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "sentry",
+    "source": "https://docs.composio.dev/toolkits/sentry",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://docs.sentry.io/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:04+00:00",
+      "quoted_snippet": "The Sentry web API is used to access the Sentry platform programmatically.",
+      "content_hash": "22f683baa75c9b0eab525277ccc4b7b4fd0b7e732435be256f9863199a6c2219"
+    },
+    {
+      "url": "https://docs.sentry.io/api/auth/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:06+00:00",
+      "quoted_snippet": "Sentry supports OAuth2 with the authorization code grant type.",
+      "content_hash": "f509d7a5ac1f2162ce24499e622adc80fd5563a89751bbfbb0342bcbca16cced"
+    },
+    {
+      "url": "https://docs.sentry.io/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:44+00:00",
+      "quoted_snippet": "Plans, free monthly quotas per feature, trial details, and pay-as-you-go pricing for individual SKUs.",
+      "content_hash": "0d6f1bfe2a1a18336bf0ec884a565449f4109c3f069f5864d10a32e237b7492e"
+    },
+    {
+      "url": "https://docs.sentry.io/product/sentry-mcp/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:10+00:00",
+      "quoted_snippet": "The base MCP server address is: https://mcp.sentry.dev/mcp",
+      "content_hash": "fe1ca51556f1b01b8ef863b0399daee9c92afe1a2a765f9796301ae48fcc57f8"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token",
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://mcp.sentry.dev/mcp",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing and free vs paid self-serve eligibility are not stated in the fetched documentation pages.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Resolved Pass 1 self_serve unknown via docs.sentry.io/llms.txt pricing summary (free monthly quotas), upgraded buildability to ready_now, and prefixed official MCP server.; Pass 1 marked self_serve='unknown', buildability='ready_with_caveats', and needs_human=true because pricing wasn't fetched; docs.sentry.io/llms.txt confirms free monthly quotas.; Pass 1 did not prefix existing_mcp with 'official:'."
+}

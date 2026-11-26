@@ -1,0 +1,27 @@
+{
+  "url": "https://ahrefs.com/openapi.json",
+  "final_url": "https://ahrefs.com/openapi.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:20 GMT",
+    "content-type": "text/html; charset=utf8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "vary": "Accept-Encoding",
+    "set-cookie": "__cflb=02DiuD8Fa178hXs6Ga1wPTcNyiWNZQveC7bgEDePk89cp; HttpOnly; SameSite=None; Secure; Path=/; Expires=Fri, 27 Nov 2026 12:27:20 GMT",
+    "cf-apo-via": "origin,resnok",
+    "cf-cache-status": "EXPIRED",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093ae07b734158-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:19+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://www.fanbasis.com/.well-known/openid-configuration",
+  "final_url": "https://www.fanbasis.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "application/json",
+  "headers": {
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:27:27 GMT",
+    "content-security-policy": "frame-ancestors 'self' https://www.playerprofit.com https://www.fundedpiks.com https://app-pp.devop.dev https://app.playerprofit.com https://app-dev.playerprofit.com https://player-profit.webflow.io https://watchtrader.io https://app.gohighlevel.com https://link.fastpaydirect.com https://fastpaydirect.com https://*.nomadiccloser.com https://*.manus.space https://weightrx.com https://*.weightrx.com https://embeddables.com https://*.teambull.ai https://*.ap3x.pro https://besoconnect.com https://joinap3x.com https://leveraged-creator.com https://leveragedcreator.ai https://klosa.io https://*.klosa.io https://*.saleslinq.io https://autocrm.ai https://link.capstoneconnectors.com https://link.mediabloom.us https://al.activatedlaw.com https://sash-consulting.com https://link.homexpertsusa.com https://livetraining.fouramacademy.com https://hi.fefisanchez.com https://sites.leadconnectorhq.com https://commas.com https://www.8amapp.com",
+    "content-encoding": "gzip",
+    "server": "nginx",
+    "vary": "Accept-Encoding",
+    "cache-control": "no-cache, private",
+    "access-control-allow-origin": "*",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 3505699752db3db5290dcd91cc69f20e.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS53-P4",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-amz-cf-id": "vf366QkDQ1-pnZFgAnB8M-biiHe12IGEcAzeQVT6qX2HWHJpbigXaA=="
+  },
+  "fetched_at": "2026-11-26T13:27:26+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://api.waterfall.io/",
+  "final_url": "https://api.waterfall.io/",
+  "http_status": 404,
+  "content_type": "application/json",
+  "headers": {
+    "content-type": "application/json",
+    "content-length": "117",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:23:05 GMT",
+    "apigw-requestid": "HczdGiMBoAMEZYw=",
+    "x-xss-protection": "1; mode=block",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 7ba87569e48de4463762ac665c3e9452.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS53-P3",
+    "x-amz-cf-id": "1W3KxVgTWtQ7ntRolJyg7edJfivMqdc5915ha21bFnCMoD3gVY3sJg=="
+  },
+  "fetched_at": "2026-11-26T13:23:05+00:00",
+  "content_hash": "89734e3585aaaa74c844db211f937ef327902a9bc5ca44fad1367f4e5b7e2152",
+  "raw_len": 117,
+  "text_len": 117,
+  "text": "{\n    \"status\": \"error\",\n    \"message\": \"Not Found\",\n    \"category\": \"NOT_FOUND\",\n    \"code\": \"NOT_FOUND_NOT_FOUND\"\n}",
+  "error": "http_404",
+  "robots_allowed": true
+}

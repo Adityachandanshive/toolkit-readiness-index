@@ -1,0 +1,32 @@
+{
+  "url": "https://pitchbook.com/robots.txt",
+  "final_url": "https://pitchbook.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:33 GMT",
+    "content-type": "text/plain",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31536000",
+    "vary": "Accept-Encoding",
+    "set-cookie": "__cf_bm=zzhoGBs5Iyf8i2c7.KpLA64ZFtf7C492gaQxL8lMYsU-1795699413.5227103-1.0.1.1-5_MwRUYXCctK5HbmZnkHbHDkM9rOT5bRXAl8_5tNSLIuPtDd_c4cD7oBAiR5pW6Np1JvcfAt4mMbYqrUC5avS_MdyPJKC1.hiWKTqDvRY.AVlUogQGN82gLTkTy4Lorn; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pitchbook.com; Expires=Thu, 26 Nov 2026 13:53:33 GMT",
+    "x-envoy-upstream-service-time": "38",
+    "x-envoy-decorator-operation": "brightspot-frontend-verify.pitchbook-prod.svc.cluster.local:80/*",
+    "x-content-type-options": "nosniff",
+    "age": "215",
+    "last-modified": "Thu, 26 Nov 2026 13:23:33 GMT",
+    "cf-cache-status": "HIT",
+    "content-encoding": "gzip",
+    "cf-ray": "a609355689a03c22-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:23:33+00:00",
+  "content_hash": "f57e87d869d3aca5ed6d81cfffd3cff1e26135679ebefb74d56b81f2daf6d673",
+  "raw_len": 329,
+  "text_len": 329,
+  "text": "User-agent: *\nSitemap: https://pitchbook.com/sitemap.xml\n\nDisallow: /manage-subscriptions\nDisallow: /manage-subscriptions/change-your-email-address\nDisallow: /manage-subscriptions/change-your-email-address/thank-you\nDisallow: /manage-subscriptions-verification\nDisallow: /unsubscribe\nDisallow: /profiles/search\nDisallow: /search\n",
+  "error": null,
+  "robots_allowed": true
+}

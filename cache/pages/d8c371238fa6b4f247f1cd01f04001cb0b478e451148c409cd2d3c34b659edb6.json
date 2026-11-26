@@ -1,0 +1,29 @@
+{
+  "url": "https://docs.systeme.io/robots.txt",
+  "final_url": "https://docs.systeme.io/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=UTF-8",
+  "headers": {
+    "content-type": "text/plain; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:22:16 GMT",
+    "x-content-type-options": "nosniff",
+    "content-encoding": "gzip",
+    "server": "nginx",
+    "cache-control": "no-cache, private",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Accept-Encoding",
+    "via": "1.1 33c6e91bdc193e34e8dcc80edc466018.cloudfront.net (CloudFront)",
+    "x-cache": "Miss from cloudfront",
+    "x-amz-cf-pop": "MRS52-P2",
+    "x-amz-cf-id": "sLZEoONFlF_dUlWzDiOEImnR1wnwvLqTtPySMxeogOMzkQBZ_xygpw=="
+  },
+  "fetched_at": "2026-11-26T13:22:16+00:00",
+  "content_hash": "d19d88f8f8ee4270546295f1b6ebf285a7cb360bd020249f16593b2f10c2088b",
+  "raw_len": 59,
+  "text_len": 59,
+  "text": "User-agent: *\nSitemap: https://docs.systeme.io/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,62 @@
+{
+  "app_id": 4,
+  "app": "Attio",
+  "probed_at": "2026-11-26T13:26:55+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.attio.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.attio.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.attio.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.attio.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.attio.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.attio.com/v2/objects",
+    "final_url": "https://api.attio.com/v2/objects",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:26:54+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "kesslerio/attio-mcp-server",
+      "html_url": "https://github.com/kesslerio/attio-mcp-server",
+      "stars": 69,
+      "description": "MCP server exposing Attio CRM records, deals, and pipelines to agent clients. Needs Node and an Attio API key."
+    },
+    {
+      "full_name": "hmk/attio-mcp-server",
+      "html_url": "https://github.com/hmk/attio-mcp-server",
+      "stars": 16,
+      "description": ""
+    },
+    {
+      "full_name": "redriverwest/attio-mcp",
+      "html_url": "https://github.com/redriverwest/attio-mcp",
+      "stars": 8,
+      "description": "MCP server for integrating Attio CRM with AI agents"
+    }
+  ]
+}

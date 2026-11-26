@@ -1,0 +1,116 @@
+{
+  "id": 51,
+  "app": "DataForSEO",
+  "hint": "docs.dataforseo.com",
+  "category": "Data, SEO and Scraping",
+  "one_line": "DataForSEO offers a broad REST SEO data API with Basic Auth, free sandbox, trial credit, pay-as-you-go pricing, and an official MCP.",
+  "auth_methods": [
+    "basic"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:DataForSEO MCP",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; free account includes Sandbox and trial credit, followed by pay-as-you-go pricing without subscriptions.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Per-minute endpoint rate limits exposed via X-RateLimit-Limit and X-RateLimit-Remaining headers.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "dataforseo",
+    "source": "https://docs.composio.dev/toolkits/dataforseo",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://docs.dataforseo.com/v3/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "X-RateLimit-Limit – the rate limit ceiling per minute for the given endpoint;",
+      "content_hash": "cf9f885db77ad730175333beda21fa0f1915c6f667ea34429e84c69a985ea262"
+    },
+    {
+      "url": "https://docs.dataforseo.com/v3/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "DataForSEO API v3 Documentation: SEO Data API Reference",
+      "content_hash": "cf9f885db77ad730175333beda21fa0f1915c6f667ea34429e84c69a985ea262"
+    },
+    {
+      "url": "https://docs.dataforseo.com/v3/auth/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:33+00:00",
+      "quoted_snippet": "DataForSEO is using the Basic Authentication , which makes it possible to call our APIs with almost any programming language",
+      "content_hash": "9b7823e8c2ca14c502cdb183a28bec84ec1d2a520c5dc84c97c71df35daa031b"
+    },
+    {
+      "url": "https://dataforseo.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:38+00:00",
+      "quoted_snippet": "You can also test API integration for free using the DataForSEO Sandbox.",
+      "content_hash": "96686412957874bfc57d6a6e4b796485517f157e760a1a8b5e39a320953620ba"
+    },
+    {
+      "url": "https://dataforseo.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:38+00:00",
+      "quoted_snippet": "AI / LLM Agents DataForSEO MCP",
+      "content_hash": "96686412957874bfc57d6a6e4b796485517f157e760a1a8b5e39a320953620ba"
+    },
+    {
+      "url": "https://dataforseo.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:38+00:00",
+      "quoted_snippet": "DataForSEO API Pricing – Pay-As-You-Go Rates, No Subscriptions",
+      "content_hash": "96686412957874bfc57d6a6e4b796485517f157e760a1a8b5e39a320953620ba"
+    },
+    {
+      "url": "https://dataforseo.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:38+00:00",
+      "quoted_snippet": "Try for free",
+      "content_hash": "96686412957874bfc57d6a6e4b796485517f157e760a1a8b5e39a320953620ba"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 80,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 80
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "DataForSEO MCP",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Authentication mechanism is not visible in the truncated /v3/auth/ text.",
+    "confidence": 0.65
+  },
+  "pass2_notes": "Refuted Pass 1 blocker: https://docs.dataforseo.com/v3/auth/ explicitly specifies Basic Authentication (Base64 login:password) and Stage 3 probe returned 401 with WWW-Authenticate: Basic realm=\"DataForSEO REST API\". Docs also reference YAML OpenAPI specification and Webhook Resend, though no OpenAPI JSON URL was returned by Stage 3 probes.; Pass 1 marked auth_methods=[] and needs_human=true due to truncated /v3/auth/ text; targeted /v3/auth/ excerpt and Stage 3 WWW-Authenticate header confirm HTTP Basic Auth."
+}

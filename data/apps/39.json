@@ -1,0 +1,93 @@
+{
+  "id": 39,
+  "app": "Threads (Meta)",
+  "hint": "developers.facebook.com/docs/threads",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "Meta's Threads API is a moderate REST API using OAuth 2.0 user access tokens and webhooks, with Meta app setup/review caveats and public media hosting requirements.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "admin_approval",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Requires a Meta app with the Threads use case (Meta App Review for external access) and publicly accessible media hosting for publishing.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Unknown from fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "threads",
+    "source": "https://docs.composio.dev/toolkits/threads",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://developers.facebook.com/docs/threads",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:08+00:00",
+      "quoted_snippet": "Use the Threads API to create and publish posts, retrieve media and profiles, moderate replies, and access insights.",
+      "content_hash": "8130d262ec10cff8a4c6ad2f090913eb95578710c53038c5d7784ca5a2426ad4"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/threads/get-started",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:21+00:00",
+      "quoted_snippet": "API authentication is handled by Threads user access tokens that conform to the OAuth 2.0 protocol.",
+      "content_hash": "6a8980ecb350e86077cd86e2683941ab5f7dd589f7722ef7888b07ee4b9e357a"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/threads/get-started",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:21+00:00",
+      "quoted_snippet": "Threads will download media used in publishing attempts, so the media must be hosted on a publicly accessible server",
+      "content_hash": "6a8980ecb350e86077cd86e2683941ab5f7dd589f7722ef7888b07ee4b9e357a"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://docs.facebook.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:22:08+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 45,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 6,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 45
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "admin_approval",
+    "api_type": "rest",
+    "api_breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "External user access requires Meta App Review and app publication; published media must be hosted on a publicly accessible server.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Confirmed OAuth 2.0, moderate breadth (posts, media, profiles, replies, insights), public media server requirement, and Webhooks guide link on developers.facebook.com/docs/threads."
+}

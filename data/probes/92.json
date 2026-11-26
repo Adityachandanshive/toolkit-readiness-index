@@ -1,0 +1,68 @@
+{
+  "app_id": 92,
+  "app": "Otter AI",
+  "probed_at": "2026-11-26T13:27:44+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://otter.ai/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://otter.ai/swagger.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://otter.ai/v3/api-docs",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://help.otter.ai/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://help.otter.ai/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://help.otter.ai/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://otter.ai/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://otter.ai/.well-known/openid-configuration",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://help.otter.ai/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://help.otter.ai/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.otter.ai/",
+    "final_url": "https://api.otter.ai/",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:44+00:00"
+  },
+  "github_mcp_repos": []
+}

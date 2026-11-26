@@ -1,0 +1,68 @@
+{
+  "app_id": 30,
+  "app": "Vonage",
+  "probed_at": "2026-11-26T13:27:16+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.vonage.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.vonage.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.vonage.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.vonage.com/openapi.json",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.vonage.com/swagger.json",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.vonage.com/v3/api-docs",
+      "http_status": 403,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.vonage.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.vonage.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.vonage.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.vonage.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.nexmo.com/account/get-balance",
+    "final_url": "https://api.nexmo.com/account/get-balance",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "text/html",
+    "probed_at": "2026-11-26T13:27:16+00:00"
+  },
+  "github_mcp_repos": []
+}

@@ -1,0 +1,43 @@
+{
+  "app_id": 76,
+  "app": "Monday.com",
+  "probed_at": "2026-11-26T13:27:34+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.monday.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.monday.com/swagger.json",
+      "http_status": 429,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.monday.com/v3/api-docs",
+      "http_status": 429,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.monday.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.monday.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.monday.com/v2",
+    "final_url": "https://api.monday.com/v2",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:27:33+00:00"
+  },
+  "github_mcp_repos": []
+}

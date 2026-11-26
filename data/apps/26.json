@@ -1,0 +1,120 @@
+{
+  "id": 26,
+  "app": "Discord",
+  "hint": "discord.com",
+  "category": "Communications and Messaging",
+  "one_line": "Discord offers a broad HTTP REST API with OAuth2/Bearer auth and webhooks, though partner scopes are gated and pricing is unconfirmed in excerpts.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Developer pricing/free-tier terms are not explicitly stated in fetched excerpts, and partner-only OAuth2 scopes require Discord account representative approval.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limits page is listed in API Reference navigation; specific limits are not in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "discord",
+    "source": "https://docs.composio.dev/toolkits/discord",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.8,
+  "evidence": [
+    {
+      "url": "https://discord.com/developers/docs/intro",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:43+00:00",
+      "quoted_snippet": "Bots & Companion Apps",
+      "content_hash": "4863f8857d16ba68500e64e5bd62a62d239d993d0d729c50dc3eb79f9eaad386"
+    },
+    {
+      "url": "https://discord.com/developers/docs/topics/oauth2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "applications.commands.update allows your app to update its commands using a Bearer token - client credentials grant only",
+      "content_hash": "92b863f41018131b4d7887870d62fd8a0b686c8d6f74c05dacd344d192bb6b3f"
+    },
+    {
+      "url": "https://discord.com/developers/docs/topics/oauth2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "To inquire about access about scopes that are only available to approved partners, speak to your Discord account",
+      "content_hash": "92b863f41018131b4d7887870d62fd8a0b686c8d6f74c05dacd344d192bb6b3f"
+    },
+    {
+      "url": "https://discord.com/developers/docs/topics/oauth2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "Webhooks",
+      "content_hash": "92b863f41018131b4d7887870d62fd8a0b686c8d6f74c05dacd344d192bb6b3f"
+    },
+    {
+      "url": "https://discord.com/developers/docs/topics/oauth2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "OAuth2 enables application developers to build applications that utilize authentication and data from the Discord API.",
+      "content_hash": "92b863f41018131b4d7887870d62fd8a0b686c8d6f74c05dacd344d192bb6b3f"
+    },
+    {
+      "url": "https://discord.com/developers/docs/topics/oauth2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "client_secret_basic : send the client ID and client secret using HTTP Basic authentication.",
+      "content_hash": "92b863f41018131b4d7887870d62fd8a0b686c8d6f74c05dacd344d192bb6b3f"
+    },
+    {
+      "url": "https://discord.com/developers/docs/intro",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:43+00:00",
+      "quoted_snippet": "Build bots and integrations on Discord, or connect your game with rich presence, voice chat, and more.",
+      "content_hash": "4863f8857d16ba68500e64e5bd62a62d239d993d0d729c50dc3eb79f9eaad386"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Self-serve pricing/developer tier terms are not stated in fetched Discord pages.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 47,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 47
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "basic"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Fetched pages do not explicitly state pricing or free self-serve terms for developer usage.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Stage 3 confirmed .well-known OAuth/OIDC discovery and JSON 401 on /api/v10/users/@me; downgraded buildability to ready_with_caveats and replaced unsupported 'basic' with 'bearer_token'.; Pass 1 set buildability='ready_now' despite self_serve='unknown' and needs_human=true, and included 'basic' auth which is not evidenced in fetched excerpts or probes.; OAuth2 excerpt notes that certain scopes are only available to approved partners via a Discord account representative."
+}

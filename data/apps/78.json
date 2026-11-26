@@ -1,0 +1,135 @@
+{
+  "id": 78,
+  "app": "Coda",
+  "hint": "coda.io/developers",
+  "category": "Productivity and Project Management",
+  "one_line": "Coda (Superhuman Docs API v1) offers a broad REST API with Bearer/API key/OAuth2 auth, with no official MCP documented.",
+  "auth_methods": [
+    "bearer_token",
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://coda.io/developers/apis/v1",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Free vs Paid Workspaces API restrictions, exact per-minute rate limits, webhooks, and sandbox availability are not detailed in excerpts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Docs state a per-minute request limit exists, without specifying the exact numeric quota in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "coda",
+    "source": "https://docs.composio.dev/toolkits/coda",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://coda.io/developers/apis/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "Authorizations: Bearer",
+      "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5"
+    },
+    {
+      "url": "https://coda.io/developers/apis/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "the API key owner matches the \"Auto-join email domains\" setting",
+      "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5"
+    },
+    {
+      "url": "https://coda.io/developers/apis/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "The Superhuman Docs API sets a reasonable limit on the number of requests that can be made per minute.",
+      "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5"
+    },
+    {
+      "url": "https://coda.io/developers/apis/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "The Superhuman Docs API is a RESTful API",
+      "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5"
+    },
+    {
+      "url": "https://coda.io/developers/apis/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "This API uses a base path of https://coda.io/apis/v1",
+      "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5"
+    },
+    {
+      "url": "https://coda.io/developers/apis/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:25+00:00",
+      "quoted_snippet": "you may also want to consider using the Superhuman Docs MCP server .",
+      "content_hash": "af2ffb4e9bf9ab6b2f74d954aef51f06497cac10242b49521489bcc4ba8f77b5"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://coda.io/pricing",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:29+00:00"
+    },
+    {
+      "url": "https://docs.coda.io/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:36+00:00"
+    },
+    {
+      "url": "https://developers.coda.io/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:37+00:00"
+    },
+    {
+      "url": "https://developer.coda.io/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:39+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Free vs Paid Workspace API restrictions, exact rate limits, webhooks support, and sandbox availability are not stated in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 54,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 7,
+    "absence_of_blockers": 7,
+    "total": 54
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://coda.io/developers/apis/v1",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Authentication details were not in fetched text and pricing page returned empty/thin content.",
+    "confidence": 0.6
+  },
+  "pass2_notes": "Corrected Pass 1 empty auth_methods using API reference excerpt plus Stage 3 .well-known OAuth hit and 401 probe; cleared false-positive existing_mcp.; Pass 1 returned empty auth_methods [], whereas /developers/apis/v1 shows Bearer authorization and API keys, and Stage 3 found https://coda.io/.well-known/oauth-authorization-server.; Pass 1 incorrectly set existing_mcp to the REST API docs URL https://coda.io/developers/apis/v1, which has no MCP mention."
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://developer.zendesk.com/api-reference/",
+  "final_url": "https://developer.zendesk.com/api-reference/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:13 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Tue, 24 Nov 2026 17:47:07 GMT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "vary": "Accept",
+    "x-content-type-options": "nosniff",
+    "cf-cache-status": "DYNAMIC",
+    "x-envoy-upstream-service-time": "1",
+    "zendesk-service": "developer-docs",
+    "x-zendesk-zorg": "yes",
+    "x-request-id": "a60931e49d591ae1-BOM",
+    "via": "zorg",
+    "x-envoy-decorator-operation": "/",
+    "content-encoding": "gzip",
+    "cf-ray": "a60931e49d591ae1-BOM"
+  },
+  "fetched_at": "2026-11-26T13:21:13+00:00",
+  "content_hash": "7c7dd95cd63882e0bd31660681dedb0cf1a2da75bd33aac9581f0a4415a11ec4",
+  "raw_len": 87718,
+  "text_len": 3376,
+  "text": "API Reference Home | Zendesk Developer Docs \nDocumentation API Reference \nSearch / \nAPI Reference \nAPI Reference \nHome \nIntroduction \nBetas and EAPs \nChangelog \nCapabilities \nTicketing \nHelp Center \nAI Agents \nAnalytics \nConversations (Messaging) \nVoice \nCustom Data \nWorkforce Management (WFM) \nQA \nOmnichannel \nStatus \nLive Chat \nSales CRM \nIT Asset Management \nEmbeddables \nZendesk Web Widget and SDKs \nWeb Widget (Classic) \nAnswer Bot \nExtensions \nApps \nWebhooks \nIntegration Services \nAPI Reference \nWelcome to the Zendesk API reference docs. Whether you're an experienced developer and Zendesk user or just starting out, this is where you'll find the documentation you need. \nMost of our APIs are organized by product capabilities. You'll find APIs for ticketing, help center, live chat, voice, sales CRM as well as some features that span capabilities, such as omnichannel routing and custom data. For each API, you'll find information about who can authenticate requests, detailed descriptions of endpoints, example requests, and other essential information to help you unlock the full potential of Zendesk. \nRun in Postman \nTo quickly get started with the Zendesk APIs, you can use the Zendesk Public Workspace on Postman. The collection includes all Zendesk APIs except the Sell and Sunshine Conversations APIs. \nCapabilities \nTicketing \nWork with tickets, users and organizations and manage ticket workflows. \nSupport API JIRA Integration API \nHelp Center \nHelp Center, Knowledge base and Community. \nHelp Center API \nAI Agents \nAutomate conversations and manage intelligent workflows. \nAI Agents API \nMessaging \nUnify messages from every channel into a single conversation and build interactive experiences. \nConversations API \nVoice \nCall center software. \nTalk API Talk Partner Edition API \nCustom data \nConnect and understand all your customer data wherever it lives. \nCustom Objects API Legacy Custom Objects API \nOmnichannel \nAccess features and functionality that span Zendesk channels. \nOmnichannel APIs \nStatus \nGet a list of active incidents and scheduled maintenance that may affect Zendesk availability. \nStatus API \nLive Chat \nLive chat and messaging. \nChat API Real Time Chat API Chat Conversations API \nSales CRM \nSales force automation. \nSell API Sync API Firehose API Search API \nEmbedding Zendesk \nWeb Widget \nControl data passed to and from the Web Widget \nWeb Widget (Messaging) API Web Widget (Classic) API \nAnswer Bot \nProvide Help Center article suggestions for an enquiry. \nAnswer Bot API \nAndroid SDK \nControl data passed to and from the Android SDK \nAndroid SDK (Messaging) API \niOS SDK \nControl data passed to and from the iOS SDK \niOS SDK (Messaging) API \nZendesk SDK for Unity \nControl data passed to and from the Zendesk SDK for Unity \nZendesk SDK for Unity (Messaging) API \nExtending Zendesk \nApps \nAPIs to help you build apps for Zendesk Support, Sell and Chat \nApps Core API Apps Support API Apps Sell API Apps Chat API \nIntegration Services \nAPIs and trigger events information for building integrations with Zendesk Integration Services (ZIS) \nZIS Configs API Connections API ZIS Inbound Webhooks API ZIS Links API ZIS Registry API Trigger events reference \nJoin our developer community \nForum Blog Slack Zendesk 181 Fremont Street, 17th Floor, San Francisco, California 94105 \nPrivacy Notice Zendesk Developer Terms System Status",
+  "error": null,
+  "robots_allowed": true
+}

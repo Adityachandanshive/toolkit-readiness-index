@@ -1,0 +1,24 @@
+{
+  "url": "https://developers.salesforce.com/robots.txt",
+  "final_url": "https://developers.salesforce.com/robots.txt",
+  "http_status": 403,
+  "content_type": "text/html",
+  "headers": {
+    "server": "AkamaiGHost",
+    "mime-version": "1.0",
+    "content-type": "text/html",
+    "content-length": "393",
+    "expires": "Thu, 26 Nov 2026 13:22:34 GMT",
+    "cache-control": "max-age=0, no-cache, no-store",
+    "pragma": "no-cache",
+    "date": "Thu, 26 Nov 2026 13:22:34 GMT",
+    "connection": "keep-alive"
+  },
+  "fetched_at": "2026-11-26T13:22:34+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -21,12 +21,37 @@ def _sanitize_tool_name(app: str, method: str, path: str, op_id: str = "") -> st
 
 def scaffold_from_openapi(record: AppRecord, spec_text: str) -> list[dict[str, Any]]:
     """Extract up to 8 concrete tools + typed parameters from a cached OpenAPI JSON spec."""
+    paths: dict[str, Any] = {}
     try:
         spec = json.loads(spec_text)
+        if isinstance(spec, dict) and isinstance(spec.get("paths"), dict):
+            paths = spec["paths"]
     except Exception:
-        return []
-    paths = spec.get("paths") or {}
-    if not isinstance(paths, dict):
+        # Handle large OpenAPI JSON truncated in cache by scanning complete path blocks in "paths":{...}
+        paths_idx = spec_text.find('"paths"')
+        if paths_idx != -1:
+            brace_start = spec_text.find("{", paths_idx)
+            if brace_start != -1:
+                decoder = json.JSONDecoder()
+                pos = brace_start + 1
+                n = len(spec_text)
+                while pos < n and len(paths) < 12:
+                    while pos < n and spec_text[pos] in " \t\r\n,":
+                        pos += 1
+                    if pos >= n or spec_text[pos] == "}":
+                        break
+                    try:
+                        path_key, next_pos = decoder.raw_decode(spec_text, pos)
+                        pos = next_pos
+                        while pos < n and spec_text[pos] in " \t\r\n:":
+                            pos += 1
+                        methods_obj, next_pos2 = decoder.raw_decode(spec_text, pos)
+                        pos = next_pos2
+                        if isinstance(path_key, str) and isinstance(methods_obj, dict):
+                            paths[path_key] = methods_obj
+                    except Exception:
+                        break
+    if not paths:
         return []
 
     tools: list[dict[str, Any]] = []

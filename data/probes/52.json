@@ -1,0 +1,43 @@
+{
+  "app_id": 52,
+  "app": "SE Ranking",
+  "probed_at": "2026-11-26T13:27:21+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://seranking.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://seranking.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://seranking.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://seranking.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://seranking.com/.well-known/openid-configuration",
+      "http_status": 403,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.seranking.com/",
+    "final_url": "https://api.seranking.com/",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "text/html",
+    "probed_at": "2026-11-26T13:27:21+00:00"
+  },
+  "github_mcp_repos": []
+}

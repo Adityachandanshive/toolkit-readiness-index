@@ -1,0 +1,112 @@
+{
+  "id": 29,
+  "app": "Aircall",
+  "hint": "aircall.io",
+  "category": "Communications and Messaging",
+  "one_line": "Aircall provides a broad REST API with free trial access, Basic Auth for customers, and partner-scoped OAuth for Marketplace apps.",
+  "auth_methods": [
+    "oauth2",
+    "basic"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "OAuth is scoped to Technology Partners for Marketplace apps while Aircall customers use Basic Auth on trial/paid accounts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limiting section is listed in API docs navigation; specific limits are not in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "aircall",
+    "source": "https://docs.composio.dev/toolkits/aircall",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://developer.aircall.io/api-references/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:54+00:00",
+      "quoted_snippet": "With Aircall Public API, Authentication can be done through OAuth or Basic Auth.",
+      "content_hash": "e930c4e2eb1e8f24101bcfd68d277d48e0b4c95f23cc5fbd7f8ca6ccd815e450"
+    },
+    {
+      "url": "https://developer.aircall.io/api-references/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:54+00:00",
+      "quoted_snippet": "please use the OAuth flow . It is a requirement to be listed on the Aircall App Marketplace.",
+      "content_hash": "e930c4e2eb1e8f24101bcfd68d277d48e0b4c95f23cc5fbd7f8ca6ccd815e450"
+    },
+    {
+      "url": "https://developer.aircall.io/api-references/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:54+00:00",
+      "quoted_snippet": "REST API Authentication Introduction",
+      "content_hash": "e930c4e2eb1e8f24101bcfd68d277d48e0b4c95f23cc5fbd7f8ca6ccd815e450"
+    },
+    {
+      "url": "https://developer.aircall.io/api-references/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:54+00:00",
+      "quoted_snippet": "Basic Auth ﹣ Aircall customers",
+      "content_hash": "e930c4e2eb1e8f24101bcfd68d277d48e0b4c95f23cc5fbd7f8ca6ccd815e450"
+    },
+    {
+      "url": "https://aircall.io/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:58+00:00",
+      "quoted_snippet": "Yes. Aircall offers free access to test the platform before committing.",
+      "content_hash": "8eed403bab085e6d6c4c25ccc7534c979e9d2bc6411527120b643e97c4659270"
+    },
+    {
+      "url": "https://aircall.io/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:58+00:00",
+      "quoted_snippet": "Plans that scale with your business, with AI Voice Agents built in from day one.",
+      "content_hash": "8eed403bab085e6d6c4c25ccc7534c979e9d2bc6411527120b643e97c4659270"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 65,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 65
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "basic"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "OAuth is scoped to Technology Partners while Aircall customers use Basic Auth with a trial/paid account.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Verified OAuth (Technology Partners, bearer access_token) and Basic Auth (customers) plus free access trial on aircall.io/pricing/; Enterprise plan mentions API developer support."
+}

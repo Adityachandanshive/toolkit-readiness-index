@@ -1,0 +1,43 @@
+{
+  "app_id": 68,
+  "app": "MongoDB Atlas",
+  "probed_at": "2026-11-26T13:27:34+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://www.mongodb.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.mongodb.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.mongodb.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://www.mongodb.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.mongodb.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.mongodb.com/",
+    "final_url": "https://api.mongodb.com/",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "",
+    "probed_at": "2026-11-26T13:27:34+00:00"
+  },
+  "github_mcp_repos": []
+}

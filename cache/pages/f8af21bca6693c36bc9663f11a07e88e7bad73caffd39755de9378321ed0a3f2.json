@@ -1,0 +1,23 @@
+{
+  "url": "https://developers.podio.com/swagger.json",
+  "final_url": "https://developers.podio.com/swagger.json",
+  "http_status": 500,
+  "content_type": "application/json; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:26:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "46",
+    "connection": "keep-alive",
+    "server": "nginx/1.30.1",
+    "x-request-id": "b3d26175-1605-4660-b008-f63d96efbae0",
+    "x-runtime": "0.003064",
+    "strict-transport-security": "max-age=63072000; includeSubDomains"
+  },
+  "fetched_at": "2026-11-26T13:26:51+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

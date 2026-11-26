@@ -1,0 +1,32 @@
+{
+  "url": "https://developer.salesforce.com/robots.txt",
+  "final_url": "https://developer.salesforce.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "cache-control": "public, max-age=86400",
+    "content-type": "text/plain; charset=utf-8",
+    "etag": "W/\"37f-h9lv5ZwvaCQx2eEcnPtUO94vbgA\"",
+    "true-client-ip": "13.143.127.114",
+    "x-b3-sampled": "0",
+    "x-b3-spanid": "a766b08f9a8c4939",
+    "x-b3-traceid": "ad734ecec967bf9741aa724ba172e853",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "date": "Thu, 26 Nov 2026 13:21:08 GMT",
+    "content-length": "316",
+    "connection": "keep-alive",
+    "server-timing": "cdn-cache; desc=HIT, edge; dur=5, ak_p; desc=\"1795699268554_400226727_1456285601_559_27851_5_36_-\";dur=1",
+    "x-frame-options": "allow-from *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "content-security-policy": "frame-ancestors 'self' *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "x-ua-device": "Browser",
+    "akamai-grn": "0.a7f9da17.1795699268.56cd27a1"
+  },
+  "fetched_at": "2026-11-26T13:21:08+00:00",
+  "content_hash": "1ad2cfd31844b0210bf08b0a95a9c7e4524e2b11ed16d8da4a2e6f988858fbcf",
+  "raw_len": 895,
+  "text_len": 895,
+  "text": "User-agent: *\nDisallow: *?userId*\nDisallow: *?communityId=*\nDisallow: /search*\nDisallow: *?q=*\nDisallow: *?filter_text=*\nDisallow: *&lang=*\nDisallow: *&page=*\nDisallow: *&service=*\nDisallow: *&type=*\nDisallow: *&date=*\nDisallow: *&author=*\nDisallow: *&format=*\nDisallow: *&topic=*\nDisallow: *startURL=*\nDisallow: /header-settings.json\nDisallow: /jp/header-settings.json\nDisallow: /c/*\nSitemap: https://developer.salesforce.com/sitemap.xml\nSitemap: https://developer.salesforce.com/docs-atlas-sitemap.xml\nSitemap: https://developer.salesforce.com/sample-apps/agent-script-recipes/sitemap.xml\nSitemap: https://developer.salesforce.com/workshops/sitemap.xml\n\nSitemap: https://developer.salesforce.com/docs/ssg-sitemap.xml\n\n\n# LLM and AI agent friendly content:\n# Site-wide llms.txt: https://developer.salesforce.com/llms.txt\n# Documentation llms.txt: https://developer.salesforce.com/docs/llms.txt\n",
+  "error": null,
+  "robots_allowed": true
+}

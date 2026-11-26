@@ -1,0 +1,134 @@
+{
+  "id": 52,
+  "app": "SE Ranking",
+  "hint": "seranking.com/api",
+  "category": "Data, SEO and Scraping",
+  "one_line": "SE Ranking provides a JSON REST API with API key auth (and OAuth metadata) included with subscriptions, up to 10 req/s, plus an official MCP.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "paid_required",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:MCP",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "API access requires an SE Ranking subscription (Full API is gated behind Enterprise sales), and detailed endpoint reference pages were not retrieved.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Up to 10 requests per second per /api/ overview; unit-based credit system applies.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://seranking.com/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "SEO API by SE Ranking: SEO & AEO Data at Scale",
+      "content_hash": "9fc07702e6419b58861a357a7a803e376f88982b98416734e8957d8101662346"
+    },
+    {
+      "url": "https://seranking.com/api/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "API is included with every SE Ranking subscription. To get your key, log in to your SE Ranking account",
+      "content_hash": "9fc07702e6419b58861a357a7a803e376f88982b98416734e8957d8101662346"
+    },
+    {
+      "url": "https://seranking.com/api/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "Retrieve instant, structured JSON responses with up to 10 requests per second.",
+      "content_hash": "9fc07702e6419b58861a357a7a803e376f88982b98416734e8957d8101662346"
+    },
+    {
+      "url": "https://seranking.com/subscription.html",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:36+00:00",
+      "quoted_snippet": "Full API & advanced integrations Talk to sales",
+      "content_hash": "e09ddc0b879a5698834db0d88224b4c9ca62a5aa812c0b2a99f68fe57729aaa9"
+    },
+    {
+      "url": "https://seranking.com/subscription.html",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:36+00:00",
+      "quoted_snippet": "Start free 14-day trial No credit card required",
+      "content_hash": "e09ddc0b879a5698834db0d88224b4c9ca62a5aa812c0b2a99f68fe57729aaa9"
+    },
+    {
+      "url": "https://seranking.com/subscription.html",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:36+00:00",
+      "quoted_snippet": "25K API credits & MCP access",
+      "content_hash": "e09ddc0b879a5698834db0d88224b4c9ca62a5aa812c0b2a99f68fe57729aaa9"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://seranking.com/api-documentation/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:22:32+00:00"
+    },
+    {
+      "url": "https://seranking.com/api",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:22:40+00:00"
+    },
+    {
+      "url": "https://docs.seranking.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:22:42+00:00"
+    },
+    {
+      "url": "https://developers.seranking.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:22:44+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Verify whether free trial accounts can generate API keys or if a paid subscription is strictly required, and inspect full endpoint schemas.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 67,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 10,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 67
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP",
+    "buildability": "unknown",
+    "main_blocker": "API docs URLs failed (404/DNS) and /api/ only captured the sidebar without auth or protocol details.",
+    "confidence": 0.55
+  },
+  "pass2_notes": "Targeted /api/ excerpt resolved auth_methods (api_key) and REST JSON protocol (with Postman collection and 401 on api.seranking.com). Stage 3 also hit https://seranking.com/.well-known/oauth-authorization-server. Downgraded self_serve from trial to paid_required based on 'API is included with every SE Ranking subscription' and Enterprise 'Full API & advanced integrations Talk to sales'.; Pass 1 marked auth_methods=[], api_type='unknown', and buildability='unknown'; /api/ excerpt confirms API key auth and JSON responses up to 10 req/s, and Stage 3 found /.well-known/oauth-authorization-server.; Pass 1 marked self_serve='trial', whereas /api/ states API is included with every SE Ranking subscription and Enterprise full API requires talking to sales."
+}

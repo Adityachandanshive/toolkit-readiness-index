@@ -1,0 +1,30 @@
+{
+  "url": "https://www.podio.com/robots.txt",
+  "final_url": "https://podio.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:24 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "content-security-policy": "frame-ancestors 'none'",
+    "x-podio-request-id": "e128b943",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "etag": "W/\"4169561c5065614ba0ecdc2b5ba9facc\"",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "set-cookie": "_podio_session=SHJja2Rmak9US1hmK1NYTXBDb1g4c0lXZVpUWFBtK3VoZjIyK0hKRmJFb2s5SGdGdEpHNHc3QitTZHpCWEVzbUpnaDJiZWhnTXFXM0NHamdCbGQ1KzFVY3lMV05DZjN4VXRuVERmQnBWa09NMmZYY25RQVozMXBHS21DUjI1M2stLVFrWVdSNk9WOHAwZWNERGhLQTA4a0E9PQ%3D%3D--caadf173a497adef15127216f7350d59b7637ba3; domain=.podio.com; path=/; secure; HttpOnly",
+    "x-runtime": "0.004308",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-served-by": "ip-10-40-19-13.eu-west-1.compute.internal"
+  },
+  "fetched_at": "2026-11-26T13:21:25+00:00",
+  "content_hash": "4169561c5065614ba0ecdc2b5ba9faccfba99d241378315f3f97d557e2922b0d",
+  "raw_len": 684,
+  "text_len": 684,
+  "text": "#\n# 1. A robot may not injure a human being or, through inaction, allow a\n# human being to come to harm.\n#\n# 2. A robot must obey orders given it by human beings except where such\n# orders would conflict with the First Law.\n#\n# 3. A robot must protect its own existence as long as such protection\n# does not conflict with the First or Second Law.\n#\n# Isaac Asimov, The Zeroth Law of Robotics\n\nUser-Agent: *\nDisallow: /site/en/\nDisallow: /site/cs/\nDisallow: /site/ru/\nDisallow: /site/*about/meet-the-podios\nDisallow: /webforms/\nDisallow: *?theme\nDisallow: *?return_to\nDisallow: *?locale_id\nDisallow: *?source_id\nDisallow: *?source_type\nDisallow: *?force_locale\nDisallow: *?return_type\n",
+  "error": null,
+  "robots_allowed": true
+}

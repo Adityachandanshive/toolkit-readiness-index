@@ -1,0 +1,25 @@
+{
+  "url": "https://core.telegram.org/.well-known/openid-configuration",
+  "final_url": "https://core.telegram.org/.well-known/openid-configuration",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "server": "nginx/1.30.7",
+    "date": "Thu, 26 Nov 2026 13:27:05 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "content-length": "1345",
+    "connection": "keep-alive",
+    "pragma": "no-cache",
+    "cache-control": "no-store",
+    "x-frame-options": "SAMEORIGIN",
+    "content-encoding": "gzip",
+    "strict-transport-security": "max-age=35768000"
+  },
+  "fetched_at": "2026-11-26T13:27:05+00:00",
+  "content_hash": "22db0d9c4b1a6416c4c1daab7cc738bcd3e401c8333b703e2fd6719275a55116",
+  "raw_len": 4743,
+  "text_len": 407,
+  "text": "Page not found Follow on X \nHome \nFAQ \nApps \nAPI \nProtocol \nSchema \nPage not found \nThe page has not been saved \nTelegram \nTelegram is a cloud-based mobile and desktop messaging app with a focus on security and speed. \nAbout FAQ \nPrivacy \nPress \nMobile Apps iPhone/iPad \nAndroid \nMobile Web \nDesktop Apps PC/Mac/Linux \nmacOS \nWeb-browser \nPlatform API \nTranslations \nInstant View \nAbout \nBlog \nPress \nSafety",
+  "error": null,
+  "robots_allowed": true
+}

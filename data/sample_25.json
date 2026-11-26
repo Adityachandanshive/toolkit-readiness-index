@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "sample_size": 25,
+  "strategy": "Stratified across all 10 categories (2 per category + 5 across 5 categories)",
+  "app_ids": [
+    3,
+    4,
+    6,
+    15,
+    20,
+    21,
+    26,
+    28,
+    31,
+    34,
+    41,
+    49,
+    58,
+    59,
+    67,
+    68,
+    70,
+    71,
+    77,
+    85,
+    86,
+    88,
+    93,
+    94,
+    98
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": 33,
+  "app": "LinkedIn Ads",
+  "hint": "learn.microsoft.com/linkedin/marketing",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "LinkedIn Marketing APIs cover campaigns, reporting, leads, and Pages via 3-legged OAuth 2.0, but access approval and technical protocol details remain unverified.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Getting API Access approval/tier requirements, API protocol type, webhooks, sandbox, and rate limits are not stated in the fetched excerpts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Unknown from fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "linkedin_ads",
+    "source": "https://docs.composio.dev/toolkits/linkedin_ads",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.6,
+  "evidence": [
+    {
+      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:50+00:00",
+      "quoted_snippet": "offers APIs to create LinkedIn marketing campaigns, to report campaign performance, to manage leads",
+      "content_hash": "51fa6078f25493f7150a70e4757ff3668283f4a7669053155f77f8750e5f1e8e"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:50+00:00",
+      "quoted_snippet": "With Advertising APIs, streamline your campaign management, audience targeting, and track performance to optimize advertising efforts.",
+      "content_hash": "51fa6078f25493f7150a70e4757ff3668283f4a7669053155f77f8750e5f1e8e"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:54+00:00",
+      "quoted_snippet": "The Member Auth uses the 3-legged OAuth code flow.",
+      "content_hash": "8ea0790066fc81c8259d3f3a22e920d591579d93bdd84286460e22197d9b61f0"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:54+00:00",
+      "quoted_snippet": "The LinkedIn API uses OAuth 2.0 for member (user) authorization and API authentication.",
+      "content_hash": "8ea0790066fc81c8259d3f3a22e920d591579d93bdd84286460e22197d9b61f0"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:54+00:00",
+      "quoted_snippet": "For example, Marketing APIs you must use Member Authorization explained above.",
+      "content_hash": "8ea0790066fc81c8259d3f3a22e920d591579d93bdd84286460e22197d9b61f0"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Getting API Access requirements (potentially partner/approval gated), API protocol, webhooks, sandbox, and rate limits require reading the unretrieved subpages.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 15,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 15
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "Access approval/tier requirements, API protocol type, webhooks, sandbox, and rate limits are not stated in the fetched text.",
+    "confidence": 0.6
+  },
+  "pass2_notes": "Targeted excerpts and Stage 3 probes (api.microsoft.com SSL hostname mismatch) add no new details on access gating, protocol, webhooks, or sandbox beyond OAuth 2.0 and marketing API scope."
+}

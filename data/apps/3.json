@@ -1,0 +1,119 @@
+{
+  "id": 3,
+  "app": "Pipedrive",
+  "hint": "pipedrive.com",
+  "category": "CRM and Sales",
+  "one_line": "14-day no-card trial with broad REST API (v1/v2 OpenAPI 3), API token and OAuth 2.0 auth, webhooks, and official Pipedrive MCP.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Pipedrive MCP (community: WillDent/pipedrive-mcp-server)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Pricing page returned HTTP 403; developer sandbox requires submitting a request, public apps require an app approval process, and rate limit numbers are not in excerpt.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "pipedrive",
+    "source": "https://docs.composio.dev/toolkits/pipedrive",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.87,
+  "evidence": [
+    {
+      "url": "https://developers.pipedrive.com/docs/api/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:11+00:00",
+      "quoted_snippet": "The API is stateless – all requests are validated against an API token.",
+      "content_hash": "9b135ef2c908a3ce7eec06425db5f02bcd0f08a7426a514ef3bd44abf01734a7"
+    },
+    {
+      "url": "https://developers.pipedrive.com/docs/api/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:11+00:00",
+      "quoted_snippet": "Go to the Developer Sandbox Account page to learn more and request your own sandbox account.",
+      "content_hash": "9b135ef2c908a3ce7eec06425db5f02bcd0f08a7426a514ef3bd44abf01734a7"
+    },
+    {
+      "url": "https://developers.pipedrive.com/docs/api/v1",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:11+00:00",
+      "quoted_snippet": "This reference helps you implement the RESTful Pipedrive API.",
+      "content_hash": "9b135ef2c908a3ce7eec06425db5f02bcd0f08a7426a514ef3bd44abf01734a7"
+    },
+    {
+      "url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:19+00:00",
+      "quoted_snippet": "The API token must be provided in the x-api-token header for all requests",
+      "content_hash": "ef2b0d0007941a71fdefdba236f7d564ea1e01d5394838d25b967b9dd1e0e132"
+    },
+    {
+      "url": "https://pipedrive.com",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:34+00:00",
+      "quoted_snippet": "14-day free trial, no credit card required",
+      "content_hash": "531471fa2691705eba9f9971908ba567389824a5d4ec431bdf1d3c55f1b5506e"
+    },
+    {
+      "url": "https://pipedrive.com",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:34+00:00",
+      "quoted_snippet": "Features Pipedrive AI Pricing Integrations API MCP Product updates",
+      "content_hash": "531471fa2691705eba9f9971908ba567389824a5d4ec431bdf1d3c55f1b5506e"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.pipedrive.com/en/pricing",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:21:26+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 80,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 80
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Pipedrive MCP (listed in product features)",
+    "buildability": "ready_now",
+    "main_blocker": "Pricing page returned HTTP 403; sandbox account requires requesting access and rate limit numbers are not in excerpt.",
+    "confidence": 0.87
+  },
+  "pass2_notes": "Core verdict confirmed; standardized existing_mcp prefix to 'official: Pipedrive MCP' and noted WillDent/pipedrive-mcp-server. Stage 3 probe to /v1/deals returned 401 JSON. Note readme.io TOC also references an App approval process for public marketplace apps.; Pass 1 omitted the required 'official:' prefix on existing_mcp and missed Stage 3 community GitHub MCP repos (e.g., WillDent/pipedrive-mcp-server)."
+}

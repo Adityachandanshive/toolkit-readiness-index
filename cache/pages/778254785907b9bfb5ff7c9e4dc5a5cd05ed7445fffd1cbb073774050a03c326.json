@@ -1,0 +1,32 @@
+{
+  "url": "https://sendgrid.com/robots.txt",
+  "final_url": "https://www.twilio.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=ISO-8859-1",
+  "headers": {
+    "content-type": "text/plain; charset=ISO-8859-1",
+    "content-length": "976",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:22:10 GMT",
+    "content-security-policy-report-only": "frame-ancestors 'self' https://console.twilio.com;report-uri https://www.twilio.com/console/api/cspr",
+    "access-control-allow-origin": "*",
+    "cache-control": "max-age=3600,stale-while-revalidate=3600,stale-if-error=3600,public,immutable",
+    "content-disposition": "inline",
+    "set-cookie": "server-identity=; Domain=www.twilio.com; Expires=Fri, 27 Nov 2026 13:22:10 GMT; Secure; HttpOnly; Path=/, identity=; Domain=www.twilio.com; Expires=Fri, 27 Nov 2026 13:22:10 GMT; Secure; HttpOnly; Path=/, tw-visitor=eyJjcnlwdG9JZCI6NCwia2V5SWQiOiJ2aXNpdG9yRW5jcnlwdGlvbktleSIsIm5vbmNlIjoiSUp6ZG05ZE1IUDl0MU9iNyIsInBheWxvYWQiOiJMNUpwSXhOc2RDQVhZTWxqbUN0bmppc1YyUXFhVUVoeWhPSFZZVkI3eWJxNWUrUHpDRG5VcHRYM1BXZEhkdzJqdk9FPSIsImFkZGl0aW9uYWxEYXRhIjoiZEc5aFdWazNkMkpMVG5kQmNFOXJWalp0WjNCUWFrNHpSMVZYVlZSUFRXMD0ifQ==; Domain=www.twilio.com; Expires=Fri, 26 Nov 2027 13:22:10 GMT; Secure; HttpOnly; Path=/",
+    "t-request-id": "RQ322a3d1452af4819b50726bebc23941e",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "content-security-policy": "frame-ancestors 'self' https://*.twilio.com https://www.twilio.com;report-uri https://www.twilio.com/console/api/cspr",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 78fea82dcb391bc1f6d27d1a20a9277e.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P2",
+    "x-amz-cf-id": "1B-yOKSqk8IuXDH8FkbGJEz-trhe3-G_gvAPSStvq0_vJ78CIF90kA=="
+  },
+  "fetched_at": "2026-11-26T13:22:09+00:00",
+  "content_hash": "8a61d4ade19db83d41254c1a0b46f012c604985193e9aceb127a90be39407525",
+  "raw_len": 976,
+  "text_len": 976,
+  "text": "User-agent: *\n\n#Twilio AI Agent Permissions\nContent-Signal: ai-train=no, search=yes, ai-input=yes\n\nDisallow: /resources/\nDisallow: /azure\nDisallow: /search\nDisallow: /help/search\n\n# 'Allow' - nonstandard REP Directive\nAllow: /docs/libraries/reference/twilio-php/index.html\nAllow: /docs/libraries/reference/twilio-node/index.html\nAllow: /docs/libraries/reference/twilio-java/index.html\nAllow: /docs/libraries/reference/twilio-ruby/index.html\nAllow: /docs/libraries/reference/twilio-python/index.html\nAllow: /docs/libraries/reference/twilio-csharp/index.html\n\nDisallow: /docs/libraries/reference/twilio-php/\nDisallow: /docs/libraries/reference/twilio-node/\nDisallow: /docs/libraries/reference/twilio-java/\nDisallow: /docs/libraries/reference/twilio-ruby/\nDisallow: /docs/libraries/reference/twilio-python/\nDisallow: /docs/libraries/reference/twilio-csharp/\nDisallow: /docs/admin/\nDisallow: /en-us/test\nDisallow: /en-us/personalized-solutions\n\nUser-agent: Swiftbot\nCrawl-delay: 1",
+  "error": null,
+  "robots_allowed": true
+}

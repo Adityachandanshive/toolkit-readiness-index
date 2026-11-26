@@ -1,0 +1,43 @@
+{
+  "app_id": 21,
+  "app": "Slack",
+  "probed_at": "2026-11-26T13:27:04+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://api.slack.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://api.slack.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://api.slack.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://api.slack.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://api.slack.com/.well-known/openid-configuration",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://slack.com/api/auth.test",
+    "final_url": "https://slack.com/api/auth.test",
+    "http_status": 200,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:27:04+00:00"
+  },
+  "github_mcp_repos": []
+}

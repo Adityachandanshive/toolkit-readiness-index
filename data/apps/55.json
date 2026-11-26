@@ -1,0 +1,110 @@
+{
+  "id": 55,
+  "app": "Apify",
+  "hint": "docs.apify.com",
+  "category": "Data, SEO and Scraping",
+  "one_line": "Apify provides a broad v2 REST API with Bearer/API-key/OAuth auth, OpenAPI JSON/YAML specs, webhooks, an official MCP server, and a free no-card tier.",
+  "auth_methods": [
+    "bearer_token",
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://docs.apify.com/api/openapi.json",
+    "existing_mcp": "official:Apify MCP server",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Per-second request rate limits enforced with HTTP 429 rate-limit-exceeded responses.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "apify",
+    "source": "https://docs.composio.dev/toolkits/apify",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://docs.apify.com",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:45+00:00",
+      "quoted_snippet": "The official Python library to access the Apify API, with automatic retries, async support, and comprehensive API coverage.",
+      "content_hash": "c5dac7428cc2a50eaadeb8b3563565e902789402e764552f97a57feae33e88d9"
+    },
+    {
+      "url": "https://docs.apify.com/api/v2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:34+00:00",
+      "quoted_snippet": "Bearer token provided in the `Authorization` header",
+      "content_hash": "071f00bb60231c8bcd5133a0fe54d8a407f3fae6e15fefd59da769abe5d5ac97"
+    },
+    {
+      "url": "https://docs.apify.com/api/v2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:34+00:00",
+      "quoted_snippet": "Use your API token to authenticate requests.",
+      "content_hash": "071f00bb60231c8bcd5133a0fe54d8a407f3fae6e15fefd59da769abe5d5ac97"
+    },
+    {
+      "url": "https://docs.apify.com/api/v2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:34+00:00",
+      "quoted_snippet": "* [JSON](https://docs.apify.com/api/openapi.json)",
+      "content_hash": "071f00bb60231c8bcd5133a0fe54d8a407f3fae6e15fefd59da769abe5d5ac97"
+    },
+    {
+      "url": "https://docs.apify.com/api/v2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:34+00:00",
+      "quoted_snippet": "- [Webhooks](https://docs.apify.com/api/v2/webhooks-webhooks.md)",
+      "content_hash": "071f00bb60231c8bcd5133a0fe54d8a407f3fae6e15fefd59da769abe5d5ac97"
+    },
+    {
+      "url": "https://apify.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:42+00:00",
+      "quoted_snippet": "Start for free No credit card required.",
+      "content_hash": "b282a807d7268e0c034aa70d5b449f9d60309b08a4134423d8a589428363813e"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 100,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 100
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Apify MCP server",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Auth mechanism and HTTP protocol details are in sub-pages (e.g. getting-started.md) not included in fetched text.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Resolved Pass 1 unknowns: docs.apify.com/api/v2 explicitly documents Bearer Auth, API Key (token query param), OpenAPI JSON/YAML download links, webhooks, and 429 rate limits. Stage 3 also found https://apify.com/openapi.json and https://apify.com/.well-known/oauth-authorization-server. Upgraded buildability to ready_now.; Pass 1 marked auth_methods=[], api_type='unknown', openapi_spec_url=null, buildability='ready_with_caveats', and needs_human=true; targeted /api/v2 docs and Stage 3 probes resolve all of these."
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://developers.klaviyo.com/en/docs/getting_started",
+  "final_url": "https://developers.klaviyo.com/en/docs/getting_started",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:56 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "link": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt\", </.well-known/api-catalog>; rel=\"api-catalog\"",
+    "set-cookie": "docs_bucket=79; Max-Age=2592000; Path=/; Secure; SameSite=Lax",
+    "vary": "Accept, Cookie",
+    "content-security-policy-report-only": "default-src * 'unsafe-inline' 'unsafe-eval' data: blob:; report-uri https://www.klaviyo.com/csp/",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a60932fa0fc28575-BOM"
+  },
+  "fetched_at": "2026-11-26T13:21:56+00:00",
+  "content_hash": "a5a252cff63b8fbccc55fa8a022fd534f1005808d5bfc49a69bb431359b7fbe5",
+  "raw_len": 25683,
+  "text_len": 1720,
+  "text": "Page not found | Klaviyo API Reference Skip to content An index of every page is at https://developers.klaviyo.com/llms.txt. \nDevelopers Home \nGuides \nAPI Reference \nAgents \nSearch the docs \nv2026-10-15 v2026-10-15 Latest \nv2026-07-15 \nv2026-04-15 \nv2026-01-15 \nv2025-10-15 \nv2025-07-15 \nv2025-04-15 \nv2025-01-15 \nChangelog \nHelp Center \nCommunity \nWe couldn't find that page \nThe page may have been moved, renamed or removed. \nBrowse the API reference \nIf you're an agent, llms.txt lists every resource in the reference, with links to each endpoint's Markdown page. \nPower smarter digital relationships \nSign up for our developer newsletter \nGet the latest API updates, product announcements, developer tool updates, and more sent right to your inbox. \nBy entering your information and clicking “Sign up,” you consent to receive marketing emails (such as newsletters, blog posts, webinars, event invitations and new product updates) from Klaviyo from time to time. You can unsubscribe at any time by clicking on the “Unsubscribe” link at the bottom of our emails. For more information on how we process your personal information and what rights you have in this respect, please see our Privacy Policy . \nAPI docs \nAPI overview \nEvents \nProfiles \nLists \nMetrics \nFlows \nResources \nDeveloper forum (opens in a new tab) \nChangelog \nSDK overview \nHelp center (opens in a new tab) \nContact us (opens in a new tab) \nAbout Klaviyo (opens in a new tab) \nPrivacy Policy (opens in a new tab) \nGuides \nGet started \nInstall SDKs \nSet up your AI agent \nFor agents \nllms.txt \nllms-full.txt \nOpenAPI spec \nMCP server \nAgent skills \nTerms and Privacy (opens in a new tab) \nTrademarks (opens in a new tab) \nSecurity (opens in a new tab)",
+  "error": "http_404",
+  "robots_allowed": true
+}

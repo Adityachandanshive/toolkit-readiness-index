@@ -1,0 +1,31 @@
+{
+  "url": "https://developers.pipedrive.com/docs/api/v1",
+  "final_url": "https://developers.pipedrive.com/docs/api/v1",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:09 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-ray": "a60931d3fcbf4198-BOM",
+    "cf-cache-status": "DYNAMIC",
+    "cache-control": "s-maxage=31536000",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-nextjs-cache": "HIT",
+    "x-powered-by": "Next.js",
+    "x-xss-protection": "1; mode=block",
+    "content-encoding": "gzip",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:21:11+00:00",
+  "content_hash": "9b135ef2c908a3ce7eec06425db5f02bcd0f08a7426a514ef3bd44abf01734a7",
+  "raw_len": 1794528,
+  "text_len": 2932,
+  "text": "Pipedrive API Reference and Documentation \nAPI Reference \nAPI Reference Getting started \nEndpoints Activities \nActivity fields \nActivity types \nBeta \nBilling \nCall logs \nChannels \nCurrencies \nDeal fields \nDeal installments \nDeal products \nDeals \nFiles \nFilters \nGoals \nItem search \nLead fields \nLead labels \nLeads \nLead sources \nLegacy teams \nMailbox \nMeetings \nNote fields \nNotes \nOAuth 2.0 \nOrganization fields \nOrganization relationships \nOrganizations \nPermission sets \nPerson fields \nPersons \nPipelines \nProduct fields \nProducts \nProject boards \nProject fields \nProject phases \nProjects \nProject templates \nRecents \nRoles \nStages \nTasks \nUser connections \nUsers \nUser settings \nWebhooks \nAPI Reference \nThis reference helps you implement the RESTful Pipedrive API. This API uses a JSON format for output and is capable of handling CORS (Cross-Origin Resource Sharing) requests. The API is stateless – all requests are validated against an API token. The API token can be obtained manually from the Pipedrive app. \nOpenAPI 3 \nYou can click on the \"Run in Postman\" button below to interact with our API. We have a tutorial for using Pipedrive API in Postman or Insomnia, but if you prefer to use a different tool, you can always import our OpenAPI 3 specification files (available for both v1 and v2 APIs) into your tool of choice. See this article to learn more about Pipedrive API v2. Keep in mind that we'll occasionally update our OpenAPI 3 specification files, so you might need to re-import them from time to time. For ready-to-use SDKs, read below under \"Client libraries\". \nRun in Postman \nNotice! \nPipedrive's API and extension points cover the majority of our core product's functionality. As our product is constantly growing, so is our API. To be up to date with new additions and updates, please check out and subscribe to our Changelog . \nTo test your applications, we recommend creating a new, separate Pipedrive account for sandboxing purposes. Go to the Developer Sandbox Account page to learn more and request your own sandbox account. \nDeveloper Documentation \nSee Pipedrive Developer Documentation for more information. \nWant to create an app using Pipedrive API? \nLearn about what types of apps you can create, check out our coding tutorials and start creating your own app. \nClient libraries \nWe offer two official Pipedrive API client libraries: Node.js and PHP . \nSubscribe to Pipedrive’s Developer Newsletter \nYour email address \nSubscribe \nWe promise not to send you any marketing materials or spam, just developer news. \nPipedrive \nAbout Pricing Jobs Blog Newsroom \nProduct \nSales software Features Privacy and security Marketplace Status API \nDiscover \nPartner Program Sales Pipeline Course What is CRM? CRM Comparison Resources \nHelp Center \nKnowledge Base Academy Support ( Available now ) \n© 2026 Pipedrive Terms of Service Privacy Notice Site map Cookie Notice \nPipedrive is a Web-based Sales CRM.",
+  "error": null,
+  "robots_allowed": true
+}

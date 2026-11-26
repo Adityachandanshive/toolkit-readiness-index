@@ -229,3 +229,44 @@ def test_source_hierarchy_prioritizes_official_docs() -> None:
     )
     sorted_rec = enforce_source_hierarchy(rec)
     assert sorted_rec.evidence[0].source_type == "official_api_docs"
+
+
+def test_scaffold_parses_full_and_truncated_openapi() -> None:
+    from src.scaffold import scaffold_from_openapi
+
+    rec = AppRecord(
+        id=95,
+        app="Reducto",
+        category="AI, Research and Media-native",
+        one_line="Document parsing API.",
+        buildability="ready_now",
+        composio_toolkit_exists=_dummy_catalog(),
+        confidence=0.95,
+        evidence=[_valid_evidence()],
+    )
+    truncated = '{"openapi":"3.1.0","paths":{"/parse":{"post":{"summary":"Parse doc","operationId":"parse_doc","requestBody":{"required":true,"content":{"application/json":{}}}}},"/split":{"post":{"summary":"Split"'
+    tools = scaffold_from_openapi(rec, truncated)
+    assert len(tools) == 1
+    assert tools[0]["tool_name"] == "REDUCTO_PARSE_DOC"
+    assert tools[0]["method"] == "POST"
+    assert tools[0]["path"] == "/parse"
+
+
+def test_all_100_records_and_offline_outputs_exist() -> None:
+    root = Path(__file__).resolve().parent.parent
+    apps_dir = root / "data" / "apps"
+    files = sorted(apps_dir.glob("*.json"))
+    assert len(files) == 100
+    for f in files:
+        rec = AppRecord.model_validate_json(f.read_text(encoding="utf-8"))
+        assert rec.verification_status in {
+            "human_reviewed",
+            "pending_human_review",
+            "not_independently_verified",
+        }
+    assert (root / "data" / "results_pass1.json").exists()
+    assert (root / "data" / "results_pass2.json").exists()
+    assert (root / "data" / "results.json").exists()
+    assert (root / "docs" / "index.html").exists()
+    assert (root / "llms.txt").exists()
+

@@ -1,0 +1,24 @@
+{
+  "url": "https://developers.salesforce.com/",
+  "final_url": "https://developers.salesforce.com/",
+  "http_status": 403,
+  "content_type": "text/html",
+  "headers": {
+    "server": "AkamaiGHost",
+    "mime-version": "1.0",
+    "content-type": "text/html",
+    "content-length": "379",
+    "expires": "Thu, 26 Nov 2026 13:22:35 GMT",
+    "cache-control": "max-age=0, no-cache, no-store",
+    "pragma": "no-cache",
+    "date": "Thu, 26 Nov 2026 13:22:35 GMT",
+    "connection": "keep-alive"
+  },
+  "fetched_at": "2026-11-26T13:22:34+00:00",
+  "content_hash": "c71bcf537723b90237072211e60919165df5752cd1c221c92dcb4726b66a444f",
+  "raw_len": 379,
+  "text_len": 220,
+  "text": "Access Denied Access Denied \nYou don't have permission to access \"http://developers.salesforce.com/\" on this server. Reference #18.aef9da17.1795699355.aa610a46 https://errors.edgesuite.net/18.aef9da17.1795699355.aa610a46",
+  "error": "http_403",
+  "robots_allowed": true
+}

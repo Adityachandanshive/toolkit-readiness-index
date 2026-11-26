@@ -1,0 +1,26 @@
+{
+  "url": "https://ipayx.ai/.well-known/oauth-authorization-server",
+  "final_url": "https://www.ipayx.ai/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/octet-stream",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:37 GMT",
+    "content-type": "application/octet-stream",
+    "content-length": "509",
+    "connection": "keep-alive",
+    "etag": "\"b3214b631aa4d674041bafc4b031e7c7\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-content-type-options": "nosniff",
+    "x-deployment-id": "psr2.918c0187-9e3a-4339-9bd0-1988c5c1a699.1796304456.qLGNWLuym0KZtc1GD7BvpCur7X9VovBVAhXuce2yOsE",
+    "server": "cloudflare",
+    "cf-ray": "a6093b481e1cfaff-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:36+00:00",
+  "content_hash": "a84a3fda27b0ddabc0e4436eda87a664b25ce100ea4163486e4c4278f4502721",
+  "raw_len": 509,
+  "text_len": 509,
+  "text": "{\n  \"issuer\": \"https://www.ipayx.ai\",\n  \"authorization_endpoint\": \"https://www.ipayx.ai/oauth/authorize\",\n  \"token_endpoint\": \"https://www.ipayx.ai/oauth/token\",\n  \"userinfo_endpoint\": \"https://www.ipayx.ai/oauth/me\",\n  \"response_types_supported\": [\"code\"],\n  \"grant_types_supported\": [\"authorization_code\"],\n  \"code_challenge_methods_supported\": [\"S256\"],\n  \"token_endpoint_auth_methods_supported\": [\"client_secret_post\", \"client_secret_basic\", \"none\"],\n  \"scopes_supported\": [\"audit:read\", \"audit:write\"]\n}\n",
+  "error": null,
+  "robots_allowed": true
+}

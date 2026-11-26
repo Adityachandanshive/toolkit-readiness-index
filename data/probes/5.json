@@ -1,0 +1,87 @@
+{
+  "app_id": 5,
+  "app": "Twenty",
+  "probed_at": "2026-11-26T13:26:56+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.twenty.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.twenty.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.twenty.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://twenty.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://twenty.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://twenty.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.twenty.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.twenty.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://twenty.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://twenty.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.twenty.com/",
+    "final_url": "https://api.twenty.com/",
+    "http_status": 200,
+    "www_authenticate": "",
+    "content_type": "text/html; charset=utf-8",
+    "probed_at": "2026-11-26T13:26:55+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "mhenry3164/twenty-crm-mcp-server",
+      "html_url": "https://github.com/mhenry3164/twenty-crm-mcp-server",
+      "stars": 109,
+      "description": "A Model Context Protocol (MCP) server for Twenty CRM integration. Enables natural language interactions with your CRM data through Claude an"
+    },
+    {
+      "full_name": "Jdu278/twenty-mcp-server",
+      "html_url": "https://github.com/Jdu278/twenty-mcp-server",
+      "stars": 14,
+      "description": ""
+    },
+    {
+      "full_name": "KonstiDoll/twenty-crm-mcp-server",
+      "html_url": "https://github.com/KonstiDoll/twenty-crm-mcp-server",
+      "stars": 9,
+      "description": "A clean, GraphQL-based Model Context Protocol server for Twenty CRM. Enables natural language interactions with your CRM data through Claude"
+    }
+  ]
+}

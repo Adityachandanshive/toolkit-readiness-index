@@ -1,0 +1,118 @@
+{
+  "id": 54,
+  "app": "MrScraper",
+  "hint": "docs.mrscraper.com",
+  "category": "Data, SEO and Scraping",
+  "one_line": "MrScraper offers a REST scraping/search API with API tokens, webhooks, x402 OpenAPI specs, an official MCP server, and a card-required trial.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": "https://docs.mrscraper.com/x402/circle/openapi.json",
+    "existing_mcp": "official:MrScraper MCP Server",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Requires a credit card to start the 7-day / 1,000-token trial before $99/month billing; standard non-x402 API reference body was not fetched in full.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "20 concurrent requests on Essential ($99/mo); 200 concurrent requests on Enterprise.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "mrscraper",
+    "source": "https://docs.composio.dev/toolkits/mrscraper",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://docs.mrscraper.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:36+00:00",
+      "quoted_snippet": "Webhook Send scraper results directly to external services through webhooks.",
+      "content_hash": "ad72f92648b959440ebb0b24f19c6f8c96dccc5ba5c6113aa859b49eda7e5108"
+    },
+    {
+      "url": "https://docs.mrscraper.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:36+00:00",
+      "quoted_snippet": "Learn how tokens work and create an API token for authentication.",
+      "content_hash": "ad72f92648b959440ebb0b24f19c6f8c96dccc5ba5c6113aa859b49eda7e5108"
+    },
+    {
+      "url": "https://docs.mrscraper.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:36+00:00",
+      "quoted_snippet": "Activate a scraper as an API endpoint and run it programmatically.",
+      "content_hash": "ad72f92648b959440ebb0b24f19c6f8c96dccc5ba5c6113aa859b49eda7e5108"
+    },
+    {
+      "url": "https://docs.mrscraper.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:40+00:00",
+      "quoted_snippet": "Official MrScraper MCP server for retrieving web pages, web search, and account usage.",
+      "content_hash": "acb596b2cd79948dd87f736e3a5149f17a7d904eaed1d7be2d644f64b1c23c4d"
+    },
+    {
+      "url": "https://docs.mrscraper.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:40+00:00",
+      "quoted_snippet": "Request and response schemas, examples, payment headers, and USDC pricing for scraperAPI and webSearch through Circle Gateway.",
+      "content_hash": "acb596b2cd79948dd87f736e3a5149f17a7d904eaed1d7be2d644f64b1c23c4d"
+    },
+    {
+      "url": "https://mrscraper.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:43+00:00",
+      "quoted_snippet": "New accounts start with a 7-day free trial and 1,000 tokens. A card is required to start.",
+      "content_hash": "68e41f7166053679af0596fef959ff6cd6cb2b26e43ec5bdfef5e9d1629f9392"
+    },
+    {
+      "url": "https://mrscraper.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:43+00:00",
+      "quoted_snippet": "MrScraper Pricing: Start Free, Plans From $99/Month",
+      "content_hash": "68e41f7166053679af0596fef959ff6cd6cb2b26e43ec5bdfef5e9d1629f9392"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 84,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 14,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 84
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "unknown",
+    "api_breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP Server",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Only the docs overview was fetched; exact API protocol and endpoint schemas on the API Reference page were not captured.",
+    "confidence": 0.7
+  },
+  "pass2_notes": "Downgraded self_serve from free_self_serve to trial because mrscraper.com/pricing states 'A card is required to start' for the 7-day / 1,000-token trial. Resolved api_type to rest and populated x402 OpenAPI spec URL and webhook support from /llms.txt and docs overview.; Pass 1 marked self_serve='free_self_serve'; /pricing reveals a 7-day / 1,000-token trial requiring a credit card before charging $99/month.; Pass 1 marked api_type='unknown', openapi_spec_url=null, and needs_human=true; /llms.txt links x402 OpenAPI JSON specs and api.mrscraper.com returns JSON 200."
+}

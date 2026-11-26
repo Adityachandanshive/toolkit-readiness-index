@@ -1,0 +1,33 @@
+{
+  "url": "https://developers.cloudflare.com/.well-known/openid-configuration",
+  "final_url": "https://developers.cloudflare.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:27 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "reporting-endpoints": "cf-zpiaekfvgajwrput=\"https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=K2tE2eFgZFRw.w181Bo_HVjVq4VGdzvc4V.1eXcUQpM-1795699647.636678-1.0.1.1-Roo8E14VTZl8lr9cYwCI8kGqgRdqFrxnCdzPGoqgYhCVdtKaYhEoE3PqDGTqpmf0kS8bdV0NgIKxws1Idp.z80GYCaBaCRrBWny.7u7UepdRcPnnSmwFf.pAa9F0Z.x1KWcmu0JIsiErCHkEXi9lEBBK962LuPVic1yRLocYC_ZfXwRzaJx_qNQ7Nc.ZRZCZr621rK04NA92ifHwl7aXFA\"",
+    "strict-transport-security": "max-age=15552000; preload",
+    "x-content-type-options": "nosniff",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "vary": "accept-encoding",
+    "content-security-policy": "form-action 'self'; frame-src 'self' company-target.com *.company-target.com cloudflarestream.com *.cloudflarestream.com youtube-nocookie.com *.youtube-nocookie.com videodelivery.net *.videodelivery.net cloudflare.com *.cloudflare.com; frame-ancestors 'self' cloudflare.com *.cloudflare.com; script-src 'self' cloudflarestream.com *.cloudflarestream.com cloudflareinsights.com *.cloudflareinsights.com cloudflare.com *.cloudflare.com google.com *.google.com demandbase.com *.demandbase.com bizible.com *.bizible.com jsdelivr.net *.jsdelivr.net 'wasm-unsafe-eval' 'unsafe-inline'; report-uri https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=K2tE2eFgZFRw.w181Bo_HVjVq4VGdzvc4V.1eXcUQpM-1795699647.636678-1.0.1.1-Roo8E14VTZl8lr9cYwCI8kGqgRdqFrxnCdzPGoqgYhCVdtKaYhEoE3PqDGTqpmf0kS8bdV0NgIKxws1Idp.z80GYCaBaCRrBWny.7u7UepdRcPnnSmwFf.pAa9F0Z.x1KWcmu0JIsiErCHkEXi9lEBBK962LuPVic1yRLocYC_ZfXwRzaJx_qNQ7Nc.ZRZCZr621rK04NA92ifHwl7aXFA; report-to cf-zpiaekfvgajwrput",
+    "report-to": "{\"group\":\"cf-zpiaekfvgajwrput\",\"max_age\":86400,\"endpoints\":[{\"url\":\"https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=K2tE2eFgZFRw.w181Bo_HVjVq4VGdzvc4V.1eXcUQpM-1795699647.636678-1.0.1.1-Roo8E14VTZl8lr9cYwCI8kGqgRdqFrxnCdzPGoqgYhCVdtKaYhEoE3PqDGTqpmf0kS8bdV0NgIKxws1Idp.z80GYCaBaCRrBWny.7u7UepdRcPnnSmwFf.pAa9F0Z.x1KWcmu0JIsiErCHkEXi9lEBBK962LuPVic1yRLocYC_ZfXwRzaJx_qNQ7Nc.ZRZCZr621rK04NA92ifHwl7aXFA\"}]}",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093b0dba8079fc-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:27+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

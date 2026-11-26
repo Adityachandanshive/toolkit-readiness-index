@@ -1,0 +1,30 @@
+{
+  "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+  "final_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "age": "531",
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "public, s-maxage=60, stale-while-revalidate=86400, stale-if-error=86400",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:12:25 GMT",
+    "vary": "Cookie, Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 8c1a9dfa61284dda7b526c5fbe6c11b6.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "RbGXr7hNTFnk3WSs5iuVhP9ttkS4QOgIXw4oyvbTW3c0j_MgmdJ9tg==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-amzn-requestid": "0c1c31b9-5652-4f67-a8f1-2e969eaf5f9c",
+    "x-amzn-trace-id": "Root=1-6b083039-07d7ef702913b8d6257d5444;Parent=522c41b1c6fcf7ce;Sampled=0;Lineage=1:cc894ebc:0",
+    "x-cache": "Hit from cloudfront",
+    "x-request-id": "cds-02f6b1de-7783-4830-afbd-4b3a53bea7f0",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:21:17+00:00",
+  "content_hash": "eb704d3c857fa3530b3123e5e873fb47436fa3aa7beef16a2fb376d4effe96eb",
+  "raw_len": 404487,
+  "text_len": 4225,
+  "text": "Authentication | Intercom and Fin Developer Platform Skip to content \nInstallation \nDocs \nAPI Reference \nDeveloper Hub \nApp Store \nSearch CMD+K \nVersion All versions \nGet Started \nOverview \nSet up a Workspace \nAuthentication \nBuild an App \nBuild a Messenger App \nBuild an App using Sheets \nBuild an Inbox App \nDeveloper Guides \nMessenger \nInbox \nContacts \nTickets \nHelp Center \nReporting \nUsing the APIs \nWebhooks \nFin Agent API \nNews Center Domains \nModel Context Protocol (MCP) \nReferences \nObject Model \nREST API Reference \nCanvas Kit Reference \nWebhook Topics \nPublic Apps & App Store \nConfigure OAuth \nBuild and Publish Apps \nApp Store Guidelines \nHome / Authentication \nAuthentication \nCopy \nTo access the Intercom API, you have two authentication options depending on whether you app is public or private. \nAn Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app. \nOAuth is for if you're building a public app that accesses other people's Intercom data. \nAccess Tokens \nAccess Tokens can be used for the following cases: \nYou want to use the API to build a private Intercom app \nYou want to run scripts to create or get data from your Intercom workspace \nYou want to use the API to programmatically automate certain actions in your Intercom workspace \nIn all of these cases, the data you are accessing is your own team's customer data. \nHow to get your Access Token \nWe provide you with an Access Token as soon as you create an app on your workspace. \nYou can find your Access Token in the Configure > Authentication section in your app within the Developer Hub . \nIt is also visible on the Test & Publish > Your Workspaces page. This displays workspaces that have the app installed. More about how this works can be found in the Installing & Uninstalling Apps guide . \nAccess Tokens are issued to a teammate \nAn Access Token is issued to the teammate who installed the app on the workspace, or who last regenerated the token. Its access to conversations is limited by that teammate's conversation access, in addition to the app's scopes. See Conversation access is limited by the installing teammate . \nNever give your Access Token to a third-party \nYour Access Token can give access to your private Intercom data and should be treated like a password. If an app provider asks you for your Access Token, please do not provide it. Instead, let us know - apps are required to use OAuth rather than asking users for Access Tokens. \nOAuth \nYou should use OAuth if: \nYou are requesting access to other people's Intercom accounts/data (for example, through an integration you've built) \nYou currently ask people for their API Keys to request resources on their behalf \nYou want to make it easier for your customers to share their customers' data with you \nOAuth Flow Getting Started with OAuth \nTo set up and test the OAuth installation flow in your development workspace by following this tutorial . \nNever ask users for their Access Token \nAsking your users for their Access Tokens rather than implementing OAuth is against our terms of service and may result in your API access being revoked. \nHow to use the token \nOnce you have a token, whether an access token or a token via the OAuth process, simply provide it as an Authorization:Bearer header in your requests, as shown below. If you want to go deeper on how the Authorization:Bearer header works please check out the full spec here . \n$ curl \\ -s https://api.intercom.io/users/5321a20f72cdbb4192000013 \\ -H 'Authorization:Bearer <access_token>' \\ -H 'Accept:application/json' \nAlternatively, helper functions are provided in some of our SDKs to authorize via Access Tokens. This means you don't need to specify the header explicitly - it's all done under the hood. \nintercom = Intercom :: Client .new(token: '<access_token>' ); \n{ \"token\" : '<access_token>' } \nvar client = new Intercom . Client ({ token: '<access_token>' }); \nWas this page helpful? \nSet up a Workspace \nPrevious page \nBuild a Messenger App \nNext page \nOn this page \nAccess Tokens How to get your Access Token OAuth Getting Started with OAuth How to use the token \nYour privacy choices \nPrivacy Policy \n© 2026 Intercom",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,129 @@
+{
+  "id": 14,
+  "app": "Front",
+  "hint": "front.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Broad REST API with OAuth2/Bearer auth and API tokens, webhooks, and a 14-day free trial.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token",
+    "api_key"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP Server and Admin MCP Server listed in Front Guides",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "OAuth supports authorization code grant only; sandbox availability and base rate limits are not shown in excerpts (rate limit increase add-on costs $200/mo per 100 req/min via Sales).",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "API Rate Limit Increase add-on is $200 per 100 API requests/min per month (Talk to Sales); base rate limits page was not excerpted.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "front",
+    "source": "https://docs.composio.dev/toolkits/front",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://dev.frontapp.com/docs/getting-started",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:32+00:00",
+      "quoted_snippet": "Contacts List contacts get Create contact post Merge contacts post",
+      "content_hash": "b878578f7f09fab24f338a51653ebc8f0e75a6898a7bfe2e05e71bafc0eab81c"
+    },
+    {
+      "url": "https://dev.frontapp.com/docs/oauth",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:38+00:00",
+      "quoted_snippet": "Front's OAuth implementation only supports the authorization code grant type",
+      "content_hash": "aa9495146f07ee42ecafe35a8139dd240276e29ccc3a73ce9902d598187e0862"
+    },
+    {
+      "url": "https://dev.frontapp.com/docs/oauth",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:38+00:00",
+      "quoted_snippet": "Otherwise, authentication will be Bearer authentication as stated in the rest of these docs.",
+      "content_hash": "aa9495146f07ee42ecafe35a8139dd240276e29ccc3a73ce9902d598187e0862"
+    },
+    {
+      "url": "https://dev.frontapp.com/docs/oauth",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:38+00:00",
+      "quoted_snippet": "Webhooks Application webhooks",
+      "content_hash": "aa9495146f07ee42ecafe35a8139dd240276e29ccc3a73ce9902d598187e0862"
+    },
+    {
+      "url": "https://dev.frontapp.com/docs/oauth",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:38+00:00",
+      "quoted_snippet": "OAuth 2.0 is a protocol that lets external applications request authorization to API access in a secure way.",
+      "content_hash": "aa9495146f07ee42ecafe35a8139dd240276e29ccc3a73ce9902d598187e0862"
+    },
+    {
+      "url": "https://front.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:41+00:00",
+      "quoted_snippet": "Our free 14-day trial offers all the features available in our Professional plan.",
+      "content_hash": "b43b7bcefbaf91dae6dd8167d69aa078379b4cca7b46dc1ce056ca1d912e8e5f"
+    },
+    {
+      "url": "https://front.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:41+00:00",
+      "quoted_snippet": "$200 per 100 API requests/min per month Available on all plans",
+      "content_hash": "b43b7bcefbaf91dae6dd8167d69aa078379b4cca7b46dc1ce056ca1d912e8e5f"
+    },
+    {
+      "url": "https://front.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:41+00:00",
+      "quoted_snippet": "$25 /seat/mo, up to 10 seats",
+      "content_hash": "b43b7bcefbaf91dae6dd8167d69aa078379b4cca7b46dc1ce056ca1d912e8e5f"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 72,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 7,
+    "absence_of_blockers": 10,
+    "total": 72
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "other"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP Server and Admin MCP Server listed in Front Guides",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "End users authorizing OAuth apps must be Front admins; API tokens format and sandbox not detailed in fetched text.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Replaced 'other' auth with bearer_token and api_key per dev.frontapp.com/docs/oauth; confirmed webhooks support and 14-day no-card trial; cleared unverified existing_mcp claim not present in excerpts or Stage 3 probes.; Pass 1 used 'other' in auth_methods, whereas OAuth docs explicitly specify Bearer authentication for API requests and list API tokens.; Pass 1 claimed 'MCP Server and Admin MCP Server listed in Front Guides' and 'End users authorizing OAuth apps must be Front admins', neither of which appears in the provided excerpts or Stage 3 probes."
+}

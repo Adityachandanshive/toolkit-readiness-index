@@ -1,0 +1,30 @@
+{
+  "url": "https://developers.klaviyo.com",
+  "final_url": "https://developers.klaviyo.com/en",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:07 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "link": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt\", </.well-known/api-catalog>; rel=\"api-catalog\"",
+    "vary": "Accept, Cookie",
+    "content-security-policy-report-only": "default-src * 'unsafe-inline' 'unsafe-eval' data: blob:; report-uri https://www.klaviyo.com/csp/",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a609333facfe3a29-BOM"
+  },
+  "fetched_at": "2026-11-26T13:22:07+00:00",
+  "content_hash": "14b2afbaf3abf0766ece140970b0f8910e59d88e235f997b8c0ec5a58229e900",
+  "raw_len": 36778,
+  "text_len": 4133,
+  "text": "Klaviyo Developers Skip to content This page is available as Markdown at https://developers.klaviyo.com/en.md. An index of every page is at https://developers.klaviyo.com/llms.txt. \nDevelopers Home \nGuides \nAPI Reference \nAgents \nSearch the docs \nv2026-10-15 v2026-10-15 Latest \nv2026-07-15 \nv2026-04-15 \nv2026-01-15 \nv2025-10-15 \nv2025-07-15 \nv2025-04-15 \nv2025-01-15 \nChangelog \nHelp Center \nCommunity \nBuild your customer growth engine with agents \nDeploy an agent Copy setup prompt \nGet started \nGetting started Learn how to authenticate and make your first calls to the Klaviyo API. \nSet up your AI agent Connect your AI agent to Klaviyo's docs, OpenAPI spec, MCP server and CLI. \nDeveloper guides Detailed guides for common integrations and use cases. \nAPI reference Every endpoint, with its parameters, request and response bodies, and an example request. \nDeveloper tools \nWeb and Mobile SDKs Klaviyo offers SDKs for server-side languages (Python, PHP, Ruby, Node) and mobile platforms (iOS, Android, React Native, Flutter). \nKlaviyo MCP server Get AI assistance with your Klaviyo data using Klaviyo's MCP server. \nKlaviyo CLI Call every Klaviyo API operation as a typed command from your terminal, to build, test and script your integration, or to give an AI agent the API. \nCreate a test account Learn how to create a sandbox account that is linked to your production account login. Test your code end-to-end. \nUse Klaviyo's Postman collections Learn how to use our Postman collections to get started with Klaviyo's APIs \nGenerate sample data Learn how to use the Sample Data Generation Tool to populate your Klaviyo account with three types of sample data: Klaviyo, custom ecommerce integration, and catalog data. \nBuilding with an AI agent? \nEvery page has a Markdown version: add .md to the end of its URL. llms.txt indexes the reference by resource, llms-full.txt holds the essential guides and the agent skills in one file and links the rest, and you can download the OpenAPI spec the reference is generated from. \nConnect your agent to Klaviyo \nKlaviyo's MCP server lets an agent work with the data in a Klaviyo account. Add the remote server at https://mcp.klaviyo.com/mcp to your MCP client. In Claude Code, run this command: \nAdd the Klaviyo MCP server to Claude Code claude mcp add --transport http klaviyo https://mcp.klaviyo.com/mcp Set up the MCP server in another client Agent skills \nAgent skills are step-by-step instructions that an AI coding agent such as Claude Code, Cursor or Codex follows to build on the Klaviyo API. Each one is a short SKILL.md that links to the reference and code files it needs, all in Markdown. Point your agent at the one that fits what you're building. \nBuild with an AI agent \nJoin the community \nDeveloper community Ask questions and share what you've built with other Klaviyo developers. \nDeveloper blog Articles and tutorials from Klaviyo's developer team. \nChangelog What's new and what's changed in each API revision. \nPower smarter digital relationships \nSign up for our developer newsletter \nGet the latest API updates, product announcements, developer tool updates, and more sent right to your inbox. \nBy entering your information and clicking “Sign up,” you consent to receive marketing emails (such as newsletters, blog posts, webinars, event invitations and new product updates) from Klaviyo from time to time. You can unsubscribe at any time by clicking on the “Unsubscribe” link at the bottom of our emails. For more information on how we process your personal information and what rights you have in this respect, please see our Privacy Policy . \nAPI docs \nAPI overview \nEvents \nProfiles \nLists \nMetrics \nFlows \nResources \nDeveloper forum (opens in a new tab) \nChangelog \nSDK overview \nHelp center (opens in a new tab) \nContact us (opens in a new tab) \nAbout Klaviyo (opens in a new tab) \nPrivacy Policy (opens in a new tab) \nGuides \nGet started \nInstall SDKs \nSet up your AI agent \nFor agents \nllms.txt \nllms-full.txt \nOpenAPI spec \nMCP server \nAgent skills \nTerms and Privacy (opens in a new tab) \nTrademarks (opens in a new tab) \nSecurity (opens in a new tab)",
+  "error": null,
+  "robots_allowed": true
+}

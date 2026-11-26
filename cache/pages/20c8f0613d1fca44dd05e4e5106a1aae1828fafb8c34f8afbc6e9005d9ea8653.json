@@ -1,0 +1,25 @@
+{
+  "url": "https://docs.fanbasis.com/openapi.json",
+  "final_url": "https://commas.com/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:20 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "W/\"88bf44fbd290c2d96645eb15629c0559\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093addfcc43c48-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:19+00:00",
+  "content_hash": "159a942ab4312892b30f8e5e6d045eaf9ebdae8571c41e182411a63d4f4a96b0",
+  "raw_len": 50000,
+  "text_len": 2323,
+  "text": "Commas | Where you make money on the internet \nFanBasis is now Commas! \nProducts Products Solutions Solutions Contact Us Contact Us \nLogin Get started \nBack \nBuilt for your next comma \nThe new era for making money on the internet \nOne place to create, sell, and get paid, with payments built in. From your first dollar to your next comma. \nGet started \nOverview Everything you need to make money online. \nWhat used to take seven apps and a developer now takes one Commas account. \nCheckouts built to convert \nFunnels that build themselves \nCommunities your members pay to stay in \nCourses your students actually finish \nWebinars with checkout built into the room \nAffiliates who sell your offer for you \nStudios One studio to host all of your customers \nLaunch a course, a paid community, or both, inside one branded Studio your members can pay to join. \nFunnel Builder Describe what you want to sell. AI builds the entire sales journey for you. \nTrained on tens of thousands of real, high-converting sales pages and checkout flows. You start with a proven structure instead of a blank page — then make it yours in seconds. \nFrom prompt to funnel \nAI that builds your funnel from patterns proven by top sellers. It pulls from what's converting right now and instantly builds pages that do the same for you. Their years of testing, skipped for you. \nConditional logic and A/B testing \nSend buyers down different paths based on what they do: take the upsell, skip it, or hesitate at checkout. Then run variants on any page and let the winner take the traffic. \nFunnels that optimize themselves \nVibe Funnels watches every page, compares your results against funnels that already convert, and starts new tests on its own. Your numbers go up without you touching anything. \nWebinars Webinars that sell while you present. \nThe checkout lives inside the room, so nobody leaves to pay. Run it live, recorded or hybrid. \nNative Checkout Live Engagement Instant Revenue \nNo third-party checkout. Ever. \nThe first webinar platform with checkout and payments built in. \nKeep audiences hooked and buying \nPin, poll, share, and sell — all in the moment \nWatch revenue roll in, live \nSee checkouts convert the moment they happen \nPayments Payments designed as the foundation. \nAll other features crafted to support them. \n< div class=\"Pa",
+  "error": null,
+  "robots_allowed": true
+}

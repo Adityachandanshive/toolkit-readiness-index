@@ -1,0 +1,87 @@
+{
+  "app_id": 9,
+  "app": "Copper",
+  "probed_at": "2026-11-26T13:26:59+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.copper.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.copper.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.copper.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.copper.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.copper.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.copper.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.copper.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.copper.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.copper.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.copper.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.copper.com/developer_api/v1/account",
+    "final_url": "https://api.copper.com/developer_api/v1/account",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:26:58+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "claynicholson/copper-kicad-mcp",
+      "html_url": "https://github.com/claynicholson/copper-kicad-mcp",
+      "stars": 123,
+      "description": "MCP server that lets any AI app design real, orderable KiCad boards: schematic, LCSC parts, PCB routing, ERC/DRC, JLCPCB fab files."
+    },
+    {
+      "full_name": "charlesmmorais/coppermind",
+      "html_url": "https://github.com/charlesmmorais/coppermind",
+      "stars": 1,
+      "description": "AI PCB-design copilot for KiCAD — an IPC-first, transactional, verified MCP server. Routing, native DRC/ERC, Freerouting autorouter, JLCPCB/"
+    },
+    {
+      "full_name": "mutual-solutions/zap-mcp",
+      "html_url": "https://github.com/mutual-solutions/zap-mcp",
+      "stars": 1,
+      "description": "KiCad PCB autorouter for AI agents: MCP server (npx -y zap-pcb-mcp), HTTP API and CLI, with a JSON manufacturability report (DRC, shorts, JL"
+    }
+  ]
+}

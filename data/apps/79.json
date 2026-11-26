@@ -1,0 +1,109 @@
+{
+  "id": 79,
+  "app": "Smartsheet",
+  "hint": "smartsheet.com/developers",
+  "category": "Productivity and Project Management",
+  "one_line": "Smartsheet offers a broad REST API with OAuth2/API token auth, webhooks, and an official MCP server, gated to paid Business+ plans.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "self_serve": "paid_required",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://developers.smartsheet.com/api/smartsheet/introduction",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Requires paid Business, Enterprise, or Advanced Work Management plan; exact rate limits and sandbox details are not in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Throttling and rate limiting guide is referenced in llms.txt, but specific quotas were not fetched.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "smartsheet",
+    "source": "https://docs.composio.dev/toolkits/smartsheet",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.82,
+  "evidence": [
+    {
+      "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:17+00:00",
+      "quoted_snippet": "Required plan: Business, Enterprise, or Advanced Work Management",
+      "content_hash": "22fb16e6b709306e0af41bc1768985da82bc6f8d4b8f5f49ea570c215e759b26"
+    },
+    {
+      "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:17+00:00",
+      "quoted_snippet": "Smartsheet MCP server: Connect Smartsheet to AI clients like Claude, Cursor, and Codex, and use 30+ tools to manage your sheets,",
+      "content_hash": "22fb16e6b709306e0af41bc1768985da82bc6f8d4b8f5f49ea570c215e759b26"
+    },
+    {
+      "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:17+00:00",
+      "quoted_snippet": "You'll find SDK code examples alongside REST snippets throughout the API documentation.",
+      "content_hash": "22fb16e6b709306e0af41bc1768985da82bc6f8d4b8f5f49ea570c215e759b26"
+    },
+    {
+      "url": "https://developers.smartsheet.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:47+00:00",
+      "quoted_snippet": "[OAuth](https://developers.smartsheet.com/api/smartsheet/guides/advanced-topics/oauth.md)",
+      "content_hash": "e17962adcb4be6dfb47a5914a66681e818aa4a8698c94edc6adc4a44aa1f1afa"
+    },
+    {
+      "url": "https://smartsheet.com/developers",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:33+00:00",
+      "quoted_snippet": "Develop applications that request user authorization to access Smartsheet data.",
+      "content_hash": "d7a134726c76a674bbb0d2cbbb600718bbb4370685804c1c117fe72318e76ffd"
+    },
+    {
+      "url": "https://www.smartsheet.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:26+00:00",
+      "quoted_snippet": "Try Smartsheet for free",
+      "content_hash": "6570cdfc9ce7c099fcca03e7b67efc166ef2c94c4d732f83707565f58b0b4fba"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Exact rate limit quotas and sandbox availability are not stated in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 67,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 10,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 67
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "paid_required",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://developers.smartsheet.com/api/smartsheet/introduction",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Requires Business, Enterprise, or Advanced Work Management plan; exact auth mechanism details not in fetched text.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Confirmed paid_required from introduction excerpt; populated auth_methods from llms.txt OAuth guide, Tokens nav, and Stage 3 .well-known OAuth hit; confirmed webhooks.; Pass 1 returned empty auth_methods [], whereas Stage 3 found .well-known/oauth-authorization-server and docs/llms.txt list OAuth and Tokens.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+}

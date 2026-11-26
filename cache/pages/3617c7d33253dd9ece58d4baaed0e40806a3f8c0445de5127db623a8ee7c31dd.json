@@ -1,0 +1,14 @@
+{
+  "url": "https://docs.dealcloud.com/robots.txt",
+  "final_url": "https://docs.dealcloud.com/robots.txt",
+  "http_status": null,
+  "content_type": "",
+  "headers": {},
+  "fetched_at": "2026-11-26T13:21:23+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": "[Errno 11001] getaddrinfo failed",
+  "robots_allowed": true
+}

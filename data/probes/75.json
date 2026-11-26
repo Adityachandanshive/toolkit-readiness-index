@@ -1,0 +1,43 @@
+{
+  "app_id": 75,
+  "app": "Asana",
+  "probed_at": "2026-11-26T13:27:33+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developers.asana.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.asana.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.asana.com/v3/api-docs",
+      "http_status": 429,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developers.asana.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developers.asana.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://app.asana.com/api/1.0/users/me",
+    "final_url": "https://app.asana.com/api/1.0/users/me",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=UTF-8",
+    "probed_at": "2026-11-26T13:27:33+00:00"
+  },
+  "github_mcp_repos": []
+}

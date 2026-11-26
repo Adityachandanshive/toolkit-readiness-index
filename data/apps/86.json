@@ -1,0 +1,114 @@
+{
+  "id": 86,
+  "app": "QuickBooks",
+  "hint": "developer.intuit.com",
+  "category": "Finance and Fintech",
+  "one_line": "QuickBooks confirms OAuth2/Bearer auth via Stage 3 probes and has a free/30-day-trial product tier, but developer API docs remain unavailable.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Developer API documentation pages failed to load, leaving API type, breadth, sandbox, webhooks, and developer self-serve terms unconfirmed.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Unknown (no developer API docs available).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "quickbooks",
+    "source": "https://docs.composio.dev/toolkits/quickbooks",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.35,
+  "evidence": [
+    {
+      "url": "https://quickbooks.intuit.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:31+00:00",
+      "quoted_snippet": "Free trial for 30 days",
+      "content_hash": "5a60a53239921487f9ebb6ea2715efff9c96aa68629ba9bd05c23d859f827509"
+    },
+    {
+      "url": "https://quickbooks.intuit.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:31+00:00",
+      "quoted_snippet": "No credit card required",
+      "content_hash": "5a60a53239921487f9ebb6ea2715efff9c96aa68629ba9bd05c23d859f827509"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities/account",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:32+00:00"
+    },
+    {
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:37+00:00"
+    },
+    {
+      "url": "https://developer.intuit.com",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:43+00:00"
+    },
+    {
+      "url": "https://docs.intuit.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:44+00:00"
+    },
+    {
+      "url": "https://developers.intuit.com/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:47+00:00"
+    },
+    {
+      "url": "https://developer.intuit.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:51+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "No HTTP 200 developer API docs were retrieved from developer.intuit.com; only consumer/SMB pricing and Stage 3 auth probes succeeded.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 20,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 20
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (empty/thin pages, 404, and DNS error).",
+    "confidence": 0.1
+  },
+  "pass2_notes": "Stage 3 found developer.intuit.com/.well-known/openid-configuration and 401 WWW-Authenticate: Bearer realm=\"Intuit\" on quickbooks.api.intuit.com/v3/company/. Kept self_serve/api_type/api_breadth/buildability unknown since quickbooks.intuit.com/pricing/ covers QuickBooks Online plans rather than developer API onboarding.; Pass 1 missed Stage 3 .well-known/openid-configuration hit, WWW-Authenticate: Bearer realm=\"Intuit\" probe, and HTTP 200 quickbooks.intuit.com/pricing/ page."
+}

@@ -1,0 +1,144 @@
+{
+  "id": 94,
+  "app": "Consensus",
+  "hint": "consensus.app (OAuth requested)",
+  "category": "AI, Research and Media-native",
+  "one_line": "Consensus offers self-serve API keys, GET /v1/search, an OpenAPI spec link, and an OAuth 2.1 MCP server at mcp.consensus.app/mcp.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "narrow",
+    "openapi_spec_url": "https://docs.consensus.app/openapi.json",
+    "existing_mcp": "official: Consensus MCP server (https://mcp.consensus.app/mcp)",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "docs.consensus.app returned HTTP 403 in Pass 1 and was not fetched in Stage 3, leaving exact REST API auth header and per-tier API quotas unverified.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "llms.txt notes anonymous (limited) and Free/Pro/Team/Enterprise tiers with page_size caps (Pro/Team 300, Deep 750, Enterprise 1000).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "consensus",
+    "source": "https://docs.composio.dev/toolkits/consensus",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://consensus.app/home/api/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:43+00:00",
+      "quoted_snippet": "Connect Claude, ChatGPT, Copilot and other MCP clients to the same search, with cited papers in every answer.",
+      "content_hash": "cb9a543273263513c1ee364c4c0dec2e537173336474c2f8e1b011144caa3ae5"
+    },
+    {
+      "url": "https://consensus.app/home/api/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:43+00:00",
+      "quoted_snippet": "Create API key",
+      "content_hash": "cb9a543273263513c1ee364c4c0dec2e537173336474c2f8e1b011144caa3ae5"
+    },
+    {
+      "url": "https://consensus.app/home/api/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:43+00:00",
+      "quoted_snippet": "Peer-reviewed research, one API call away.",
+      "content_hash": "cb9a543273263513c1ee364c4c0dec2e537173336474c2f8e1b011144caa3ae5"
+    },
+    {
+      "url": "https://consensus.app/home/api/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:43+00:00",
+      "quoted_snippet": "GET /v1/search",
+      "content_hash": "cb9a543273263513c1ee364c4c0dec2e537173336474c2f8e1b011144caa3ae5"
+    },
+    {
+      "url": "https://consensus.app/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:47+00:00",
+      "quoted_snippet": "- **Agent-native**: first-class MCP server with OAuth 2.1 and dynamic client registration, plus a REST API.",
+      "content_hash": "38c255f8facb1e7adc0c21629bddadab5064b07b5ff19ff751199667f86752b9"
+    },
+    {
+      "url": "https://consensus.app/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:47+00:00",
+      "quoted_snippet": "- **Access tiers**: anonymous (limited), Free, Pro, Team, and Enterprise.",
+      "content_hash": "38c255f8facb1e7adc0c21629bddadab5064b07b5ff19ff751199667f86752b9"
+    },
+    {
+      "url": "https://consensus.app/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:47+00:00",
+      "quoted_snippet": "- [OpenAPI spec](https://docs.consensus.app/openapi.json): machine-readable API contract.",
+      "content_hash": "38c255f8facb1e7adc0c21629bddadab5064b07b5ff19ff751199667f86752b9"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://consensus.app/docs/",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:40+00:00"
+    },
+    {
+      "url": "https://consensus.app",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:46+00:00"
+    },
+    {
+      "url": "https://docs.consensus.app/",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:48+00:00"
+    },
+    {
+      "url": "https://developers.consensus.app/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:49+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Verify REST API key header format and whether Free-tier quotas cover REST API calls (since docs.consensus.app returned 403 in Pass 1).",
+  "verification_status": "pending_human_review",
+  "demand_signal": "Customer-requested in ASSIGNMENT.md (consensus.app (OAuth requested))",
+  "readiness_score": 80,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 8,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 80
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "narrow",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "API documentation (/docs/) returned HTTP 403 and pricing page lacks API plan or free-tier details.",
+    "confidence": 0.55
+  },
+  "pass2_notes": "Corrected Pass 1 using consensus.app/llms.txt, consensus.app/home/api/, and Stage 3 .well-known/oauth-authorization-server hit: added oauth2, official MCP (https://mcp.consensus.app/mcp), free_self_serve access tiers, and openapi_spec_url (https://docs.consensus.app/openapi.json).; Pass 1 missed OAuth2, free self-serve tiers, official MCP server, and OpenAPI spec URL documented in consensus.app/llms.txt and /home/api/."
+}

@@ -1,0 +1,68 @@
+{
+  "app_id": 50,
+  "app": "fanbasis",
+  "probed_at": "2026-11-26T13:27:28+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.fanbasis.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.fanbasis.com/swagger.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.fanbasis.com/v3/api-docs",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.fanbasis.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.fanbasis.com/swagger.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.fanbasis.com/v3/api-docs",
+      "http_status": 200,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.fanbasis.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://docs.fanbasis.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.fanbasis.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://www.fanbasis.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.fanbasis.com/",
+    "final_url": "https://commas.com/",
+    "http_status": 200,
+    "www_authenticate": "",
+    "content_type": "text/html",
+    "probed_at": "2026-11-26T13:27:28+00:00"
+  },
+  "github_mcp_repos": []
+}

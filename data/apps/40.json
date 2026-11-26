@@ -1,0 +1,100 @@
+{
+  "id": 40,
+  "app": "SendGrid",
+  "hint": "sendgrid.com",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "Twilio SendGrid v3 offers a broad email and marketing API with API key auth, Event Webhooks, and a no-credit-card free trial.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Requires a paid plan after the free trial; exact protocol label (REST), sandbox availability, and numeric rate limits were not in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limits page is linked in v3 API reference, but specific limits are not in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "sendgrid",
+    "source": "https://docs.composio.dev/toolkits/sendgrid",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.75,
+  "evidence": [
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:04+00:00",
+      "quoted_snippet": "API Keys API Overview Create API keys Retrieve an existing API Key",
+      "content_hash": "6ecf66778555d533069fa22c2c9c92a27c53cc179b1aba6d71ba68315caed815"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:04+00:00",
+      "quoted_snippet": "Webhooks API Overview Create an Event Webhook Test Event Notification Settings Get an Event Webhook",
+      "content_hash": "6ecf66778555d533069fa22c2c9c92a27c53cc179b1aba6d71ba68315caed815"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:04+00:00",
+      "quoted_snippet": "SendGrid v3 API Documentation Getting Started",
+      "content_hash": "6ecf66778555d533069fa22c2c9c92a27c53cc179b1aba6d71ba68315caed815"
+    },
+    {
+      "url": "https://www.twilio.com/docs/sendgrid/api-reference",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:04+00:00",
+      "quoted_snippet": "Authentication Authorization Errors On Behalf Of Rate Limits Requests Responses",
+      "content_hash": "6ecf66778555d533069fa22c2c9c92a27c53cc179b1aba6d71ba68315caed815"
+    },
+    {
+      "url": "https://sendgrid.com/en-us/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:16+00:00",
+      "quoted_snippet": "Sign up for a free trial—no credit card required.",
+      "content_hash": "499d313bf336741143bcc260c63696a5131efb8c9e894d0e663f71f98350dd0f"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Exact API protocol confirmation, sandbox availability, numeric rate limits, and post-trial pricing limits need verification from full reference pages.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 42,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 42
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "Fetched API reference index does not include authentication mechanism details, protocol type, webhooks, sandbox, or rate limit values.",
+    "confidence": 0.55
+  },
+  "pass2_notes": "Corrected auth_methods from [] to ['api_key'] and webhooks_supported to 'yes' from the v3 API reference; upgraded buildability from 'unknown' to 'ready_with_caveats' with free trial confirmed on pricing page. Stage 3 probe to /v3/user/profile returned 401 JSON.; Pass 1 reported auth_methods=[] and buildability='unknown', missing explicit API Keys and Event Webhooks endpoints in the SendGrid v3 API reference."
+}

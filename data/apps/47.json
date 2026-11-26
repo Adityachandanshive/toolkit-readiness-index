@@ -1,0 +1,98 @@
+{
+  "id": 47,
+  "app": "Ecwid",
+  "hint": "api-docs.ecwid.com",
+  "category": "Ecommerce",
+  "one_line": "Ecwid documents a REST API, webhooks, and a docs MCP server, but its authentication page failed to expose auth details.",
+  "auth_methods": [],
+  "self_serve": "paid_required",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Documentation MCP server (mentioned on api-docs.ecwid.com/reference/overview)",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "api-docs.ecwid.com/reference/authentication and /llms.txt both rendered the generic overview page without auth mechanism details.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.5,
+  "evidence": [
+    {
+      "url": "https://api-docs.ecwid.com/reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:25+00:00",
+      "quoted_snippet": "REST API Reference",
+      "content_hash": "dd1ce10da9038f524a63bfd723860fa90e51036677b0ad554f1441f23f765d87"
+    },
+    {
+      "url": "https://api-docs.ecwid.com/reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:25+00:00",
+      "quoted_snippet": "Agents can also search and read this documentation through its MCP server .",
+      "content_hash": "dd1ce10da9038f524a63bfd723860fa90e51036677b0ad554f1441f23f765d87"
+    },
+    {
+      "url": "https://api-docs.ecwid.com/reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:25+00:00",
+      "quoted_snippet": "Webhook automations",
+      "content_hash": "dd1ce10da9038f524a63bfd723860fa90e51036677b0ad554f1441f23f765d87"
+    },
+    {
+      "url": "https://api-docs.ecwid.com/reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:25+00:00",
+      "quoted_snippet": "Explore our guides and examples to integrate Ecwid Ecommerce",
+      "content_hash": "dd1ce10da9038f524a63bfd723860fa90e51036677b0ad554f1441f23f765d87"
+    },
+    {
+      "url": "https://www.ecwid.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:37+00:00",
+      "quoted_snippet": "Offer your app to thousands of users of the Ecwid App Market.",
+      "content_hash": "cfae54afb40314e29f66e45dec5d6f8171e22076e0dd8e45d34cfcb852d50a26"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Auth methods, rate limits, and sandbox availability could not be verified because the authentication page and llms.txt repeated the generic overview page.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 40,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 10,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 40
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "paid_required",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Documentation MCP server mentioned on api-docs.ecwid.com/reference/overview",
+    "buildability": "unknown",
+    "main_blocker": "The authentication docs URL rendered the generic overview page without auth mechanism details; App Market access requires paid Venture plan or higher.",
+    "confidence": 0.5
+  },
+  "pass2_notes": "Agree with Pass 1 unknown buildability; confirmed webhooks_supported='yes' from overview nav ('Webhook automations' / 'Webhooks') and prefixed existing_mcp with 'official:'."
+}

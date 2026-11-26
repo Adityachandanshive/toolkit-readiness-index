@@ -1,0 +1,107 @@
+{
+  "id": 32,
+  "app": "Meta Ads",
+  "hint": "developers.facebook.com/docs/marketing-apis",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "Meta Marketing API uses OAuth 2.0 and supports Ads Webhooks, with Limited Access by default and Full Access gated behind Meta App Review.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "admin_approval",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Full Access requires Meta App Review and 500 Marketing API calls in the past 15 days; default Limited Access applies until approved.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limiting doc exists in navigation and Marketing API Access Tier controls rate limits, but exact limits are not in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "metaads",
+    "source": "https://docs.composio.dev/toolkits/metaads",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.8,
+  "evidence": [
+    {
+      "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "Your tier is determined by whether your app has been approved through App Review.",
+      "content_hash": "c34a171f7d11b53f7b89643a8674336e3ca44a5b526b39654c1b8f7c2f8d17ba"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "https://www.facebook.com/v27.0/dialog/oauth?",
+      "content_hash": "c34a171f7d11b53f7b89643a8674336e3ca44a5b526b39654c1b8f7c2f8d17ba"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "Calls on ANY access level are against production data.",
+      "content_hash": "c34a171f7d11b53f7b89643a8674336e3ca44a5b526b39654c1b8f7c2f8d17ba"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "For development only. Not for production apps running for live advertisers.",
+      "content_hash": "c34a171f7d11b53f7b89643a8674336e3ca44a5b526b39654c1b8f7c2f8d17ba"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/marketing-apis",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:56+00:00",
+      "quoted_snippet": "Ads Webhooks",
+      "content_hash": "ebe196d0e38c71167d95f7a9c1598704adb5d51368ef62c3113f0af52bca59ba"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://docs.facebook.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:22:08+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "API protocol details (Graph API REST/JSON vs GraphQL), sandbox availability, and exact rate limits are not explicitly stated in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 28,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 6,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 28
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "admin_approval",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Production Full Access requires Meta App Review and 500 Marketing API calls in the past 15 days; no sandbox (calls hit production data).",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Corrected auth_methods from [] to ['oauth2'] using the OAuth dialog flow and System User token docs, and confirmed Ads Webhooks support. Confirmed admin_approval via App Review for Full Access.; Pass 1 reported auth_methods=[] even though the authorization doc explicitly provides the OAuth dialog flow (/v27.0/dialog/oauth) and System User access tokens; Pass 1 also missed Ads Webhooks in the navigation."
+}

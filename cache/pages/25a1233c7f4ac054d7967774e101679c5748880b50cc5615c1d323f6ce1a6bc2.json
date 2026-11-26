@@ -1,0 +1,27 @@
+{
+  "url": "https://ipayx.ai/",
+  "final_url": "https://www.ipayx.ai/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:34 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, must-revalidate, max-age=0",
+    "x-deployment-id": "psr2.918c0187-9e3a-4339-9bd0-1988c5c1a699.1796304213.IveiRbvUgDi90rg-ju6j3PYzdClJTq370f3NWiqc92s",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-content-type-options": "nosniff",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093556ee99f15a-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:33+00:00",
+  "content_hash": "f8fe16e23fa4ff987297482d0817a5cf06a07a7457482b68ccd21256397f6b0a",
+  "raw_len": 9052,
+  "text_len": 59,
+  "text": "iPayX Protocol — FINTRAC-registered FX forensic audit layer",
+  "error": null,
+  "robots_allowed": true
+}

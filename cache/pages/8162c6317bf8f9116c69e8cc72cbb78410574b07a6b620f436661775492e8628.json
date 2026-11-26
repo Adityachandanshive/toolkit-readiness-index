@@ -1,0 +1,28 @@
+{
+  "url": "https://developer.vonage.com/robots.txt",
+  "final_url": "https://developer.vonage.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:48 GMT",
+    "content-type": "text/plain",
+    "content-length": "136",
+    "connection": "keep-alive",
+    "server": "envoy",
+    "last-modified": "Wed, 25 Nov 2026 14:25:31 GMT",
+    "etag": "\"6b06efdb-88\"",
+    "accept-ranges": "bytes",
+    "x-envoy-upstream-service-time": "3",
+    "x-frame-options": "deny",
+    "x-xss-protection": "1; mode=block",
+    "strict-transport-security": "max-age=31536000; includeSubdomains",
+    "x-content-type-options": "nosniff"
+  },
+  "fetched_at": "2026-11-26T13:21:48+00:00",
+  "content_hash": "f929d5ab5a8f6f68f72c17090858da13f12f92df355bac04ec528f787ce1ce8d",
+  "raw_len": 136,
+  "text_len": 136,
+  "text": "User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nDisallow: \n\nSitemap: https://developer.vonage.com/sitemap_index.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,37 @@
+# Toolkit Readiness Index (llms.txt)
+> Autonomous research, verification, and build-queue prioritization across 100 SaaS/AI apps for Composio toolkits.
+
+## Key Files
+- /apps.csv: Parsed seed list (id, category, app, hint) from ASSIGNMENT.md
+- /data/results.json: Aggregated output with summary, top_15_build_queue, top_3_scaffolds, already_covered, and all 100 apps
+- /data/apps/<id>.json: Per-app Pydantic-validated JSON records (1..100)
+- /data/results_pass1.json: Frozen Stage 2 extraction snapshot BEFORE probes and adversarial verifier
+- /data/results_pass2.json: Frozen Stage 5 adversarially verified snapshot
+- /data/probes/<id>.json: Raw HTTP probes (/openapi.json, .well-known OAuth/OIDC, unauth API WWW-Authenticate, GitHub MCP)
+- /data/eval_report.json: Self-consistency (Pass 1 vs Pass 2), human ground-truth accuracy, error taxonomy, calibration
+- /data/ground_truth_template.csv: Blind 25-app stratified sample (seed=42) for human labeling
+- /docs/index.html: Self-contained interactive HTML case study (works offline)
+
+## Schema (/data/apps/<id>.json)
+- id (int 1..100), app (str), category (str), one_line (str)
+- auth_methods (list[oauth2|api_key|basic|bearer_token|other])
+- self_serve (free_self_serve|trial|paid_required|admin_approval|partner_gated|contact_sales|unknown)
+- api_surface: {type, breadth, openapi_spec_url, existing_mcp, notes}
+- buildability (ready_now|ready_with_caveats|needs_outreach|not_feasible|unknown), main_blocker (str)
+- webhooks_supported (yes|no|unknown), sandbox_available (yes|no|unknown), rate_limit_notes (str)
+- composio_toolkit_exists: {exists (bool), slug (str|null), source (str), fetched_at (ISO8601)}
+- confidence (0..1), evidence[{url, source_type, http_status=200, fetched_at, quoted_snippet<=25words, content_hash}]
+- fetch_failures[], conflicts[], needs_human (bool), needs_human_reason (str)
+- verification_status (human_reviewed|pending_human_review|not_independently_verified)
+- readiness_score (0..100), score_breakdown
+
+## Deterministic Scoring Formula (0-100)
+Readiness Score = auth_accessibility(20) + self_serve_availability(20) + api_breadth(20) + openapi_spec_availability(15) + existing_mcp(10) + absence_of_blockers(15).
+Composio catalog coverage (composio_toolkit_exists.exists) is an EXCLUSION flag for the Build Queue, NOT a positive score signal.
+
+## Current Snapshot Metrics
+- Total apps: 100
+- Already covered by Composio (excluded from Build Queue): 80
+- Uncovered candidates: 20
+- Flagged needs_human: 52
+- Human ground-truth status: pending (0/25)

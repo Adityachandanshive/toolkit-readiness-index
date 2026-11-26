@@ -1,0 +1,103 @@
+{
+  "id": 36,
+  "app": "Klaviyo",
+  "hint": "developers.klaviyo.com",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "Klaviyo offers a free-start broad REST API with OpenAPI JSON, API key and OAuth 2.0 auth, sandbox accounts, and an official MCP server.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://developers.klaviyo.com/openapi.json",
+    "existing_mcp": "official:https://mcp.klaviyo.com/mcp",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; free plan, OpenAPI spec, private API keys, OAuth 2.0, sandbox test accounts, CLI, and official MCP server are available.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Unknown from fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "klaviyo",
+    "source": "https://docs.composio.dev/toolkits/klaviyo",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.87,
+  "evidence": [
+    {
+      "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:59+00:00",
+      "quoted_snippet": "Klaviyo provides 3 methods of authentication including private key authentication and OAuth",
+      "content_hash": "912f4ff32cc17e84ceb548f0a527fa595efe15387f6ad52092044e0962d88136"
+    },
+    {
+      "url": "https://developers.klaviyo.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:07+00:00",
+      "quoted_snippet": "Connect your AI agent to Klaviyo's docs, OpenAPI spec, MCP server and CLI.",
+      "content_hash": "14b2afbaf3abf0766ece140970b0f8910e59d88e235f997b8c0ec5a58229e900"
+    },
+    {
+      "url": "https://developers.klaviyo.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:07+00:00",
+      "quoted_snippet": "Learn how to create a sandbox account that is linked to your production account login.",
+      "content_hash": "14b2afbaf3abf0766ece140970b0f8910e59d88e235f997b8c0ec5a58229e900"
+    },
+    {
+      "url": "https://www.klaviyo.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:03+00:00",
+      "quoted_snippet": "Klaviyo Pricing | Start Free with Email & SMS",
+      "content_hash": "3681fba65405f893add03eea15afb655c2a293fafc94b9ff41717a2a0686d17f"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developers.klaviyo.com/en/docs/getting_started",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:21:56+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 100,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 100
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://mcp.klaviyo.com/mcp",
+    "buildability": "ready_now",
+    "main_blocker": "None; free start, OpenAPI spec, private key and OAuth auth, SDKs, CLI, MCP server, and sandbox test accounts are available.",
+    "confidence": 0.87
+  },
+  "pass2_notes": "Populated openapi_spec_url from Stage 3 probe (https://developers.klaviyo.com/openapi.json), prefixed existing_mcp with 'official:', and verified sandbox test account availability. Stage 3 401 probe also confirms Bearer and Klaviyo-API-Key WWW-Authenticate schemes.; Pass 1 had openapi_spec_url=null even though Stage 3 probe discovered https://developers.klaviyo.com/openapi.json; existing_mcp also lacked the 'official:' prefix."
+}

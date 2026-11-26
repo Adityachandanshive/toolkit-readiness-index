@@ -1,0 +1,121 @@
+{
+  "id": 66,
+  "app": "Neo4j",
+  "hint": "neo4j.com/docs/api",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Neo4j offers an Aura Free tier, an HTTP Query/REST API, and an official neo4j-mcp-server, though exact HTTP auth details were not fetched.",
+  "auth_methods": [],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:neo4j-mcp-server",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Exact HTTP API authentication mechanism (Authorize requests page) is not included in the fetched excerpts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not mentioned in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "neo4j",
+    "source": "https://docs.composio.dev/toolkits/neo4j",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://neo4j.com/docs/http-api/current/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:32+00:00",
+      "quoted_snippet": "Introduction - HTTP API Docs",
+      "content_hash": "4bf206f0901204253db03624165c429959cf7459d88dae55a3259748e4720b38"
+    },
+    {
+      "url": "https://neo4j.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:07+00:00",
+      "quoted_snippet": "Neo4j provides free trials on the AuraDB Professional tier as part of the paid plans",
+      "content_hash": "9cd85db52769ca5220aa3e641168a46098bfbb20312a3605cf46c9cf9aef2522"
+    },
+    {
+      "url": "https://neo4j.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:07+00:00",
+      "quoted_snippet": "Cloud & self-hosted graph database platform pricing | Neo4j",
+      "content_hash": "9cd85db52769ca5220aa3e641168a46098bfbb20312a3605cf46c9cf9aef2522"
+    },
+    {
+      "url": "https://neo4j.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:07+00:00",
+      "quoted_snippet": "Get started free Contact us",
+      "content_hash": "9cd85db52769ca5220aa3e641168a46098bfbb20312a3605cf46c9cf9aef2522"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://neo4j.com/docs/api/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:22:55+00:00"
+    },
+    {
+      "url": "https://neo4j.com/docs/aura/platform/api/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:00+00:00"
+    },
+    {
+      "url": "https://neo4j.com/docs/api",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:15+00:00"
+    },
+    {
+      "url": "https://docs.neo4j.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:16+00:00"
+    },
+    {
+      "url": "https://developers.neo4j.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:17+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Need to inspect the Authorize requests page of the HTTP API docs to verify exact auth headers/methods.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 51,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 20,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 51
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "All API documentation URLs failed with 404 or DNS errors; only the pricing page navigation loaded.",
+    "confidence": 0.2
+  },
+  "pass2_notes": "Refuted Pass 1 all-unknown verdict using HTTP 200 docs at neo4j.com/docs/http-api/current/, llms.txt (Aura Free and neo4j-mcp-server), and pricing page.; Pass 1 marked self_serve, api_type, api_breadth, and buildability 'unknown' and existing_mcp=null due to 404/DNS errors; targeted HTTP 200 docs resolve them."
+}

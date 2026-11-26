@@ -1,0 +1,114 @@
+{
+  "id": 93,
+  "app": "Fathom",
+  "hint": "fathom.video",
+  "category": "AI, Research and Media-native",
+  "one_line": "Fathom provides a self-serve free plan with documented REST API, SDKs, OAuth, webhooks, and official MCP support.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Fathom MCP (documented at developers.fathom.ai)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None for basic integration; linked API reference and rate limit subpages were not fetched in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched top-level developer index excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "fathom",
+    "source": "https://docs.composio.dev/toolkits/fathom",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.75,
+  "evidence": [
+    {
+      "url": "https://developers.fathom.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:38+00:00",
+      "quoted_snippet": "Getting started Introduction Quickstart Webhooks Building with OAuth FAQ",
+      "content_hash": "fb809c8ddc1d2324ba36b015b0d24fbbf27f3328d7440ad94c866de762eced61"
+    },
+    {
+      "url": "https://developers.fathom.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:38+00:00",
+      "quoted_snippet": "API docs SDK Docs MCP",
+      "content_hash": "fb809c8ddc1d2324ba36b015b0d24fbbf27f3328d7440ad94c866de762eced61"
+    },
+    {
+      "url": "https://developers.fathom.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:38+00:00",
+      "quoted_snippet": "Generate an API key and make your first call in minutes.",
+      "content_hash": "fb809c8ddc1d2324ba36b015b0d24fbbf27f3328d7440ad94c866de762eced61"
+    },
+    {
+      "url": "https://developers.fathom.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:38+00:00",
+      "quoted_snippet": "Set up a webhook for your meetings.",
+      "content_hash": "fb809c8ddc1d2324ba36b015b0d24fbbf27f3328d7440ad94c866de762eced61"
+    },
+    {
+      "url": "https://developers.fathom.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:38+00:00",
+      "quoted_snippet": "Build a Fathom integration that other users can install.",
+      "content_hash": "fb809c8ddc1d2324ba36b015b0d24fbbf27f3328d7440ad94c866de762eced61"
+    },
+    {
+      "url": "https://fathom.video/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:45+00:00",
+      "quoted_snippet": "Free plan Unlimited recordings, instant call summaries, integrations with LLMs & more.",
+      "content_hash": "0204793fb9b176ffae2588fe2b626c61999964b19c74b29281559a2c5eb2ff85"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [
+    "Stage 3 probe to api.fathom.video failed DNS, whereas developer docs are hosted on developers.fathom.ai."
+  ],
+  "needs_human": true,
+  "needs_human_reason": "N/A - OAuth/Quickstart docs, webhooks, SDK docs, official MCP, and free-forever plan are confirmed.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 76,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 12,
+    "total": 76
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "Fathom MCP (documented in MCP section on developers.fathom.ai and pricing page)",
+    "buildability": "ready_now",
+    "main_blocker": "None for basic access; specific endpoint list and rate limits are on linked subpages not fetched here.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Confirmed Pass 1: Stage 3 .well-known/oauth-authorization-server and openid-configuration hits on fathom.video corroborate 'Building with OAuth' on developers.fathom.ai, alongside Webhooks, SDK Docs, MCP, and Free plan on fathom.video/pricing (api_key inferred from truncated 'Quickstart Guide Generate...' text)."
+}

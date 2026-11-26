@@ -1,0 +1,67 @@
+{
+  "app_id": 84,
+  "app": "Paygent Connect",
+  "probed_at": "2026-11-26T13:27:35+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://www.paygent.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.paygent.com/swagger.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.paygent.com/v3/api-docs",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://paygentconnect.com/openapi.json",
+      "http_status": null,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://paygentconnect.com/swagger.json",
+      "http_status": null,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://paygentconnect.com/v3/api-docs",
+      "http_status": null,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://www.paygent.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.paygent.com/.well-known/openid-configuration",
+      "http_status": 200,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://paygentconnect.com/.well-known/oauth-authorization-server",
+      "http_status": null,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://paygentconnect.com/.well-known/openid-configuration",
+      "http_status": null,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.paygent/",
+    "http_status": null,
+    "www_authenticate": "",
+    "error": "[Errno 11001] getaddrinfo failed",
+    "probed_at": "2026-11-26T13:27:35+00:00"
+  },
+  "github_mcp_repos": []
+}

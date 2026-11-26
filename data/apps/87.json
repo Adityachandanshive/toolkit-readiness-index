@@ -1,0 +1,126 @@
+{
+  "id": 87,
+  "app": "Xero",
+  "hint": "developer.xero.com",
+  "category": "Finance and Fintech",
+  "one_line": "Xero offers free developer signup, OAuth2/Bearer auth, webhooks, and an official MCP server, but API reference docs failed to load.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Xero MCP Server",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Only the developer portal landing page loaded; API specification, OAuth2 details, sandbox, and rate limit pages remain unavailable.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Unknown (rate limit docs failed to load).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "xero",
+    "source": "https://docs.composio.dev/toolkits/xero",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.45,
+  "evidence": [
+    {
+      "url": "https://developer.xero.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:39+00:00",
+      "quoted_snippet": "Sign up for a free account to build on the Xero platform.",
+      "content_hash": "6736bbe39606707d992ab9bd07847e154f1060cf523231231eb3f72797a7d3dc"
+    },
+    {
+      "url": "https://developer.xero.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:39+00:00",
+      "quoted_snippet": "Get Started with Xero's AI Toolkit including OpenAI Agents SDK, MCP Server, LangChain and prompt examples.",
+      "content_hash": "6736bbe39606707d992ab9bd07847e154f1060cf523231231eb3f72797a7d3dc"
+    },
+    {
+      "url": "https://developer.xero.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:39+00:00",
+      "quoted_snippet": "Webhooks",
+      "content_hash": "6736bbe39606707d992ab9bd07847e154f1060cf523231231eb3f72797a7d3dc"
+    },
+    {
+      "url": "https://developer.xero.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:39+00:00",
+      "quoted_snippet": "It utilises the client credentials grant type to provide a simplified, efficient developer experience.",
+      "content_hash": "6736bbe39606707d992ab9bd07847e154f1060cf523231231eb3f72797a7d3dc"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developer.xero.com/documentation/api/accounting/overview",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:30+00:00"
+    },
+    {
+      "url": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:31+00:00"
+    },
+    {
+      "url": "https://developer.xero.com/documentation/guides/oauth2/limits/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:34+00:00"
+    },
+    {
+      "url": "https://docs.xero.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:40+00:00"
+    },
+    {
+      "url": "https://developers.xero.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:41+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Only the developer portal landing page loaded; API reference, OAuth2 guide, and rate limit docs were empty/thin.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 50,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 50
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "Xero MCP Server (in Xero's AI Toolkit)",
+    "buildability": "unknown",
+    "main_blocker": "API overview and OAuth2 guide/limits pages failed as empty/thin pages, leaving API type, breadth, sandbox, and webhooks unconfirmed.",
+    "confidence": 0.45
+  },
+  "pass2_notes": "Confirmed free_self_serve, Webhooks in Documentation nav, and official Xero MCP Server from developer.xero.com; added bearer_token from Stage 3 401 WWW-Authenticate: Bearer probe. API type, breadth, and sandbox remain unknown.; Pass 1 marked webhooks unconfirmed, missed bearer_token from Stage 3 WWW-Authenticate: Bearer header, and lacked 'official:' prefix on Xero MCP Server."
+}

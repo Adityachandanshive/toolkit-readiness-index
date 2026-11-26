@@ -1,0 +1,14 @@
+{
+  "url": "https://developers.harvestapp.com/",
+  "final_url": "https://developers.harvestapp.com/",
+  "http_status": 451,
+  "content_type": "",
+  "headers": {},
+  "fetched_at": "2026-11-26T13:23:31+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": "disallowed_by_robots_txt",
+  "robots_allowed": false
+}

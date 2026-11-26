@@ -1,0 +1,111 @@
+{
+  "id": 91,
+  "app": "NotebookLM",
+  "hint": "cloud.google.com/gemini (Enterprise API)",
+  "category": "AI, Research and Media-native",
+  "one_line": "NotebookLM Enterprise overview confirms GCP admin/IAM setup for business UI, but NotebookLM API docs were not fetched.",
+  "auth_methods": [],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "NotebookLM Enterprise Developer guide and Reference pages were not fetched; overview only covers Google Cloud console admin setup and IAM roles.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Overview states usage limits are the same or greater than personal Gemini Notebook, without numeric API rate limits.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "notebook_lm",
+    "source": "https://docs.composio.dev/toolkits/notebook_lm",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.45,
+  "evidence": [
+    {
+      "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:40+00:00",
+      "quoted_snippet": "Administrators use the project's Google Cloud console UI to enable the Gemini Notebook capability",
+      "content_hash": "c16dc87848d556798e94d02eb781eb5866d9d1d52d311e5e17a24002a7abf069"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:40+00:00",
+      "quoted_snippet": "Users must be granted this role in order to access Gemini Notebook for business (including for free-trial subscriptions).",
+      "content_hash": "c16dc87848d556798e94d02eb781eb5866d9d1d52d311e5e17a24002a7abf069"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:40+00:00",
+      "quoted_snippet": "Create and manage notebooks (API)",
+      "content_hash": "c16dc87848d556798e94d02eb781eb5866d9d1d52d311e5e17a24002a7abf069"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:40+00:00",
+      "quoted_snippet": "Generate podcasts (API method)",
+      "content_hash": "c16dc87848d556798e94d02eb781eb5866d9d1d52d311e5e17a24002a7abf069"
+    },
+    {
+      "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:40+00:00",
+      "quoted_snippet": "Get licenses for Gemini Notebook for business",
+      "content_hash": "c16dc87848d556798e94d02eb781eb5866d9d1d52d311e5e17a24002a7abf069"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:42+00:00"
+    },
+    {
+      "url": "https://docs.google.com/",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:47+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "NotebookLM Enterprise API endpoints, protocol, auth mechanism, and API licensing are missing from fetched HTTP 200 excerpts (other fetched URLs cover generic Gemini API).",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 0,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 0
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "Fetched NotebookLM Enterprise overview only shows sidebar API page titles without auth, protocol, or licensing details.",
+    "confidence": 0.4
+  },
+  "pass2_notes": "Confirmed Pass 1: notebooklm-enterprise/docs/overview describes admin setup in Google Cloud console and Cloud Identity/OIDC/SAML user auth plus IAM role grants (even for free-trial subscriptions), while cloud.google.com/gemini and developers.google.com cover general Gemini models rather than NotebookLM Enterprise API.; cloud.google.com/gemini and developers.google.com document the general Gemini Developer API (x-goog-api-key), not NotebookLM Enterprise API."
+}

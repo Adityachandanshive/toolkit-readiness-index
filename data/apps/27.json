@@ -1,0 +1,102 @@
+{
+  "id": 27,
+  "app": "Telegram",
+  "hint": "core.telegram.org",
+  "category": "Communications and Messaging",
+  "one_line": "Telegram provides free-of-charge Bot and client APIs with unique bot authentication tokens and webhook support.",
+  "auth_methods": [
+    "other"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rpc_or_sdk",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; Bot API token auth, webhooks, and free-of-charge usage are documented.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not specified in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "telegram",
+    "source": "https://docs.composio.dev/toolkits/telegram",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://core.telegram.org/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:51+00:00",
+      "quoted_snippet": "You are welcome to use both APIs free of charge.",
+      "content_hash": "6afa80269096723b0c80bcc3683b0c9a0628b075bc39d110adb931274a9fa4fe"
+    },
+    {
+      "url": "https://core.telegram.org/bots/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:47+00:00",
+      "quoted_snippet": "Each bot is given a unique authentication token when it is created .",
+      "content_hash": "7b109cc6928ec667458e47092bc079e807657acd219ab54aa95f1dd0971700ab"
+    },
+    {
+      "url": "https://core.telegram.org/bots/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:47+00:00",
+      "quoted_snippet": "If you're using webhooks , you can perform a request to the Bot API",
+      "content_hash": "7b109cc6928ec667458e47092bc079e807657acd219ab54aa95f1dd0971700ab"
+    },
+    {
+      "url": "https://core.telegram.org/bots/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:47+00:00",
+      "quoted_snippet": "The Bot API is an HTTP-based interface created for developers keen on building bots for Telegram.",
+      "content_hash": "7b109cc6928ec667458e47092bc079e807657acd219ab54aa95f1dd0971700ab"
+    },
+    {
+      "url": "https://core.telegram.org/api",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:51+00:00",
+      "quoted_snippet": "It is 100% open for all developers who wish to create Telegram applications on our platform.",
+      "content_hash": "6afa80269096723b0c80bcc3683b0c9a0628b075bc39d110adb931274a9fa4fe"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 63,
+  "score_breakdown": {
+    "auth_accessibility": 8,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 15,
+    "total": 63
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "other"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rpc_or_sdk",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Bot API auth/token and webhook sections were not reached in the truncated excerpt.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Resolved Pass 1's needs_human blocker: core.telegram.org/bots/api explicitly documents unique bot authentication tokens and webhook request/response handling.; Pass 1 set needs_human=true because Bot API token auth and webhook sections were truncated, but targeted excerpts from core.telegram.org/bots/api directly document both."
+}

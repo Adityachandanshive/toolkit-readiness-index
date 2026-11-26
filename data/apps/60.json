@@ -1,0 +1,106 @@
+{
+  "id": 60,
+  "app": "Clay",
+  "hint": "clay.com",
+  "category": "Data, SEO and Scraping",
+  "one_line": "Clay offers a 14-day self-serve trial, webhook automation, and Clay MCP courses, but docs.clay.com serves Clay University with no public API docs.",
+  "auth_methods": [],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Clay MCP",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "docs.clay.com serves Clay University rather than developer API docs, and api.clay.com returned HTTP 404.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not documented in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "clay",
+    "source": "https://docs.composio.dev/toolkits/clay",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.55,
+  "evidence": [
+    {
+      "url": "https://docs.clay.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:01+00:00",
+      "quoted_snippet": "Clay University | The fastest way to master Clay",
+      "content_hash": "4d7ec347ae1ca024f0a5538f24d675d6999c9364eb4336def21d82d83b1a001a"
+    },
+    {
+      "url": "https://docs.clay.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:01+00:00",
+      "quoted_snippet": "Clay MCP for Reps",
+      "content_hash": "4d7ec347ae1ca024f0a5538f24d675d6999c9364eb4336def21d82d83b1a001a"
+    },
+    {
+      "url": "https://www.clay.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:05+00:00",
+      "quoted_snippet": "Start 14-day trial or buy now",
+      "content_hash": "3b131a74cb9e231890c3932e2546985aaaacf097a87d037621fe09ca24d5097a"
+    },
+    {
+      "url": "https://www.clay.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:05+00:00",
+      "quoted_snippet": "Automate any signal via webhook",
+      "content_hash": "3b131a74cb9e231890c3932e2546985aaaacf097a87d037621fe09ca24d5097a"
+    },
+    {
+      "url": "https://www.clay.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:05+00:00",
+      "quoted_snippet": "Build in Clay directly via a coding agent with API and CLI",
+      "content_hash": "3b131a74cb9e231890c3932e2546985aaaacf097a87d037621fe09ca24d5097a"
+    },
+    {
+      "url": "https://www.clay.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:05+00:00",
+      "quoted_snippet": "Start free trial",
+      "content_hash": "3b131a74cb9e231890c3932e2546985aaaacf097a87d037621fe09ca24d5097a"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Confirm whether Clay exposes a documented public REST/GraphQL API for external developers beyond table HTTP/webhook integrations and Clay MCP.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 25,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 15,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 25
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "Clay MCP",
+    "buildability": "unknown",
+    "main_blocker": "docs.clay.com serves Clay University rather than API docs, and pricing text is truncated before plan details.",
+    "confidence": 0.45
+  },
+  "pass2_notes": "Confirmed Pass 1 verdict. Full pricing excerpt verifies 14-day trial (Launch from $167/mo) and webhook signal automation, while docs.clay.com still serves Clay University with no developer API reference or auth documentation and Stage 3 probes found no OpenAPI spec (api.clay.com returned 404)."
+}

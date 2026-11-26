@@ -1,0 +1,27 @@
+{
+  "url": "https://systeme.io/openapi.json",
+  "final_url": "https://systeme.io/openapi.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:27:09 GMT",
+    "cache-control": "no-cache, private",
+    "content-encoding": "gzip",
+    "server": "nginx",
+    "vary": "Accept-Encoding",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 3e74b0c89b562282a810c16f34372bd4.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS52-P2",
+    "x-amz-cf-id": "EfEnULVryKaUw1MfsgyePoSm6ZwGyDNNluDWl5LuEQBZJ9QC3kkPmA=="
+  },
+  "fetched_at": "2026-11-26T13:27:09+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

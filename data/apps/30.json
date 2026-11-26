@@ -1,0 +1,150 @@
+{
+  "id": 30,
+  "app": "Vonage",
+  "hint": "developer.vonage.com",
+  "category": "Communications and Messaging",
+  "one_line": "Vonage offers broad REST JSON APIs with Basic/JWT/OAuth2 auth and signed webhooks, gated by unverified pricing (403) and US 10DLC/TFN registration.",
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Pricing page returned HTTP 403 so paid vs trial usage terms are unconfirmed, and US SMS requires 10DLC/TFN carrier registration.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not specified in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.71,
+  "evidence": [
+    {
+      "url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:50+00:00",
+      "quoted_snippet": "Authorization: Basic base64(API_KEY:API_SECRET)",
+      "content_hash": "48a405a8b0fb6e5f9261f72562966161b6d68717be71436b58ee7de8592ead76"
+    },
+    {
+      "url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:50+00:00",
+      "quoted_snippet": "When you create a Vonage account, an API key and secret will be created for you.",
+      "content_hash": "48a405a8b0fb6e5f9261f72562966161b6d68717be71436b58ee7de8592ead76"
+    },
+    {
+      "url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:50+00:00",
+      "quoted_snippet": "Messages supports both JWT and Basic authentication, however basic authentication does not support webhooks or advanced features such as ACLs.",
+      "content_hash": "48a405a8b0fb6e5f9261f72562966161b6d68717be71436b58ee7de8592ead76"
+    },
+    {
+      "url": "https://developer.vonage.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:36+00:00",
+      "quoted_snippet": "APIs are REST-based with JSON payloads.",
+      "content_hash": "21d0bd5d1572bfc0b7f5a1664bf96db57a1859c057d5bfe3a972dccf6ff3e24e"
+    },
+    {
+      "url": "https://developer.vonage.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:36+00:00",
+      "quoted_snippet": "Network APIs may require JWT plus OAuth 2.0 / CIBA consent flows where applicable.",
+      "content_hash": "21d0bd5d1572bfc0b7f5a1664bf96db57a1859c057d5bfe3a972dccf6ff3e24e"
+    },
+    {
+      "url": "https://developer.vonage.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:36+00:00",
+      "quoted_snippet": "US A2P SMS requires 10 DLC registration before sending application-to-person messages to US numbers.",
+      "content_hash": "21d0bd5d1572bfc0b7f5a1664bf96db57a1859c057d5bfe3a972dccf6ff3e24e"
+    },
+    {
+      "url": "https://developer.vonage.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:59+00:00",
+      "quoted_snippet": "Create a free account now!",
+      "content_hash": "de0b86f62f2cb7df88854488eac5708140dcc6eb1e62a77d9f3b7fb1a356d3cd"
+    },
+    {
+      "url": "https://developer.vonage.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:59+00:00",
+      "quoted_snippet": "Video REST API",
+      "content_hash": "de0b86f62f2cb7df88854488eac5708140dcc6eb1e62a77d9f3b7fb1a356d3cd"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.vonage.com/communications-apis/pricing/",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:21:55+00:00"
+    },
+    {
+      "url": "https://docs.vonage.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:22:01+00:00"
+    },
+    {
+      "url": "https://developers.vonage.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:22:03+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Vonage pricing page returned HTTP 403; although developer portal invites free account creation, usage pricing/trial credit terms cannot be confirmed from fetched text.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 47,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 47
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "basic",
+      "bearer_token"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing page returned HTTP 403; self-serve pricing/free tier cannot be confirmed from fetched text.",
+    "confidence": 0.71
+  },
+  "pass2_notes": "developer.vonage.com/llms.txt adds OAuth 2.0/CIBA for Network APIs, signed webhook verification for Messages/Voice APIs, and 10DLC/TFN registration requirements; authentication doc notes Basic auth does not support webhooks on Messages/Verify.; Pass 1 missed 'oauth2' documented in developer.vonage.com/llms.txt for Network APIs and missed US 10DLC/TFN carrier registration and Basic auth webhook limitations."
+}

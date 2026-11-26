@@ -1,0 +1,90 @@
+{
+  "id": 98,
+  "app": "Mermaid CLI",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "category": "AI, Research and Media-native",
+  "one_line": "Mermaid CLI is an open-source MIT command-line tool ready for local use with no hosted API or auth needed.",
+  "auth_methods": [],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "cli_only",
+    "breadth": "narrow",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Local CLI tool only (no hosted API or webhooks).",
+  "webhooks_supported": "no",
+  "sandbox_available": "no",
+  "rate_limit_notes": "N/A - local CLI tool.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "Command line tool for the Mermaid library",
+      "content_hash": "851940c70939852b351a144a5d5e36a64fe8797240377dd423409a662f6eaeec"
+    },
+    {
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "Resources Readme MIT license",
+      "content_hash": "851940c70939852b351a144a5d5e36a64fe8797240377dd423409a662f6eaeec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:46+00:00",
+      "quoted_snippet": "This is a command-line interface (CLI) for [mermaid](https://mermaid.js.org/).",
+      "content_hash": "1a1560bc0e5973a0987291740a47696114f3d9c6b0cb90db6370f7922443765d"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:46+00:00",
+      "quoted_snippet": "npm install -g @mermaid-js/mermaid-cli",
+      "content_hash": "1a1560bc0e5973a0987291740a47696114f3d9c6b0cb90db6370f7922443765d"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 34,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 20,
+    "api_breadth": 4,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 34
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "cli_only",
+    "api_breadth": "narrow",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Local CLI tool only (mmdc); no hosted API or webhooks.",
+    "confidence": 0.95
+  },
+  "pass2_notes": "Confirmed Pass 1: GitHub repo and README confirm local MIT-licensed CLI tool; docs.github.com and github.com/llms.txt in excerpts are generic GitHub docs unrelated to mermaid-cli."
+}

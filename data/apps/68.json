@@ -1,0 +1,109 @@
+{
+  "id": 68,
+  "app": "MongoDB Atlas",
+  "hint": "mongodb.com/docs/atlas/api",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "MongoDB Atlas provides a free-tier self-serve Administration REST API with OAuth 2.0 and API key (Digest) auth plus an official MCP server.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://www.mongodb.com/docs/mcp-server/get-started/",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Atlas Administration API is accessible over the public Internet only (not private endpoints), and numeric rate limits were not fetched.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "API Rate Limits section is linked in docs; numeric limits are not in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "mongodb",
+    "source": "https://docs.composio.dev/toolkits/mongodb",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://www.mongodb.com/docs/atlas/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:02+00:00",
+      "quoted_snippet": "Programmatically perform administrative tasks on your Atlas cluster outside of the Atlas UI with the Atlas Administration API.",
+      "content_hash": "c522c40e4ba3834494e1ebf2c8bfb5cfa98d40509957963ce8dada5688272ac2"
+    },
+    {
+      "url": "https://www.mongodb.com/docs/atlas/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:02+00:00",
+      "quoted_snippet": "Atlas Programmatic Access - Atlas - MongoDB Docs",
+      "content_hash": "c522c40e4ba3834494e1ebf2c8bfb5cfa98d40509957963ce8dada5688272ac2"
+    },
+    {
+      "url": "https://www.mongodb.com/docs/atlas/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:02+00:00",
+      "quoted_snippet": "Build with MongoDB Atlas Get started for free in minutes Sign Up",
+      "content_hash": "c522c40e4ba3834494e1ebf2c8bfb5cfa98d40509957963ce8dada5688272ac2"
+    },
+    {
+      "url": "https://www.mongodb.com/docs/atlas/configure-api-access/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:07+00:00",
+      "quoted_snippet": "Service account access tokens ( OAuth 2.0)",
+      "content_hash": "0ea64c1ec8ec0babfe7c926a2035e81fc440e44f7ba698f264383c96bacfd6d2"
+    },
+    {
+      "url": "https://www.mongodb.com/docs/atlas/configure-api-access/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:07+00:00",
+      "quoted_snippet": "API keys ( HTTP Digest Authentication)",
+      "content_hash": "0ea64c1ec8ec0babfe7c926a2035e81fc440e44f7ba698f264383c96bacfd6d2"
+    },
+    {
+      "url": "https://www.mongodb.com/docs/atlas/configure-api-access/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:07+00:00",
+      "quoted_snippet": "Get Started with the Atlas Administration API - Atlas - MongoDB Docs",
+      "content_hash": "0ea64c1ec8ec0babfe7c926a2035e81fc440e44f7ba698f264383c96bacfd6d2"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 80,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 80
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "Fetched pages only captured top site navigation; API endpoints, protocol, and auth body were truncated.",
+    "confidence": 0.25
+  },
+  "pass2_notes": "Refuted Pass 1 unknowns using targeted Atlas API docs and llms.txt confirming REST Admin API, OAuth 2.0/API key auth, Free tier, and official MCP server.; Pass 1 marked api_type, api_breadth, and buildability 'unknown', auth_methods=[], and existing_mcp=null due to nav-only excerpts; targeted docs resolve all of them."
+}

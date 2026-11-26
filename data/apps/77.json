@@ -1,0 +1,132 @@
+{
+  "id": 77,
+  "app": "ClickUp",
+  "hint": "clickup.com/api",
+  "category": "Productivity and Project Management",
+  "one_line": "ClickUp provides a broad REST API with PAT/OAuth2 Bearer auth, webhooks, and an official MCP server, with admin and plan caveats.",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://developer.clickup.com/",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "OAuth app creation requires Workspace owners/admins, some endpoints require Enterprise Plan, and full plan availability/rate limits are not in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limits page exists in navigation, but exact limits are not in the fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "clickup",
+    "source": "https://docs.composio.dev/toolkits/clickup",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.71,
+  "evidence": [
+    {
+      "url": "https://developer.clickup.com/docs/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:19+00:00",
+      "quoted_snippet": "Only Workspace owners or admins can create OAuth apps.",
+      "content_hash": "96a48abfbb1b89b6d66340ea85ec4dfbdc85c85b2ba36d36c4832f851a6ae9fc"
+    },
+    {
+      "url": "https://developer.clickup.com/docs/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:19+00:00",
+      "quoted_snippet": "This token is used in the Authorization: Bearer {access_token} header for all API requests made on behalf of the user.",
+      "content_hash": "96a48abfbb1b89b6d66340ea85ec4dfbdc85c85b2ba36d36c4832f851a6ae9fc"
+    },
+    {
+      "url": "https://developer.clickup.com/docs/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:19+00:00",
+      "quoted_snippet": "Authenticate to the ClickUp API using a personal token or OAuth.",
+      "content_hash": "96a48abfbb1b89b6d66340ea85ec4dfbdc85c85b2ba36d36c4832f851a6ae9fc"
+    },
+    {
+      "url": "https://developer.clickup.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:46+00:00",
+      "quoted_snippet": "This endpoint is only available to Workspaces on our [Enterprise Plan](https://clickup.com/pricing).",
+      "content_hash": "bdaf81eabbad49092a498339bb0077b784c2643b085e4d538cc9cddbb2aa8055"
+    },
+    {
+      "url": "https://developer.clickup.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:33+00:00",
+      "quoted_snippet": "Webhooks Trigger workflows from ClickUp events.",
+      "content_hash": "de81ec0d537fb8e948f024ce7c6f3152d33473d6ab477c6019a61e295cfaf4ba"
+    },
+    {
+      "url": "https://developer.clickup.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:33+00:00",
+      "quoted_snippet": "Trigger workflows from ClickUp events.",
+      "content_hash": "de81ec0d537fb8e948f024ce7c6f3152d33473d6ab477c6019a61e295cfaf4ba"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developer.clickup.com/docs/index",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:15+00:00"
+    },
+    {
+      "url": "https://docs.clickup.com/",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:30+00:00"
+    },
+    {
+      "url": "https://developers.clickup.com/",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:32+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Full API availability by plan, specific rate limits, and sandbox availability are not detailed in the fetched excerpts.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 57,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 57
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://developer.clickup.com/",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "API availability by plan, Docs API limitations, and rate limits are referenced in navigation without body details.",
+    "confidence": 0.71
+  },
+  "pass2_notes": "Added bearer_token to auth_methods, official: prefix to existing_mcp, confirmed webhooks, and noted Workspace admin and Enterprise-tier endpoint restrictions.; Pass 1 omitted bearer_token from auth_methods and omitted 'official:' prefix on existing_mcp.; Targeted llms.txt shows guest endpoints are gated to Enterprise Plan, and auth docs require Workspace owners or admins to create OAuth apps."
+}

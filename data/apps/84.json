@@ -1,0 +1,94 @@
+{
+  "id": 84,
+  "app": "Paygent Connect",
+  "hint": "paygent (NMI-powered)",
+  "category": "Finance and Fintech",
+  "one_line": "Paygent Connect has no HTTP 200 documentation and failed DNS resolution on api.paygent, leaving all API attributes unknown.",
+  "auth_methods": [],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "No HTTP 200 documentation pages exist and Stage 3 probe failed DNS lookup for api.paygent.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Unknown (no docs available).",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.1,
+  "evidence": [],
+  "fetch_failures": [
+    {
+      "url": "https://www.paygent.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:26+00:00"
+    },
+    {
+      "url": "https://paygentconnect.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:27+00:00"
+    },
+    {
+      "url": "https://secure.nmi.com/merchants/resources/integration/integration_portal.php",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:29+00:00"
+    },
+    {
+      "url": "https://paygent",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:35+00:00"
+    },
+    {
+      "url": "https://docs.paygent/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:37+00:00"
+    },
+    {
+      "url": "https://developers.paygent/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:38+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "No HTTP 200 documentation content or Stage 3 probe signals were retrieved for Paygent Connect.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 0,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 0
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (empty/thin page, DNS errors, and robots.txt 451).",
+    "confidence": 0.1
+  },
+  "pass2_notes": "Confirmed Pass 1: no HTTP 200 docs in cache and Stage 3 probes returned no OpenAPI, OAuth, or reachable API host."
+}

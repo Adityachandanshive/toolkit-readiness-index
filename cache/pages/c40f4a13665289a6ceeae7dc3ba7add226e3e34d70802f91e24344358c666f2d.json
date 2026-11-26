@@ -1,0 +1,30 @@
+{
+  "url": "https://developers.klaviyo.com/.well-known/openid-configuration",
+  "final_url": "https://developers.klaviyo.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:09 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "link": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt\", </.well-known/api-catalog>; rel=\"api-catalog\"",
+    "vary": "Accept, Cookie",
+    "content-security-policy-report-only": "default-src * 'unsafe-inline' 'unsafe-eval' data: blob:; report-uri https://www.klaviyo.com/csp/",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093a9e984cb87c-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:09+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

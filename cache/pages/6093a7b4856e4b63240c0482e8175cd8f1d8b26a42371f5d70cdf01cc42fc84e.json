@@ -1,0 +1,23 @@
+{
+  "url": "https://docs.dataforseo.com/robots.txt",
+  "final_url": "https://docs.dataforseo.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:22:26 GMT",
+    "content-type": "text/plain",
+    "content-length": "452",
+    "last-modified": "Thu, 20 Feb 2025 15:34:01 GMT",
+    "connection": "keep-alive",
+    "etag": "\"67b74b69-1c4\"",
+    "accept-ranges": "bytes"
+  },
+  "fetched_at": "2026-11-26T13:22:26+00:00",
+  "content_hash": "c9283bf900acd69d63ab753ec90d87d3e70a8bd9d4b8f9d1cd9cf15b6150628a",
+  "raw_len": 452,
+  "text_len": 452,
+  "text": "User-Agent: *\r\nDisallow: /v2/\r\n\r\nDisallow: /cgi-bin/\r\nDisallow: /wp-admin/\r\nDisallow: /?                    \r\nDisallow: /*?s=                 \r\nDisallow: /*&s=                 \r\nDisallow: /v3/search            \r\nDisallow: /v3/author/           \r\nDisallow: /*/embed$\r\nDisallow: /*/page/              \r\nDisallow: /xmlrpc.php           \r\nDisallow: /*utm*=               \r\nDisallow: /*openstat=           \r\n\r\nAllow: /v3/wp-admin/admin-ajax.php\r\nAllow: /v3/",
+  "error": null,
+  "robots_allowed": true
+}

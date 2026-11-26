@@ -1,0 +1,120 @@
+{
+  "id": 21,
+  "app": "Slack",
+  "hint": "slack.com",
+  "category": "Communications and Messaging",
+  "one_line": "Slack offers a free-forever self-serve plan, HTTP RPC Web API with OAuth2/Bearer auth, Events API/webhooks, and official MCP registry presence.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rpc_or_sdk",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:mentioned_in_official_mcp_registry",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; org-wide installation may require an Org Owner or Org Admin, while standard workspace apps and Free tier are self-serve.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits page is listed in API navigation; specific numeric limits are not included in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "slack",
+    "source": "https://docs.composio.dev/toolkits/slack",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://api.slack.com/authentication/oauth-v2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:45+00:00",
+      "quoted_snippet": "The oauth.v2.user.access API method generates a user token by default following the standard OAuth spec",
+      "content_hash": "0e3251fd62f9f209e8da2d0717cff45117b5068302780ae127da0811f46b64e3"
+    },
+    {
+      "url": "https://api.slack.com/authentication/oauth-v2",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:45+00:00",
+      "quoted_snippet": "Slack apps are installed with a v2 OAuth 2.0 flow.",
+      "content_hash": "0e3251fd62f9f209e8da2d0717cff45117b5068302780ae127da0811f46b64e3"
+    },
+    {
+      "url": "https://api.slack.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:34+00:00",
+      "quoted_snippet": "It’s free to use for as long as you want for teams of all sizes.",
+      "content_hash": "d08ba41e1e7bbccb335dd566f975bb9e93ad9f65bfa48a5c0fb109bc0095e267"
+    },
+    {
+      "url": "https://api.slack.com/web",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:39+00:00",
+      "quoted_snippet": "The Web API is a collection of HTTP RPC-style methods , all with URLs in the form https://slack.com/api/METHOD_FAMILY.method .",
+      "content_hash": "85be25c6220e7d9f1c8bc5f3f29adc4678f2888dd2c10c67d29fb6241c58fcc0"
+    },
+    {
+      "url": "https://api.slack.com/web",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:39+00:00",
+      "quoted_snippet": "The Web API is a collection of HTTP RPC-style methods",
+      "content_hash": "85be25c6220e7d9f1c8bc5f3f29adc4678f2888dd2c10c67d29fb6241c58fcc0"
+    },
+    {
+      "url": "https://api.slack.com/web",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:39+00:00",
+      "quoted_snippet": "You must transmit your token as a bearer token in the Authorization HTTP header.",
+      "content_hash": "85be25c6220e7d9f1c8bc5f3f29adc4678f2888dd2c10c67d29fb6241c58fcc0"
+    },
+    {
+      "url": "https://slack.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:51+00:00",
+      "quoted_snippet": "Or start with the basics for free, and upgrade at any time.",
+      "content_hash": "a88ea8bdb626ee7c081b339270ca8f520eff96d2f53a962f06e4e616a1df0eac"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rpc_or_sdk",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing page excerpt was truncated before plan tiers appeared; self-serve plan tier cannot be confirmed from fetched text.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Stage 3 .well-known/openid-configuration hit and official MCP registry flag plus slack.com/pricing Free forever tier resolve Pass 1 gaps; Events API and incoming-webhook scope confirm webhook support.; Pass 1 marked self_serve='unknown' and needs_human=true due to truncated pricing text, but https://slack.com/pricing confirms a Free forever tier and https://api.slack.com/llms.txt confirms free usage.; Pass 1 had existing_mcp=null, whereas Stage 3 probe confirms mentioned_in_official_mcp_registry=true and oauth-v2 docs note MCP authorization flow support."
+}

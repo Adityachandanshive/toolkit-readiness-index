@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.salesforce.com/robots.txt",
+  "final_url": "https://docs.salesforce.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "content-type": "text/plain",
+    "content-length": "42",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:22:29 GMT",
+    "cache-control": "max-age=86400, public",
+    "server": "AmazonS3",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; frame-ancestors 'self'; base-uri 'self'; object-src 'none'",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-robots-tag": "noindex, nofollow, noarchive",
+    "last-modified": "Tue, 22 Sep 2026 01:26:10 GMT",
+    "x-amz-version-id": "null",
+    "etag": "\"b5e577ed94eec0143471e61ed6b9eea8\"",
+    "via": "1.1 7907373fb5c4c5a22663e007b1b599cc.cloudfront.net (CloudFront)",
+    "x-cache": "Miss from cloudfront",
+    "x-amz-cf-pop": "BOM78-P11",
+    "x-amz-cf-id": "FQjRp_IV_GH0lV-vfFR6X-yi71N3zSjT-dntPCBorhj-UR2-t_7uMA=="
+  },
+  "fetched_at": "2026-11-26T13:22:29+00:00",
+  "content_hash": "e7976dc98c7d3f3626025daeda8f3f0af0ab69a536b40ee13f40b1cec0339836",
+  "raw_len": 42,
+  "text_len": 42,
+  "text": "User-agent: *\nAllow: /\nDisallow: /config/\n",
+  "error": null,
+  "robots_allowed": true
+}

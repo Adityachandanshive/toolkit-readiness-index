@@ -1,0 +1,27 @@
+{
+  "url": "https://docs.reducto.ai/robots.txt",
+  "final_url": "https://docs.reducto.ai/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:42 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "MISS",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iJew8%2B5K4NcqxhEoNr5hAd4zZwTvQiAlEn5%2FnaaDqlTCCT2xVeeHdyNqu7z4MpwJj4YNkSo1WKpw4Neqy9s%2FTzmLYbKYEIWtZ81llH5ecDG4ccyJBpB9y7Hn7Rpw0jb95w%3D%3D\"}]}",
+    "etag": "W/\"1dacbdf7f0b018c25242cabb1950becf\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a60935848ccf1f8a-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:41+00:00",
+  "content_hash": "68169212e886ad81fa6d62193df6ec3d748334e2d43944a0592a778d42695acd",
+  "raw_len": 130,
+  "text_len": 130,
+  "text": "User-agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\n\nSitemap: https://docs.reducto.ai/sitemap-index.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

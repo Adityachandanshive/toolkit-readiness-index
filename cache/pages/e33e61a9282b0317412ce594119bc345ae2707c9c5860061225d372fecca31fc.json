@@ -1,0 +1,31 @@
+{
+  "url": "https://transcriptapi.com/docs",
+  "final_url": "https://transcriptapi.com/docs/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:46 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "content-security-policy": "frame-ancestors 'none'",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=VDxEFQFnDNqJqdhbqO9nR1EAKuSdgHKQ1PwB6Z7VmGLeRynu6HWJFB8dNl5Wsb1qEN1UusTv5QWdfKg3%2FEeTLq7t%2FbuebLD%2BGPkrsSWs4%2BFaNAeYwyLPLFYgCTOw4vd5Mb5jhg%3D%3D\"}]}",
+    "last-modified": "Tue, 24 Nov 2026 18:58:18 GMT",
+    "server": "cloudflare",
+    "vary": "Accept-Encoding",
+    "x-frame-options": "DENY",
+    "cf-cache-status": "DYNAMIC",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=4,cfOrigin;dur=140",
+    "content-encoding": "gzip",
+    "cf-ray": "a60935a95818f27f-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:23:46+00:00",
+  "content_hash": "68eb3ac6be1593e860b69a7dca66edeed8dc33bc83494d7fdaf030ec521b7c46",
+  "raw_len": 26426,
+  "text_len": 1094,
+  "text": "TranscriptAPI Documentation | TranscriptAPI.com Skip to content TranscriptAPI.com \nSearch Ctrl K Cancel \nSelect theme Dark Light Auto \nTranscriptAPI Documentation \nExtract YouTube video transcripts with a simple API call or through Model Context Protocol \nGet Started View API Reference \nQuick Access \nSection titled “Quick Access” \nAPI Reference \nComplete guide to transcripts, search, channel, and playlist endpoints with\nauthentication, parameters, and examples. \nView API Reference → \nMCP Integration \nUse TranscriptAPI with Model Context Protocol for seamless integration with\nAI tools. View MCP Documentation → \nGuides & Tutorials \nStep-by-step guides for integrating TranscriptAPI into your applications and\nworkflows. MCP Integration Guides: \nChatGPT Setup \nClaude Setup \nOpenAI Agent Builder \nLLMS.txt \nAI-friendly documentation format for LLM context. Download the complete docs\nin a single text file. \nDownload LLMS.txt → \nSupport & Billing \nGet help with billing, credits, and other account-related questions. \nContact Us \nBilling & Credits \nLast updated: Feb 1, 2026 \nNext Overview",
+  "error": null,
+  "robots_allowed": true
+}

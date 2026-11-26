@@ -1,0 +1,110 @@
+{
+  "id": 97,
+  "app": "higgsfield",
+  "hint": "higgsfield.ai/cli (content suite)",
+  "category": "AI, Research and Media-native",
+  "one_line": "Higgsfield offers a documented REST API with Key ID/Secret auth, webhooks, CLI, and official MCP, but credit pricing is unverified.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Higgsfield MCP (documented at higgsfield.ai/cli)",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Credit pricing and whether free API credits are included on signup are not stated in the fetched pages.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits page listed in docs.higgsfield.ai navigation; numeric limits not in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "higgsfield",
+    "source": "https://docs.composio.dev/toolkits/higgsfield",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://docs.higgsfield.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:47+00:00",
+      "quoted_snippet": "--header \"Authorization: Key ${ HF_API_KEY_ID }:${ HF_API_KEY_SECRET }",
+      "content_hash": "886c5dae2f86760738f4da01bb968809ca8f5d4da883440c5823bd0249d1f3cb"
+    },
+    {
+      "url": "https://docs.higgsfield.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:47+00:00",
+      "quoted_snippet": "result or receive a webhook when processing finishes.",
+      "content_hash": "886c5dae2f86760738f4da01bb968809ca8f5d4da883440c5823bd0249d1f3cb"
+    },
+    {
+      "url": "https://docs.higgsfield.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:47+00:00",
+      "quoted_snippet": "Generate images and videos through one authenticated, asynchronous API.",
+      "content_hash": "886c5dae2f86760738f4da01bb968809ca8f5d4da883440c5823bd0249d1f3cb"
+    },
+    {
+      "url": "https://docs.higgsfield.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:47+00:00",
+      "quoted_snippet": "Create and manage server-side credentials in Higgsfield Console.",
+      "content_hash": "886c5dae2f86760738f4da01bb968809ca8f5d4da883440c5823bd0249d1f3cb"
+    },
+    {
+      "url": "https://docs.higgsfield.ai/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:47+00:00",
+      "quoted_snippet": "Submit a request to a model endpoint, then poll for the result or receive a webhook when processing finishes.",
+      "content_hash": "886c5dae2f86760738f4da01bb968809ca8f5d4da883440c5823bd0249d1f3cb"
+    },
+    {
+      "url": "https://higgsfield.ai/cli",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "Higgsfield tools use the same credit system as the Higgsfield platform.",
+      "content_hash": "b1322d1cf52220f9040d0a6e731e287c84af212ea2912ff3d55ab82c743c0a48"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Check higgsfield.ai pricing page to determine whether API/MCP generation includes free self-serve credits or requires purchasing credits/a paid plan.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 51,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 51
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "Higgsfield MCP (mentioned on higgsfield.ai and higgsfield.ai/cli)",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Credit pricing and whether free API credits are available are not stated in the fetched pages.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Confirmed Pass 1: docs.higgsfield.ai confirms 'Authorization: Key ${HF_API_KEY_ID}:${HF_API_KEY_SECRET}' and webhook callbacks; higgsfield.ai/cli confirms MCP authenticates via Higgsfield account and uses platform credits, but pricing page was not fetched."
+}

@@ -1,0 +1,119 @@
+{
+  "id": 49,
+  "app": "Amazon Selling Partner",
+  "hint": "developer-docs.amazon.com/sp-api",
+  "category": "Ecommerce",
+  "one_line": "Amazon Selling Partner API is a broad partner-gated REST API using OAuth2/LWA token exchange with a dedicated SP-API Sandbox and Solution Provider Portal approval gates.",
+  "auth_methods": [
+    "oauth2",
+    "other"
+  ],
+  "self_serve": "partner_gated",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Partner-gated onboarding: requires Solution Provider Portal developer registration, identity verification, and Seller Central role approval before production access.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Docs reference 'Usage Plans and Rate Limits' and per-API rate limit pages (e.g., A+ Content API Rate Limits), without numeric values in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://developer-docs.amazon.com/sp-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:40+00:00",
+      "quoted_snippet": "Learn how to get started and build applications with Amazon's REST-based SP-API.",
+      "content_hash": "0feab37bac5669e2cd09aba7578b086f52c02d420a938acb3a420245fd67c658"
+    },
+    {
+      "url": "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:30+00:00",
+      "quoted_snippet": "OAuth authorization provides secure access to data with permissions.",
+      "content_hash": "0d31c00924b8a8060723d6e9293e6f7f1634c07046415465f1708b45e5729255"
+    },
+    {
+      "url": "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:30+00:00",
+      "quoted_snippet": "Step 5: Make Your First Call to the SP-API Sandbox",
+      "content_hash": "0d31c00924b8a8060723d6e9293e6f7f1634c07046415465f1708b45e5729255"
+    },
+    {
+      "url": "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:30+00:00",
+      "quoted_snippet": "Service Provider Registration and Role Approval Process Overview",
+      "content_hash": "0d31c00924b8a8060723d6e9293e6f7f1634c07046415465f1708b45e5729255"
+    },
+    {
+      "url": "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:30+00:00",
+      "quoted_snippet": "Step 4: Register a Sandbox Application",
+      "content_hash": "0d31c00924b8a8060723d6e9293e6f7f1634c07046415465f1708b45e5729255"
+    },
+    {
+      "url": "https://developer-docs.amazon.com/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:39+00:00",
+      "quoted_snippet": "Automate your SP-API calls with Login with Amazon (LWA) token exchange and authentication.",
+      "content_hash": "f212a9925fab22b1b3ddfb83b269cae76b5cb1632232d7c0fcc246e047bd1ef8"
+    },
+    {
+      "url": "https://developer-docs.amazon.com/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:39+00:00",
+      "quoted_snippet": "Send test requests and receive responses in the SP-API sandbox environment.",
+      "content_hash": "f212a9925fab22b1b3ddfb83b269cae76b5cb1632232d7c0fcc246e047bd1ef8"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Exact per-API rate limit values and Notifications/webhook push configuration details are not shown in the fetched excerpts.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 44,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 2,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 44
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "other"
+    ],
+    "self_serve": "partner_gated",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Requires Solution Provider Portal account, identity verification, developer registration, and Seller Central role approval before production access.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Corrected Pass 1 auth_methods to include oauth2 (LWA OAuth token exchange proven in llms.txt and docs) and updated sandbox_available to 'yes'.; Pass 1 set auth_methods=['other'] and claimed LWA details were missing, but targeted docs and llms.txt explicitly document OAuth authorization workflows and Login with Amazon (LWA) token exchange plus SP-API Sandbox."
+}

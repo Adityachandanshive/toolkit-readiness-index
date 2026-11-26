@@ -1,0 +1,43 @@
+{
+  "app_id": 43,
+  "app": "BigCommerce",
+  "probed_at": "2026-11-26T13:27:16+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.bigcommerce.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.bigcommerce.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.bigcommerce.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.bigcommerce.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://developer.bigcommerce.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.bigcommerce.com/stores/",
+    "final_url": "https://api.bigcommerce.com/stores/",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:16+00:00"
+  },
+  "github_mcp_repos": []
+}

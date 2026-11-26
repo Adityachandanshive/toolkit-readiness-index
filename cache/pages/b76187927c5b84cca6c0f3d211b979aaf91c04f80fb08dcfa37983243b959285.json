@@ -1,0 +1,29 @@
+{
+  "url": "https://www.helpscout.com/robots.txt",
+  "final_url": "https://www.helpscout.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-origin": "*",
+    "age": "151360",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline; filename=\"robots.txt\"",
+    "content-length": "548",
+    "content-type": "text/plain; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:21:36 GMT",
+    "etag": "\"75bd910ae29daeb66686f5f5d9d5a489\"",
+    "last-modified": "Tue, 24 Nov 2026 19:18:56 GMT",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::mqlrv-1795699296746-397dc6869329"
+  },
+  "fetched_at": "2026-11-26T13:21:36+00:00",
+  "content_hash": "d9e8925b9f4a05fc812c85391c0328442054c0b78ae6867ae1046ffc0994b486",
+  "raw_len": 548,
+  "text_len": 548,
+  "text": "User-agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\nDisallow: /ab/\n\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: Meta-ExternalAgent\nUser-agent: Amazonbot\nUser-agent: CCBot\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\nDisallow: /ab/\n\nSitemap: https://www.helpscout.com/sitemap.xml",
+  "error": null,
+  "robots_allowed": true
+}

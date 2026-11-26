@@ -1,0 +1,102 @@
+{
+  "id": 38,
+  "app": "Pinterest",
+  "hint": "developers.pinterest.com",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "Pinterest API v5 is a broad REST API with an OpenAPI YAML spec, OAuth 2.0, and a sandbox environment, gated by Pinterest app review for Trial access.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "admin_approval",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://raw.githubusercontent.com/pinterest/api-description/main/v5/openapi.yaml",
+    "existing_mcp": "official:Pinterest MCP (announced/on the way)",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Requires a Pinterest business account and Pinterest application review for Trial access before generating OAuth tokens.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Rate limits doc linked in llms.txt (/docs/reference/rate-limits.md), but specific limits are not in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "pinterest",
+    "source": "https://docs.composio.dev/toolkits/pinterest",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.88,
+  "evidence": [
+    {
+      "url": "https://developers.pinterest.com/docs/getting-started/introduction/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:09+00:00",
+      "quoted_snippet": "Application requests are reviewed by Pinterest.",
+      "content_hash": "6324af8035dcfd57c4f063133819a37de4f725a9b7b9ec43cdab9185facda2e0"
+    },
+    {
+      "url": "https://developers.pinterest.com/docs/getting-started/introduction/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:09+00:00",
+      "quoted_snippet": "Our sandbox environment allows you to make test calls without impacting the Pinterest product environment.",
+      "content_hash": "6324af8035dcfd57c4f063133819a37de4f725a9b7b9ec43cdab9185facda2e0"
+    },
+    {
+      "url": "https://developers.pinterest.com/docs/getting-started/introduction/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:09+00:00",
+      "quoted_snippet": "Build a working authentication flow based on OAuth 2",
+      "content_hash": "6324af8035dcfd57c4f063133819a37de4f725a9b7b9ec43cdab9185facda2e0"
+    },
+    {
+      "url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:14+00:00",
+      "quoted_snippet": "select OAuth under Pinterest REST API (latest) in the left navigation panel.",
+      "content_hash": "28d7a0680de0601784cb1bc8f2d17417f0e65583cafcfd4266d961b8543349af"
+    },
+    {
+      "url": "https://developers.pinterest.com/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:38+00:00",
+      "quoted_snippet": "Raw OpenAPI specification for the Pinterest API v5",
+      "content_hash": "3b893a007d4430b7bfaab0b74caef81c4ef9ef4b807f300f5f7b147615351288"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 76,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 6,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 76
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "admin_approval",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Pinterest MCP (announced/on the way)",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Requires a Pinterest business account and application review by Pinterest for Trial access before generating tokens.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Resolved api_type='rest', openapi_spec_url from developers.pinterest.com/llms.txt, and sandbox_available='yes'. Official Pinterest MCP is announced ('on the way') on the portal.; Pass 1 marked api_type='unknown', openapi_spec_url=null, and needs_human=true; targeted docs and /llms.txt prove REST API v5, a public OpenAPI YAML spec URL, and a Sandbox environment."
+}

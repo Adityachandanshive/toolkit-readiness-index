@@ -1,0 +1,30 @@
+{
+  "url": "https://consensus.app/robots.txt",
+  "final_url": "https://consensus.app/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:39 GMT",
+    "content-type": "text/plain",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "referrer-policy": "origin-when-cross-origin",
+    "set-cookie": "__consensus_country=in; Path=/; Max-Age=86400; SameSite=Lax; Secure",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "via": "1.1 google",
+    "cf-cache-status": "BYPASS",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "server-timing": "cfCacheStatus;desc=\"BYPASS\", cfEdge;dur=9,cfOrigin;dur=283",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YbQ2uaP9Idg6twy2c4v3YGD%2FCqibPNmP2NgXGADXtM8wrZvWMBsJlTxyr%2Fc9OT%2B%2BbJx7ISqzQ7VIzu3JyE8LnZLUt6x2%2BErHK6vWqT5YMQ5y1tZPLKHW8yVr9QJia64%3D\"}]}",
+    "cf-ray": "a609357abb7b79fa-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:39+00:00",
+  "content_hash": "e2c69d61333f01468b8bf8e9ab7512d5fc992643cfe0fb52f07c8eb095f7789d",
+  "raw_len": 357,
+  "text_len": 357,
+  "text": "User-agent: *\nAllow: /home/wp-content/uploads/\nDisallow: /home/wp-content/plugins/\nDisallow: /home/wp-admin/\nDisallow: /home/readme.html\nDisallow: /blog/\nCrawl-delay: 1\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Perplexity-User\nAllow: /\n\nSitemap: https://consensus.app/sitemap.xml",
+  "error": null,
+  "robots_allowed": true
+}

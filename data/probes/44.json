@@ -1,0 +1,43 @@
+{
+  "app_id": 44,
+  "app": "Salesforce Commerce Cloud",
+  "probed_at": "2026-11-26T13:27:13+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.salesforce.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.salesforce.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.salesforce.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.salesforce.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.salesforce.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.salesforce.com/",
+    "final_url": "https://api.salesforce.com/",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "",
+    "probed_at": "2026-11-26T13:27:13+00:00"
+  },
+  "github_mcp_repos": []
+}

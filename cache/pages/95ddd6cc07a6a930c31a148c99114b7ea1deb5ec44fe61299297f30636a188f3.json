@@ -1,0 +1,32 @@
+{
+  "url": "https://docs.clay.com/en/",
+  "final_url": "https://university.clay.com/en",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:28:29 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "set-cookie": "_cfuvid=1cqkWKUQbJ49m95EFSlEmK_v0Gj_H5Npu3IzIGaqM8g-1795699709.2970388-1.0.1.1-vGi0d3k_kdK1WyQHj38Up44TcjTKpVw9GB4PjD02388; HttpOnly; SameSite=None; Secure; Path=/; Domain=university.clay.com",
+    "cf-ray": "a6093c8f1f54c16e-BOM",
+    "cf-cache-status": "HIT",
+    "cache-control": "max-age=43200",
+    "content-encoding": "gzip",
+    "etag": "W/\"c2e869c9558bcb03b9c8a76c6b37e890\"",
+    "last-modified": "Tue, 24 Nov 2026 06:46:55 GMT",
+    "server": "cloudflare",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "surrogate-key": "university.clay.com 687563213dfbc91a782122b1 pageId:687563223dfbc91a78212335 404req sp:a340afbeb7f246c161fc0ab697a3e6d9",
+    "x-wf-region": "us-east-1",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:28:29+00:00",
+  "content_hash": "0d370d886390dfccf405cdf2d31fa5cb166289a13dd75152b1558b6c0f416b92",
+  "raw_len": 27210,
+  "text_len": 101,
+  "text": "Not Found \n404 \nPage Not Found \nThe page you are looking for doesn't exist or has been moved \nGo home",
+  "error": "http_404",
+  "robots_allowed": true
+}

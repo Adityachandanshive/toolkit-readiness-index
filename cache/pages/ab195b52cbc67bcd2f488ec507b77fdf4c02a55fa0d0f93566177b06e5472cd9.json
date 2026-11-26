@@ -1,0 +1,24 @@
+{
+  "url": "https://www.plain.com/openapi.json",
+  "final_url": "https://www.plain.com/openapi.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-length": "10",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:27:04 GMT",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=31536000;",
+    "x-content-type-options": "nosniff",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1::r7gt6-1795699624695-e44318ae97a2"
+  },
+  "fetched_at": "2026-11-26T13:27:04+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

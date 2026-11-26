@@ -1,0 +1,129 @@
+{
+  "id": 10,
+  "app": "DealCloud",
+  "hint": "api.docs.dealcloud.com",
+  "category": "CRM and Sales",
+  "one_line": "Broad REST API with API Keys, Authorization Token, Python SDK, and official DealCloud MCP in TOC, but self-serve/pricing access is unknown.",
+  "auth_methods": [
+    "api_key",
+    "other"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: DealCloud MCP (community: jstewartrr/infra-20251230-mcp-dealcloud)",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Product/pricing page returned HTTP 403; self-serve access, exact auth token scheme, and rate limits are missing from the TOC-only doc excerpt, and api.dealcloud.com failed DNS resolution.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limits page exists in TOC; numeric limits not in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.45,
+  "evidence": [
+    {
+      "url": "https://api.docs.dealcloud.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "API Reference Getting Started API Keys Authorization Token Pagination Rate Limits",
+      "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6"
+    },
+    {
+      "url": "https://api.docs.dealcloud.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "Relationship Intelligence POST Emails POST Meetings GET Status GET Settings",
+      "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6"
+    },
+    {
+      "url": "https://api.docs.dealcloud.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "MCP Getting Started AI Clients Authentication Available Tools Custom MCP Servers",
+      "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6"
+    },
+    {
+      "url": "https://api.docs.dealcloud.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "Intapp REST Client Getting Started",
+      "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6"
+    },
+    {
+      "url": "https://api.docs.dealcloud.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "Relationship Intelligence POST Emails",
+      "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.intapp.com/dealcloud/",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:21:18+00:00"
+    },
+    {
+      "url": "https://docs.dealcloud.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:21:25+00:00"
+    },
+    {
+      "url": "https://developers.dealcloud.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:21:28+00:00"
+    },
+    {
+      "url": "https://developer.dealcloud.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:21:28+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Self-serve pricing/access is unknown (product page returned 403) and docs excerpt only captured the sidebar TOC without auth/rate-limit body details.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 50,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 50
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "other"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "DealCloud MCP (listed in API docs)",
+    "buildability": "unknown",
+    "main_blocker": "Product/pricing page returned HTTP 403; self-serve access, exact auth token scheme, and rate limits not in excerpt.",
+    "confidence": 0.45
+  },
+  "pass2_notes": "Confirmed Pass 1 core verdict; prefixed existing_mcp with 'official:' and noted Stage 3 community repo. Stage 3 probe to https://api.dealcloud.com/ failed DNS resolution (getaddrinfo failed), likely indicating tenant-specific URLs or enterprise access.; Pass 1 omitted the required 'official:' prefix on existing_mcp and missed Stage 3 community repo jstewartrr/infra-20251230-mcp-dealcloud."
+}

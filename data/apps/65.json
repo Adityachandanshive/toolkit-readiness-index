@@ -1,0 +1,111 @@
+{
+  "id": 65,
+  "app": "Supabase",
+  "hint": "supabase.com/docs",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Supabase provides a free self-serve REST Management API with Bearer PAT and OAuth2 auth, OpenAPI spec, webhooks, and an official MCP server.",
+  "auth_methods": [
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://supabase.com/openapi.json",
+    "existing_mcp": "official:https://mcp.supabase.com/mcp",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits are applied on a per-user, per-scope model; exact numeric limits are not in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "supabase",
+    "source": "https://docs.composio.dev/toolkits/supabase",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://supabase.com/docs/reference/api/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:52+00:00",
+      "quoted_snippet": "All API requests require an access token to be included in the Authorization header: Authorization Bearer <access_token> .",
+      "content_hash": "c9197eb84a780bab0d0bebd69f710b3b25e00c52f1fe99cc7fd6e1793f33cdca"
+    },
+    {
+      "url": "https://supabase.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:42+00:00",
+      "quoted_snippet": "Streamable HTTP MCP endpoint, OAuth-protected, for managing projects, database schema, and queries from MCP clients",
+      "content_hash": "c6395cf3f29d17d15c415aba0b2bb17a54dafe5f4b8dbf7a81ec999e67c3f0ac"
+    },
+    {
+      "url": "https://supabase.com/docs/guides/getting-started/mcp",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:57+00:00",
+      "quoted_snippet": "uses dynamic client registration to authenticate with your Supabase org.",
+      "content_hash": "ccd6660978d1cabcb4884acd5994a7fb2485ae7561f8688e477d39bd7fa7f454"
+    },
+    {
+      "url": "https://supabase.com/docs/guides/getting-started/mcp",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:57+00:00",
+      "quoted_snippet": "You don't need a personal access token (PAT).",
+      "content_hash": "ccd6660978d1cabcb4884acd5994a7fb2485ae7561f8688e477d39bd7fa7f454"
+    },
+    {
+      "url": "https://supabase.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:01+00:00",
+      "quoted_snippet": "Included in free",
+      "content_hash": "35ce4ca5fc2c43935168fe9cb3644fa04446919a5cf7f96bd23677d2abc3d499"
+    },
+    {
+      "url": "https://supabase.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:01+00:00",
+      "quoted_snippet": "Start for Free Free projects are paused after 1 week of inactivity.",
+      "content_hash": "35ce4ca5fc2c43935168fe9cb3644fa04446919a5cf7f96bd23677d2abc3d499"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 100,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 100
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "other"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://mcp.supabase.com/mcp",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Management API authentication header format is not explicitly shown in the truncated API reference excerpt.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Resolved Pass 1 auth ambiguity via Management API docs (Authorization: Bearer PAT and OAuth), added OpenAPI URL from Stage 3, confirmed organization webhooks, and prefixed official MCP.; Pass 1 had auth_methods=['other'], openapi_spec_url=null, buildability='ready_with_caveats', needs_human=true, and unprefixed existing_mcp."
+}

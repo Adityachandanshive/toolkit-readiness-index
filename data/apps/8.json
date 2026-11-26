@@ -1,0 +1,114 @@
+{
+  "id": 8,
+  "app": "Close",
+  "hint": "close.com",
+  "category": "CRM and Sales",
+  "one_line": "14-day no-card trial with broad REST API, OpenAPI spec, API key/Basic/OAuth2 auth, webhooks, and official Close MCP Server.",
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://developer.close.com/openapi.json",
+    "existing_mcp": "official: Close MCP Server",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "High-volume API access is not included on the lowest Solo tier; sandbox availability not mentioned in fetched pages.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Pricing cites generous rate limits with no daily request quota or per-request fees; exact numeric limits not in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "close",
+    "source": "https://docs.composio.dev/toolkits/close",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.93,
+  "evidence": [
+    {
+      "url": "https://developer.close.com/topics/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:18+00:00",
+      "quoted_snippet": "API keys use HTTP Basic client side authentication .",
+      "content_hash": "5744dc7852c564bb09f0b34c723faf0579571d7a72a5a5dac1b1b07ff01de97d"
+    },
+    {
+      "url": "https://developer.close.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:11+00:00",
+      "quoted_snippet": "API keys for scripts or OAuth 2.0 for user-facing integrations.",
+      "content_hash": "a58be6d1176abc8fda2a9ce2e264acab905600b15ff8dcb8e2abe66ede611ecb"
+    },
+    {
+      "url": "https://developer.close.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:11+00:00",
+      "quoted_snippet": "Webhooks & Events Real-time event notifications and a 30-day event log.",
+      "content_hash": "a58be6d1176abc8fda2a9ce2e264acab905600b15ff8dcb8e2abe66ede611ecb"
+    },
+    {
+      "url": "https://developer.close.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:11+00:00",
+      "quoted_snippet": "MCP Server Model Context Protocol for AI agents.",
+      "content_hash": "a58be6d1176abc8fda2a9ce2e264acab905600b15ff8dcb8e2abe66ede611ecb"
+    },
+    {
+      "url": "https://www.close.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:27+00:00",
+      "quoted_snippet": "14-day free trial · No credit card required",
+      "content_hash": "c8790fecfac9e089ae58fc22201bd7c32f7457663a69cb0a13813c0e6d9527d7"
+    },
+    {
+      "url": "https://www.close.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:27+00:00",
+      "quoted_snippet": "No daily API request quota or per-request fees.",
+      "content_hash": "c8790fecfac9e089ae58fc22201bd7c32f7457663a69cb0a13813c0e6d9527d7"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 95,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 95
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "basic",
+      "oauth2"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Close MCP Server (listed in developer portal and pricing)",
+    "buildability": "ready_now",
+    "main_blocker": "Sandbox availability not mentioned in fetched pages.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Populated openapi_spec_url and .well-known OAuth discovery confirmed from Stage 3 probes; prefixed existing_mcp with 'official:'. Ignored Stage 3 GitHub MCP hits as false positives unrelated to Close CRM. Noted Solo tier excludes High-volume API access.; Pass 1 left openapi_spec_url=null, whereas Stage 3 found https://developer.close.com/openapi.json.; Pass 1 omitted the required 'official:' prefix on existing_mcp."
+}

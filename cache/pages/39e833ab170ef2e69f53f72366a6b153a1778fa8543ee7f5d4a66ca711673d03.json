@@ -1,0 +1,32 @@
+{
+  "url": "https://developer.salesforce.com/docs/apis",
+  "final_url": "https://developer.salesforce.com/docs/apis",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "cache-control": "public, max-age=86400",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=utf-8",
+    "etag": "W/\"1298b-4Qjg2WmbnQQZ0CzIpBhjrUrh0/8\"",
+    "true-client-ip": "15.207.17.170",
+    "x-b3-sampled": "0",
+    "x-b3-spanid": "0db8add2426b317a",
+    "x-b3-traceid": "b2b07c859cc15cf9160db670f2d994f0",
+    "content-length": "13645",
+    "date": "Thu, 26 Nov 2026 13:28:26 GMT",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding",
+    "server-timing": "cdn-cache; desc=HIT, edge; dur=1, ak_p; desc=\"1795699706896_400226734_2859938275_36_18070_4_8_-\";dur=1",
+    "x-frame-options": "allow-from *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "content-security-policy": "frame-ancestors 'self' *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "akamai-grn": "0.aef9da17.1795699706.aa7731e3",
+    "set-cookie": "_abck=7811B9AF5A91625CCE86257158674889~-1~YAAQrvnaF49S2N2hAQAAKwwLGBAN3/rJ8kJMLxiK2OU3Yj7yvNedu+1U9AxNlVcu6gHck/d1MrvBDZfUMMtsQIsRY94Ms1Npmj89ENkAoXGWyxRF6uHPxGi4/Gcb3m866qgPc0auEbAsOscq2bXx6VaKuSGBXZqnUl25BbHCToVDREV84dPitAJzxq3uZoNZGnJZY8qzzRO/VyE+bJJGUNVR4/onK7n8vpEFAZxpwS863Q2IojTNbLVGOLWzdVMdyoNwREn8yOcGuWT/ZVIdUlqHr2ezoyWbU0b/cadQm3waa81fFd9nM30T0T9Uvx7+rCEhQqta7kYF/NQ4eOTniIrk3IcM5e4BC/14MuUeUp44IFTlsPULBr5m4tSp8k3v8up7RSOAqv/9xcxyYPdcmpU1HlLgJ5/mTfygdAy4CEhTHxKVj8DRZUY5E1MX+QGpx/01+44mWW5ofpCSlxhin6U=~-1~-1~-1~-1~-1; Domain=.salesforce.com; Path=/; Expires=Fri, 26 Nov 2027 13:28:26 GMT; Max-Age=31536000; SameSite=None; Secure, bm_sz=AE2905F8575F0C12D5EAD789989709B4~YAAQrvnaF5BS2N2hAQAAKwwLGAHnlMOad+JHAXCbQ9We/k2clKjVqY0qQf8SS5vci9n0WDBfzkE/Q3zEwK039RCPOUlDML67gaogsIgdkJwf4GLfy/SkJ8FmyRme7N5mX6CZeVHn8qqIxZxLJkDOo1D/V8lsDZUZTE1WKuTGn2Y5pk/P9wVVMHBKLC5DnxBMh7+hJ5mQBHyGH9ROILH7bgIiF3YrI+BlDtOkqDoa0suCENR9NJJKnZXuK7iNL56yxxI5gY3ZuEIVHTS7vhtnm9Rk+W2vdds1o79y2WTtyRvzX7H5hBJOMblDeYlqkjCOgctXDDFeGM6Bdt59Yw/R3Ts+qLMhOVQKF2OmVD8nYuJxp3NaU8yLAF2rYU9TWIhdCJIi0f/yLJwDqbmrDC+vzbV8PyY=~4471097~3491394; Domain=.salesforce.com; Path=/; Expires=Thu, 26 Nov 2026 17:28:26 GMT; Max-Age=14400; SameSite=None; Secure"
+  },
+  "fetched_at": "2026-11-26T13:28:26+00:00",
+  "content_hash": "919af93bb3ee7b3d820d2c5db09a6c77f4f292707729f0a24cbb0246ecc26dfb",
+  "raw_len": 76145,
+  "text_len": 52,
+  "text": "API Library | Salesforce Developers \nBrowse all APIs",
+  "error": null,
+  "robots_allowed": true
+}

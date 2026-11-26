@@ -1,0 +1,28 @@
+{
+  "url": "https://www.larksuite.com/.well-known/oauth-authorization-server",
+  "final_url": "https://www.larksuite.com/.well-known/oauth-authorization-server",
+  "http_status": 502,
+  "content_type": "text/html",
+  "headers": {
+    "content-type": "text/html",
+    "content-length": "148",
+    "proxy-status": "0000201502005104",
+    "x-tt-trace-host": "014e0293b65ae213a4d47895414c9d0f751ac0449b720fa46802fa82febd11b7e903eb30966e6d83db46f1f6f58a70c04d2cf8f1fa48cb976db1aed9dd0d318988578d09cb43673a12ef7822b3758186f0",
+    "x-tt-trace-id": "00-261126212705B06D8A5AF36E196090D8-03DAE0BD49411D34-00",
+    "server": "TLB",
+    "x-tt-logid": "20261126212705B06D8A5AF36E196090D8",
+    "x-origin-response-time": "13,23.54.124.6",
+    "date": "Thu, 26 Nov 2026 13:27:05 GMT",
+    "connection": "keep-alive",
+    "x-parent-response-time": "200,23.55.244.20",
+    "x-tt-trace-tag": "id=16;cdn-cache=miss;type=dyn",
+    "server-timing": "cdn-cache; desc=MISS, edge; dur=189, origin; dur=11"
+  },
+  "fetched_at": "2026-11-26T13:27:04+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

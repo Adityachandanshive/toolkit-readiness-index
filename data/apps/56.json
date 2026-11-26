@@ -1,0 +1,114 @@
+{
+  "id": 56,
+  "app": "Firecrawl",
+  "hint": "firecrawl.dev",
+  "category": "Data, SEO and Scraping",
+  "one_line": "Firecrawl provides a self-serve v2 REST API with Bearer API keys, OAuth for apps, signed webhooks, official MCP endpoints, and a 1,000-credit/mo free tier.",
+  "auth_methods": [
+    "bearer_token",
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:MCP",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Free plan allows 2 concurrent requests and low per-minute endpoint limits (e.g., 2/min for /interact on Free, scaling up to 2,000/min on Scale).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "firecrawl",
+    "source": "https://docs.composio.dev/toolkits/firecrawl",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:39+00:00",
+      "quoted_snippet": "The header should contain Bearer fc-123456789 , where fc-123456789 represents your API Key.",
+      "content_hash": "9bc189b7e409de14707b2f59942a9e22b2075d90a6b65fa526106c9f5ec364d1"
+    },
+    {
+      "url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:39+00:00",
+      "quoted_snippet": "Authentication OAuth for apps",
+      "content_hash": "9bc189b7e409de14707b2f59942a9e22b2075d90a6b65fa526106c9f5ec364d1"
+    },
+    {
+      "url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:39+00:00",
+      "quoted_snippet": "To let users connect their own Firecrawl account to your app instead, use OAuth for apps .",
+      "content_hash": "9bc189b7e409de14707b2f59942a9e22b2075d90a6b65fa526106c9f5ec364d1"
+    },
+    {
+      "url": "https://www.firecrawl.dev/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:44+00:00",
+      "quoted_snippet": "Free Plan A lightweight way to get started. No cost, no card, no hassle.",
+      "content_hash": "e4b27ef00b93aaa8bd5c7bab4062b9ec497e8eb19413812d997249b12a7b11f3"
+    },
+    {
+      "url": "https://www.firecrawl.dev/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:44+00:00",
+      "quoted_snippet": "Signed webhook endpoints Each webhook carries a signature, so you can prove that it came from us.",
+      "content_hash": "e4b27ef00b93aaa8bd5c7bab4062b9ec497e8eb19413812d997249b12a7b11f3"
+    },
+    {
+      "url": "https://www.firecrawl.dev/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:44+00:00",
+      "quoted_snippet": "Free tier 1,000 credits every month, refreshed monthly, no credit card required.",
+      "content_hash": "e4b27ef00b93aaa8bd5c7bab4062b9ec497e8eb19413812d997249b12a7b11f3"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token",
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP",
+    "buildability": "ready_now",
+    "main_blocker": "None",
+    "confidence": 0.95
+  },
+  "pass2_notes": "Confirmed Pass 1 verdict. Verified Bearer API key, keyless limited endpoints, OAuth for apps, signed webhooks, free no-card tier (1,000 credits/mo), and official hosted MCP URLs (https://mcp.firecrawl.dev/v2/mcp and mcp-oauth)."
+}

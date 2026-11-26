@@ -1,0 +1,26 @@
+{
+  "url": "https://developers.smartsheet.com/.well-known/oauth-authorization-server",
+  "final_url": "https://developers.smartsheet.com/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "content-encoding": "gzip",
+    "content-type": "application/json",
+    "date": "Thu, 26 Nov 2026 13:27:34 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 2db45fca30e32290ada6a535979e28fa.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "8QeZYtp7V7HaERsOY2W5WuEY2nf5g1PBZmEedFcF6uiuU3Xp_H0lvg==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Miss from cloudfront",
+    "x-request-id": "cds-c6207002-02a3-4029-9775-7451df1fb76b, cds-c6207002-02a3-4029-9775-7451df1fb76b",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:34+00:00",
+  "content_hash": "bd96451cfc51019f785e87d642e5dfcc8ee310ee914be5df639f79f01f2f8a5e",
+  "raw_len": 749,
+  "text_len": 749,
+  "text": "{\"issuer\":\"https://auth.cloud.redocly.com\",\"authorization_endpoint\":\"https://developers.smartsheet.com/_mcp/oauth2/auth\",\"token_endpoint\":\"https://developers.smartsheet.com/_mcp/oauth2/token-portal\",\"jwks_uri\":\"https://auth.cloud.redocly.com/.well-known/jwks.json\",\"scopes_supported\":[\"openid\",\"profile\",\"email\",\"offline_access\"],\"registration_endpoint\":\"https://developers.smartsheet.com/_mcp/register\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"client_credentials\"],\"subject_types_supported\":[\"public\"],\"id_token_signing_alg_values_supported\":[\"RS256\"],\"code_challenge_methods_supported\":[\"S256\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"client_id_metadata_document_supported\":true}",
+  "error": null,
+  "robots_allowed": true
+}

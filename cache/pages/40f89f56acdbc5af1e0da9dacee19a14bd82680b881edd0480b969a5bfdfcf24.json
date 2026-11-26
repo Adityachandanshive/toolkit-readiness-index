@@ -1,0 +1,32 @@
+{
+  "url": "https://www.klaviyo.com/robots.txt",
+  "final_url": "https://www.klaviyo.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:01 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "content-security-policy-report-only": "default-src * 'unsafe-inline' 'unsafe-eval' data: blob:; report-uri https://www.klaviyo.com/csp/",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "service-worker-allowed": "/",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "etag": "W/\"6f67bda8482097b8598e6e473e9053dd\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a609331698269be3-BOM"
+  },
+  "fetched_at": "2026-11-26T13:22:00+00:00",
+  "content_hash": "76016404bc4d6253b273d66f681383765e88ae1207e54621e1e546dc27af4669",
+  "raw_len": 3528,
+  "text_len": 3528,
+  "text": "# ============================================================\n# klaviyo.com robots.txt\n# ============================================================\n\nSitemap: https://www.klaviyo.com/sitemap_index.xml\n\n# ----------------------------------------------------------\n# AI Agents\n# ----------------------------------------------------------\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: OAI-SearchBot\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Google-Agent\nUser-agent: Google-NotebookLM\nUser-agent: Gemini-Deep-Research\nUser-agent: DuckAssistBot\nUser-agent: YouBot\nUser-agent: meta-externalagent\nAllow: /llms.txt\nDisallow: /analytics\nDisallow: /library\nDisallow: /campaign\nDisallow: /campaigns\nDisallow: /campaign-wizard\nDisallow: /account\nDisallow: /dashboard\nDisallow: /integrations\nDisallow: /support\nDisallow: /flows\nDisallow: /email-templates\nDisallow: /templates\nDisallow: /asset-library\nDisallow: /catalog\nDisallow: /conversations\nDisallow: /coupons\nDisallow: /feeds\nDisallow: /flow\nDisallow: /forms\nDisallow: /list\nDisallow: /lists\nDisallow: /setup\nDisallow: /staff/\nDisallow: /tags/\nDisallow: /wizard\nDisallow: /media/js/app/*?\nDisallow: /people\nDisallow: /profile/\nDisallow: /set-up\nDisallow: /token-error\nDisallow: /*/info?\nDisallow: /sms/unsubscribe?\nDisallow: /klaviyo-integration.html?\nDisallow: /partner/signup?\nDisallow: /settings\nDisallow: /*query=\nDisallow: /*blaid=\nDisallow: /email-template-editor/\nDisallow: /email-editor/\nDisallow: /rich-text-editor/\nDisallow: /email/flow/\nDisallow: /text-message/\nDisallow: /sms/\nDisallow: /notification/\nDisallow: /content/variation/\nDisallow: /message/flow-message/web-view/\nDisallow: /ajax/account/confirm/\nDisallow: /translate/email/\nDisallow: /cloning/\nDisallow: /marketing-agent/\nDisallow: /metric/\nDisallow: /inbox/\nDisallow: /automations/\nDisallow: /objects\nDisallow: /experiments\nDisallow: /product-feeds/\nDisallow: /omnicampaigns/\nDisallow: /cdp/webhooks/\n\n# ----------------------------------------------------------\n# All other crawlers — Default rules\n# ----------------------------------------------------------\nUser-agent: *\nAllow: /llms.txt\nDisallow: /analytics\nDisallow: /library\nDisallow: /campaign\nDisallow: /campaigns\nDisallow: /campaign-wizard\nDisallow: /account\nDisallow: /dashboard\nDisallow: /integrations\nDisallow: /support\nDisallow: /flows\nDisallow: /email-templates\nDisallow: /templates\nDisallow: /asset-library\nDisallow: /catalog\nDisallow: /conversations\nDisallow: /coupons\nDisallow: /feeds\nDisallow: /flow\nDisallow: /forms\nDisallow: /list\nDisallow: /lists\nDisallow: /setup\nDisallow: /staff/\nDisallow: /tags/\nDisallow: /wizard\nDisallow: /media/js/app/*?\nDisallow: /people\nDisallow: /profile/\nDisallow: /set-up\nDisallow: /token-error\nDisallow: /*/info?\nDisallow: /sms/unsubscribe?\nDisallow: /klaviyo-integration.html?\nDisallow: /partner/signup?\nDisallow: /settings\nDisallow: /*query=\nDisallow: /*blaid=\nDisallow: /email-template-editor/\nDisallow: /email-editor/\nDisallow: /rich-text-editor/\nDisallow: /email/flow/\nDisallow: /text-message/\nDisallow: /sms/\nDisallow: /notification/\nDisallow: /content/variation/\nDisallow: /message/flow-message/web-view/\nDisallow: /ajax/account/confirm/\nDisallow: /translate/email/\nDisallow: /cloning/\nDisallow: /marketing-agent/\nDisallow: /metric/\nDisallow: /inbox/\nDisallow: /automations/\nDisallow: /objects\nDisallow: /experiments\nDisallow: /product-feeds/\nDisallow: /omnicampaigns/\nDisallow: /cdp/webhooks/",
+  "error": null,
+  "robots_allowed": true
+}

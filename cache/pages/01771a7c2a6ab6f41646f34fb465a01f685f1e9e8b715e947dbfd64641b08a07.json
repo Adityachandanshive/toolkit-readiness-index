@@ -1,0 +1,26 @@
+{
+  "url": "https://developer.brex.com/.well-known/oauth-authorization-server",
+  "final_url": "https://developer.brex.com/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "content-encoding": "gzip",
+    "content-type": "application/json",
+    "date": "Thu, 26 Nov 2026 13:27:38 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 8c1a9dfa61284dda7b526c5fbe6c11b6.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "3iTAovwRUy6HQ17WuhJ8Wxp5yIpYNOPnwPi6ciw9o21SZu-7jKOXuQ==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Miss from cloudfront",
+    "x-request-id": "cds-77444e0d-6654-4186-a4a6-f41024525454, cds-77444e0d-6654-4186-a4a6-f41024525454",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:37+00:00",
+  "content_hash": "794d48c22d34c034a1ddb806e9fbd87d5efd7d25ba9fe4c9bd389129fd74eebf",
+  "raw_len": 634,
+  "text_len": 634,
+  "text": "{\"issuer\":\"https://auth.cloud.redocly.com\",\"authorization_endpoint\":\"https://developer.brex.com/_mcp/oauth2/auth\",\"token_endpoint\":\"https://developer.brex.com/_mcp/oauth2/token-portal\",\"jwks_uri\":\"https://auth.cloud.redocly.com/.well-known/jwks.json\",\"registration_endpoint\":\"https://developer.brex.com/_mcp/register\",\"scopes_supported\":[\"openid\",\"profile\",\"email\",\"offline_access\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"client_credentials\"],\"subject_types_supported\":[\"public\"],\"id_token_signing_alg_values_supported\":[\"RS256\"],\"code_challenge_methods_supported\":[\"S256\"]}",
+  "error": null,
+  "robots_allowed": true
+}

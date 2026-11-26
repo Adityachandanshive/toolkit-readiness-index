@@ -1,0 +1,30 @@
+{
+  "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/general-api-information",
+  "final_url": "https://developers.binance.com/en/docs/products/spot/rest-api#general-api-information",
+  "http_status": 202,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "server": "CloudFront",
+    "date": "Thu, 26 Nov 2026 13:23:27 GMT",
+    "content-length": "2106",
+    "connection": "keep-alive",
+    "x-amzn-waf-action": "challenge",
+    "cache-control": "no-store, max-age=0",
+    "content-type": "text/html; charset=UTF-8",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "86400",
+    "access-control-allow-methods": "OPTIONS,GET,POST",
+    "access-control-expose-headers": "x-amzn-waf-action",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 3f77ca4986d7588b9b94085c197a299a.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P11",
+    "x-amz-cf-id": "IIxVhajKWZDu9wlmpUwrYgVX33d24skBpUbtHEOWVx0fm7OpzwAdUA=="
+  },
+  "fetched_at": "2026-11-26T13:23:27+00:00",
+  "content_hash": "3b4b2dd7452569d21470d782086789e66eebe70a77653704faea6668d7d34689",
+  "raw_len": 2106,
+  "text_len": 0,
+  "text": "",
+  "error": "http_202",
+  "robots_allowed": true
+}

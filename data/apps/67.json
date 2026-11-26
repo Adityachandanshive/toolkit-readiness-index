@@ -1,0 +1,110 @@
+{
+  "id": 67,
+  "app": "Snowflake",
+  "hint": "docs.snowflake.com",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Snowflake provides broad OpenAPI-compliant REST APIs with key-pair JWT Bearer, OAuth, PAT, and workload identity auth via a trial account.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token",
+    "other"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Post-trial pricing, rate limits, and direct OpenAPI spec download URLs are not stated in the fetched excerpts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not mentioned in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "snowflake",
+    "source": "https://docs.composio.dev/toolkits/snowflake",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:04+00:00",
+      "quoted_snippet": "Authorization: Bearer JWT where JWT is the token that you generated.",
+      "content_hash": "59612cdb32e87ecec0c7dd1ca2806e174b7279c0884f6f33c2e4468a7af6ea4a"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:04+00:00",
+      "quoted_snippet": "Using a programmatic access token (PAT)",
+      "content_hash": "59612cdb32e87ecec0c7dd1ca2806e174b7279c0884f6f33c2e4468a7af6ea4a"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:04+00:00",
+      "quoted_snippet": "Authenticating Snowflake REST APIs with Snowflake",
+      "content_hash": "59612cdb32e87ecec0c7dd1ca2806e174b7279c0884f6f33c2e4468a7af6ea4a"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:58+00:00",
+      "quoted_snippet": "These REST APIs are compliant with the OpenAPI specification .",
+      "content_hash": "15e7d42cb5d83119b9ababe581c576879d60391f62ed9374b4d1735943b69cd4"
+    },
+    {
+      "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:58+00:00",
+      "quoted_snippet": "Snowflake REST APIs | Snowflake Documentation",
+      "content_hash": "15e7d42cb5d83119b9ababe581c576879d60391f62ed9374b4d1735943b69cd4"
+    },
+    {
+      "url": "https://docs.snowflake.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:10+00:00",
+      "quoted_snippet": "Getting a Trial Account",
+      "content_hash": "025eecd81158b6d8b19b752cf378a91861e0e4d9eaeccab6850dec7068dbf11e"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Need pricing details beyond the trial account and exact rate limits/OpenAPI spec URLs.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 62,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 62
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Authentication body text was truncated from the fetched REST API authentication page.",
+    "confidence": 0.65
+  },
+  "pass2_notes": "Populated auth_methods from targeted authentication docs while retaining trial self_serve and ready_with_caveats.; Pass 1 had auth_methods=[] due to truncation; targeted authentication docs document key-pair JWT Bearer, OAuth, PAT, and workload identity federation."
+}

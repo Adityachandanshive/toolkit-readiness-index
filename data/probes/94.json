@@ -1,0 +1,43 @@
+{
+  "app_id": 94,
+  "app": "Consensus",
+  "probed_at": "2026-11-26T13:27:40+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://consensus.app/openapi.json",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://consensus.app/swagger.json",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://consensus.app/v3/api-docs",
+      "http_status": 403,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://consensus.app/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://consensus.app/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.consensus.app/",
+    "final_url": "https://api.consensus.app/",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:40+00:00"
+  },
+  "github_mcp_repos": []
+}

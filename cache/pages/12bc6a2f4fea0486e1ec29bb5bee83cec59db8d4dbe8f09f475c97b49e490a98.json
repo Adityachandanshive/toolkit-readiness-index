@@ -1,0 +1,32 @@
+{
+  "url": "https://developer.salesforce.com/llms.txt",
+  "final_url": "https://developer.salesforce.com/llms.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "cache-control": "public, max-age=86400",
+    "content-type": "text/plain; charset=utf-8",
+    "etag": "W/\"223-UIxcR8APdwoUgmx6DPjfHn3l7z4\"",
+    "true-client-ip": "202.141.28.120",
+    "x-b3-sampled": "0",
+    "x-b3-spanid": "926cc5deb150bc62",
+    "x-b3-traceid": "d604d8f1df8153276f7382cd1231b545",
+    "content-encoding": "gzip",
+    "content-length": "269",
+    "date": "Thu, 26 Nov 2026 13:28:31 GMT",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding",
+    "server-timing": "cdn-cache; desc=HIT, edge; dur=34, ak_p; desc=\"1795699710933_400226727_1458403097_3367_63523_5_19_-\";dur=1",
+    "x-frame-options": "allow-from *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "content-security-policy": "frame-ancestors 'self' *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "x-ua-device": "Browser",
+    "akamai-grn": "0.a7f9da17.1795699710.56ed7719"
+  },
+  "fetched_at": "2026-11-26T13:28:30+00:00",
+  "content_hash": "e452eed7d792e405793623a1b763adcefe7b0783f1e5c7654d456ccfa0968f44",
+  "raw_len": 547,
+  "text_len": 547,
+  "text": "# Salesforce Developers\n\n> developer.salesforce.com is the official developer portal for Salesforce. It provides documentation, tools, APIs, tutorials, sample code, and community resources for building applications on the Salesforce platform.\n\n## Developer Documentation\n\nSalesforce developer documentation covers APIs, developer guides, and reference material for building on the Salesforce platform.\n\n- [Developer Documentation](https://developer.salesforce.com/docs/llms.txt): Find tutorials, sample code, developer guides, and API references.\n",
+  "error": null,
+  "robots_allowed": true
+}

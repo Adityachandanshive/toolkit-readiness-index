@@ -1,0 +1,21 @@
+{
+  "url": "https://aircall.io/.well-known/openid-configuration",
+  "final_url": "https://aircall.io/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "",
+  "headers": {
+    "cache-control": "public, max-age=0, must-revalidate",
+    "date": "Thu, 26 Nov 2026 13:27:11 GMT",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "x-vercel-id": "bom1::8jv7t-1795699631514-c3519f372626",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:10+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

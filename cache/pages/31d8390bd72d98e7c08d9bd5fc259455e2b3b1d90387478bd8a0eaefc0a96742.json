@@ -1,0 +1,30 @@
+{
+  "url": "https://www.mongodb.com/openapi.json",
+  "final_url": "https://www.mongodb.com/openapi.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "x-powered-by": "Next.js",
+    "cache-control": "public, max-age=0, s-maxage=30, stale-while-revalidate",
+    "document-policy": "js-profiling",
+    "content-encoding": "gzip",
+    "date": "Thu, 26 Nov 2026 13:27:29 GMT",
+    "x-envoy-upstream-service-time": "2059",
+    "server": "istio-envoy",
+    "vary": "Accept-Encoding",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 f93f5bee6e7a19ce8854e491cbe39f86.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P11",
+    "x-amz-cf-id": "3tQ1yJ2p8tJ0eHqJvy0TE-oIvgRXEYAY_8XQwcQ942xwFysUS00Lrg=="
+  },
+  "fetched_at": "2026-11-26T13:27:30+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

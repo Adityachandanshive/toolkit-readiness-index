@@ -1,0 +1,24 @@
+{
+  "url": "https://api.docs.dealcloud.com",
+  "final_url": "https://api.docs.dealcloud.com",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:23 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "x-powered-by": "Next.js",
+    "etag": "\"x26npw9ldq46el\"",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "strict-transport-security": "max-age=31536000; includeSubDomains"
+  },
+  "fetched_at": "2026-11-26T13:21:23+00:00",
+  "content_hash": "4167a01529d2e6c5c08b36b1f3a39dea22db3fb67967fafeea4c5ebe7b0685e6",
+  "raw_len": 194925,
+  "text_len": 3504,
+  "text": "Dealcloud Developer Documentation - DealCloud API Docs \nFeedback Feedback (opens in a new tab) \nFeedback (opens in a new tab) \nAPI Reference Getting Started \nAPI Keys \nAuthorization Token \nPagination \nRate Limits \nStatus Codes and Handling \nCore \nSchema EntryTypes All Entry Types \nEntry Type by ID \nFields All Fields \nFields by EntryType \nField by ID \nMultiple Field IDs \nChoice Field Values \nSite Metadata Currencies \nField Types \nField Units \nFilter Operations \nMappings \nMappings Types \nSystem Entry Types \nSystem Field Types \nTime Zones \nUsers \nData Cells Get Data \nList Entries \nList Entries using Filters \nCreate, Update or Upsert \nRows Query \nGet \nUpdate \nCreate \nList Views \nGet Data using View \nHistory History or All History \nHistorical Data \nFiles \nDelete \nMerge \nTemplate Reports Get Template \nGenerate \nGet Report \nUser Management Create User \nGet User \nGet Users by ID \nUpdate User \nDelete User \nGet All User Groups \nGet User Group by ID \nCreate Users Proxy \nGet User Proxy \nInvite Users \nUser Activity \nOther \nPublications Getting Started Topics \nPoll \nAcknowledge \nEvent Types Data \nSchema \nUser \nBootstrap \nSite Backups Request Backup \nRetrieve Backups \nDelete \nEncryption \nRelationship Intelligence POST Emails \nPOST Meetings \nGET Status \nGET Settings \nSchema Contracts \nMCP Getting Started \nAI Clients \nAuthentication \nAvailable Tools \nCustom MCP Servers \nSDKs Python SDK v1.X Getting Started \nGetting Started Installation \nQuick Start \nMigration Guide \nConfiguration \nConfiguration Configuration Files \nAuthentication \nAdvanced Configuration \nTracing & Telemetry \nAPI Reference \nSchema API Overview \nObjects \nFields \nMetadata Types \nMappings & Contracts \nUsers & Currencies \nSchema Export \nData API Overview \nReading Data \nRead Operations Basic Reads \nReading from Views \nQuery Syntax \nStreaming Reads \nTyped Data (Pydantic) \nReference Fields \nPolars Integration \nWriting Data \nWrite Operations Insert Data \nUpdate Data \nUpsert Data \nDelete Data \nID Mapping \nAdvanced \nCell Operations \nDelta Synchronization \nFiles API Overview \nDownload Files \nUpload Files \nBulk Export \nUser Management Overview \nUser Management \nGroups \nBackups API Backups API \nHistory API History API \nPublications API Publications API \nMerge API Merge API \nRelationship Intelligence Relationship Intelligence \nAdvanced Topics \nAdvanced Async Operations \nError Handling \nError Enrichment \nPerformance Tuning \nLogging & Debugging \nTroubleshooting & FAQ \nReference API Reference \nData Models \nConstants \nUtilities & helpers \nExceptions \nChangelog \nLicense \nIntapp REST Client Getting Started \nGetting Started Installation \nQuick Start \nConfiguration \nConfiguration Authentication \nRetry Configuration \nConnection Pooling \nSSL/TLS \nLogging \nAdvanced Topics \nAdvanced Async Operations \nPagination \nStreaming File Download \nParallel Requests \nError Handling \nTracing & Telemetry \nRequest Hooks \nReference \nReference Configuration Models \nExceptions \nAPI Reference \nChangelog \nLicense \nPython (Legacy) v0.1.9 Installation \nAuthentication \nUsage \nSchema \nData \nLicense \nC# Installation \nAuthentication \nLogging \nUsage \nSchema \nData \nLicense \nGuides How to Create a User \nHow to Download Files \nHow to Upload Files \nHow to Backlink DMS Documents \nReal-Time Events from DealCloud \nAudit Trail for Read Events \nLight \nDealcloud Developer Documentation \nQuick Start \nAPI References → \nGuides → \nSDK Documentation \nPython v1.X → \nIntapp REST Client → \nPython 0.1.9 (Legacy) → \nC# → \nLight \n© 2026 Integration Appliance, Inc.",
+  "error": null,
+  "robots_allowed": true
+}

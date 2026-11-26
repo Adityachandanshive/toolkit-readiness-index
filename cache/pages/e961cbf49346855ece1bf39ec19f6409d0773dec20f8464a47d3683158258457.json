@@ -1,0 +1,31 @@
+{
+  "url": "https://developers.google.com/robots.txt",
+  "final_url": "https://developers.google.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "content-type": "text/plain",
+    "last-modified": "Wed, 28 Oct 2026 11:24:18 GMT",
+    "vary": "Cookie, Accept-Encoding",
+    "content-security-policy": "base-uri 'self'; object-src 'none'; script-src 'strict-dynamic' 'unsafe-inline' https: http: 'nonce-OHazBRSz7yIUi1oiG7aVmQGd7isF7T' 'unsafe-eval'; frame-ancestors 'self' https://codeassist.google.com https://code-assist-free-tier.corp.google.com https://pay.google.com https://pay-merchant-console-autopush-qual.corp.google.com https://pay-merchant-console-dev.corp.google.com https://pay-merchant-console-preprod-qual.corp.google.com; report-uri https://csp.withgoogle.com/csp/devsite/v2",
+    "strict-transport-security": "max-age=63072000; includeSubdomains; preload",
+    "x-xss-protection": "0",
+    "x-content-type-options": "nosniff",
+    "cache-control": "no-cache, must-revalidate",
+    "expires": "0",
+    "pragma": "no-cache",
+    "content-encoding": "gzip",
+    "x-cloud-trace-context": "9f2e1aceeef6b9464d57da4600a0ae4b",
+    "date": "Thu, 26 Nov 2026 13:21:48 GMT",
+    "server": "Google Frontend",
+    "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:21:48+00:00",
+  "content_hash": "169a788d82e6ec84ffb5bf5a0eabef6bf97a7766cb94ef473c7022901d596239",
+  "raw_len": 117,
+  "text_len": 117,
+  "text": "User-agent: *\nDisallow: /*?*authuser=\nDisallow: /youtube/partner/\nSitemap: https://developers.google.com/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

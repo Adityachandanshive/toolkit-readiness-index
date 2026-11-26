@@ -1,0 +1,24 @@
+{
+  "url": "https://docs.sentry.io/product/sentry-mcp/",
+  "final_url": "https://mcp.sentry.dev/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:11 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a60934cc3e1ff487-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:10+00:00",
+  "content_hash": "fe1ca51556f1b01b8ef863b0399daee9c92afe1a2a765f9796301ae48fcc57f8",
+  "raw_len": 8045,
+  "text_len": 2644,
+  "text": "Sentry MCP Sentry MCP Server \nConnects AI assistants to Sentry for searching errors, analyzing performance, triaging issues, reading documentation, and managing projects — all via the Model Context Protocol. \nAll connections use OAuth. The first connection will trigger an authentication flow to connect to your Sentry account. \nConnecting \nThe base MCP server address is: https://mcp.sentry.dev/mcp \nYou can optionally scope the connection to an organization or project: \nhttps://mcp.sentry.dev/mcp/{organizationSlug} — scoped to one organization \nhttps://mcp.sentry.dev/mcp/{organizationSlug}/{projectSlug} — scoped to one project \nWhen scoped, tools automatically default to the constrained org/project and unnecessary discovery tools are hidden. Scoping to a project is recommended when possible. \nQuery Parameters \n?experimental=1 — Enable forward-looking tool variants and experimental features \nParameters can be combined: https://mcp.sentry.dev/mcp/my-org/my-project?experimental=1 \nSetup Instructions \nClaude Code \nclaude mcp add --transport http sentry https://mcp.sentry.dev/mcp/{organizationSlug}/{projectSlug} Cursor \nUse the \"Install MCP Server\" button, or manually add to MCP settings: \n{\n \"mcpServers\": {\n \"sentry\": {\n \"url\": \"https://mcp.sentry.dev/mcp/{organizationSlug}/{projectSlug}\"\n }\n }\n} VSCode \nCommand Palette → \"MCP: Add Server\" → HTTP → enter the endpoint: \nhttps://mcp.sentry.dev/mcp/{organizationSlug}/{projectSlug} Other Clients \nAny MCP-compatible client can connect using the HTTP transport at the endpoint URL above. \nLocal Server via the Sentry CLI \nInstall the Sentry CLI and log in, then register sentry mcp as a stdio MCP server. It uses the CLI login, so the MCP config needs no token. \ncurl https://cli.sentry.dev/install -fsS | bash\nsentry auth login\nclaude mcp add sentry -- sentry mcp Other clients take the same command: \n{\n \"mcpServers\": {\n \"sentry\": {\n \"command\": \"sentry\",\n \"args\": [\"mcp\"]\n }\n }\n} The CLI also installs with brew install getsentry/tools/sentry , npm install -g sentry , or irm https://cli.sentry.dev/install.ps1 | iex on Windows. See https://cli.sentry.dev/getting-started/. \nPass a target after the command to limit it: \nsentry mcp my-org/ — Limit to one organization \nsentry mcp my-org/my-project — Limit to a specific project \nFor self-hosted Sentry, log in with sentry auth login --url https://sentry.example.com , then set SENTRY_HOST in the MCP server's environment. See https://cli.sentry.dev/self-hosted/. \nRun sentry mcp --help for every flag and environment variable. To run the server without installing the CLI, use the legacy npx @sentry/mcp-server package. \nllms.txt",
+  "error": null,
+  "robots_allowed": true
+}

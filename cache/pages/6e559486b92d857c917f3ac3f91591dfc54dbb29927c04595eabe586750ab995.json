@@ -1,0 +1,32 @@
+{
+  "url": "https://www.zendesk.com/robots.txt",
+  "final_url": "https://www.zendesk.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:21 GMT",
+    "content-type": "text/plain",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "last-modified": "Fri, 20 Nov 2026 01:19:12 GMT",
+    "vary": "Accept-Encoding",
+    "etag": "\"6affa010-404\"",
+    "content-security-policy": "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:",
+    "x-content-type-options": "nosniff",
+    "set-cookie": "georedirect=false; Domain=www.zendesk.com; Path=/;",
+    "expires": "Thu, 26 Nov 2026 14:21:21 GMT",
+    "cache-control": "public, max-age=3600",
+    "cf-cache-status": "REVALIDATED",
+    "strict-transport-security": "max-age=0; preload",
+    "cf-ray": "a6093219a9af60b0-BOM"
+  },
+  "fetched_at": "2026-11-26T13:21:22+00:00",
+  "content_hash": "febf032bdcc18f83dbd17c75b2903f569c43c3f21f364616b2cda97714c36166",
+  "raw_len": 1028,
+  "text_len": 1028,
+  "text": "User-agent: *\nAllow: /\nDisallow: /thank-you/\nDisallow: /thank-you-enterprise-demo/\nDisallow: /company/index/thank-you/\nDisallow: /lp/adwords\nDisallow: /zendesk-adwords-template/\nDisallow: /brand\nDisallow: /brand/\nDisallow: /public/assets/html/\nDisallow: /company/add-ons-agreement/\nDisallow: /company/reseller-add-ons-agreement/\nDisallow: /public/assets/sitemaps/\nDisallow: /blog-ads-api-output/\nDisallow: /blog/tags/expertise-zip\nDisallow: /blog/tags/innovation-zip\nDisallow: /blog/tags/trends-insight-zip\nDisallow: /blog/tags/customer-service-zip\nDisallow: /blog/tags/employee-service-zip\nDisallow: /blog/tags/executive-insights-zip\nDisallow: /blog/tags/best-practices-zip\nDisallow: /blog/tags/product-news-zip\nDisallow: /blog/tags/research-and-data-zip\nDisallow: /blog/tags/customers-and-partners-zip\nDisallow: /blog/tags/benchmark-zip\nDisallow: /blog/tags/guides-zip\nDisallow: /blog/tags/leadership-zip\nDisallow: /blog/tags/podcasts-zip\nDisallow: /blog/tags/reports-zip\nSitemap: https://www.zendesk.com/generated_sitemap.xml",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,126 @@
+{
+  "id": 18,
+  "app": "Help Scout",
+  "hint": "helpscout.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Broad REST API with OAuth2 and API key (Basic auth), webhooks, documented rate limits, and 15-day trial.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "basic"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "15-day free trial only (no permanent free tier; Pro trial requires talking to sales); sandbox availability not stated.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Inbox API 2.0: 200 requests/minute per account (400/800 on higher plans per pricing) and 12 write requests per 5 seconds burst limit; Docs API: 2000-4000 requests per 10 minutes.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "help_scout",
+    "source": "https://docs.composio.dev/toolkits/help_scout",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://developer.helpscout.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:33+00:00",
+      "quoted_snippet": "**Authentication:** API Key via HTTP Basic Auth (API key as username, dummy password)",
+      "content_hash": "b71c7c2c9c47acd8bb9c706b660c481af527ca3411940c852d1b0f44e35aebe0"
+    },
+    {
+      "url": "https://developer.helpscout.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:33+00:00",
+      "quoted_snippet": "**Rate Limits:** 200 requests/minute per account, 12 write requests per 5 seconds burst limit",
+      "content_hash": "b71c7c2c9c47acd8bb9c706b660c481af527ca3411940c852d1b0f44e35aebe0"
+    },
+    {
+      "url": "https://developer.helpscout.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:33+00:00",
+      "quoted_snippet": "**POST /v2/webhooks** - Create webhook subscription",
+      "content_hash": "b71c7c2c9c47acd8bb9c706b660c481af527ca3411940c852d1b0f44e35aebe0"
+    },
+    {
+      "url": "https://developer.helpscout.com/mailbox-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:29+00:00",
+      "quoted_snippet": "Inbox API 2.0",
+      "content_hash": "b604efa248b5fb66a807161d60e563269cfe8da1cdc47f21bc2cfbfd4e22bbc8"
+    },
+    {
+      "url": "https://developer.helpscout.com/mailbox-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:29+00:00",
+      "quoted_snippet": "List Conversations (v3)",
+      "content_hash": "b604efa248b5fb66a807161d60e563269cfe8da1cdc47f21bc2cfbfd4e22bbc8"
+    },
+    {
+      "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:34+00:00",
+      "quoted_snippet": "This is an HTTPS-only API and it uses OAuth 2.0 authorization , implementing Authorization Code and Client Credential flows.",
+      "content_hash": "257ac57b6ed3495eff8189ea13342f06bd72496378f8312a23fd6bdede14096d"
+    },
+    {
+      "url": "https://www.helpscout.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:39+00:00",
+      "quoted_snippet": "When you sign up for a free trial of the Standard or Plus plan, you’ll get 15 days",
+      "content_hash": "9830efc39eb6a7211d59ae0775754fb421992568a2d95d63eb66e2d79726646f"
+    },
+    {
+      "url": "https://www.helpscout.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:39+00:00",
+      "quoted_snippet": "The Free plan includes 5 users, 1 Inbox, and 1 Docs site.",
+      "content_hash": "9830efc39eb6a7211d59ae0775754fb421992568a2d95d63eb66e2d79726646f"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 65,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 65
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Fetched authentication page truncated before body text; auth method and webhook support unverified.",
+    "confidence": 0.7
+  },
+  "pass2_notes": "Downgraded self_serve from free_self_serve to trial per pricing page; resolved all Pass 1 unknowns via developer.helpscout.com/llms.txt, authentication doc, and Stage 3 Bearer 401 probe.; Pass 1 marked self_serve as free_self_serve, whereas pricing page shows only a 15-day free trial (Standard/Plus) and paid plans starting at $25/user/mo (Pro requires talking to sales).; Pass 1 left auth_methods empty and needs_human=true due to truncated HTML, whereas targeted docs and llms.txt explicitly document OAuth 2.0, API key via Basic Auth, webhooks, and rate limits."
+}

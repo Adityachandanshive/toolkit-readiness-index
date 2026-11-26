@@ -1,0 +1,110 @@
+{
+  "id": 9,
+  "app": "Copper",
+  "hint": "copper.com",
+  "category": "CRM and Sales",
+  "one_line": "14-day free trial with REST/JSON API (401 JSON probe), OAuth 2.0, and webhooks, but developer doc body text was truncated to sidebar nav.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "community:https://github.com/claynicholson/copper-kicad-mcp",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Developer portal capture only includes sidebar navigation without auth body details, rate limits, or confirmation of which paid plans include API access.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "copper",
+    "source": "https://docs.composio.dev/toolkits/copper",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.65,
+  "evidence": [
+    {
+      "url": "https://developer.copper.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "Authentication Authentication Overview OAuth2.0 OAuth2.0 Overview",
+      "content_hash": "d53437c6be732cc96d701d4d2141d0f94fd719889664339c6c7f6b8b7b3e4a6b"
+    },
+    {
+      "url": "https://developer.copper.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "Webhooks Webhooks Overview Create new subscription Update a subscription",
+      "content_hash": "d53437c6be732cc96d701d4d2141d0f94fd719889664339c6c7f6b8b7b3e4a6b"
+    },
+    {
+      "url": "https://developer.copper.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "OAuth2.0 OAuth2.0 Overview",
+      "content_hash": "d53437c6be732cc96d701d4d2141d0f94fd719889664339c6c7f6b8b7b3e4a6b"
+    },
+    {
+      "url": "https://developer.copper.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "Postman Resources Import the Collection",
+      "content_hash": "d53437c6be732cc96d701d4d2141d0f94fd719889664339c6c7f6b8b7b3e4a6b"
+    },
+    {
+      "url": "https://copper.com",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:30+00:00",
+      "quoted_snippet": "Every plan starts with a 14-day free trial, and no credit card is required.",
+      "content_hash": "8dba116fdf2eb6fa9059d614d65ee835c82a975509b021d1b9d715ced68908df"
+    },
+    {
+      "url": "https://www.copper.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:18+00:00",
+      "quoted_snippet": "Start free, no credit card required.",
+      "content_hash": "2d5a05778ceb96b3c8d759a171be8d27d1c4cbf5c5fc172b00c8d61689404a3d"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Developer doc body text (auth token/API key mechanics, rate limits) was not captured, and pricing excerpt does not confirm API availability per plan.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 64,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 7,
+    "absence_of_blockers": 7,
+    "total": 64
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "trial",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Developer portal capture only includes sidebar navigation without protocol, endpoint payload, webhook, or rate limit body text.",
+    "confidence": 0.55
+  },
+  "pass2_notes": "Upgraded api_type from 'unknown' to 'rest' based on Postman Resources / Requests / Responses / Webhooks in docs nav plus Stage 3 HTTP 401 application/json probe on /developer_api/v1/account. Kept needs_human=true because auth details and plan-level API gating are missing. Ignored Stage 3 GitHub hits (KiCad PCB tools, unrelated to Copper CRM).; Pass 1 set api_type='unknown', whereas developer.copper.com lists Postman Resources, Requests/Responses, Webhooks, and Stage 3 probe to https://api.copper.com/developer_api/v1/account returned HTTP 401 application/json.; Probe found GitHub MCP repo claynicholson/copper-kicad-mcp (123 stars)"
+}

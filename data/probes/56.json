@@ -1,0 +1,43 @@
+{
+  "app_id": 56,
+  "app": "Firecrawl",
+  "probed_at": "2026-11-26T13:27:23+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.firecrawl.dev/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.firecrawl.dev/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.firecrawl.dev/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.firecrawl.dev/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.firecrawl.dev/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.firecrawl.dev/v1/scrape",
+    "final_url": "https://api.firecrawl.dev/v1/scrape",
+    "http_status": 405,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:27:23+00:00"
+  },
+  "github_mcp_repos": []
+}

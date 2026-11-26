@@ -1,0 +1,110 @@
+{
+  "id": 23,
+  "app": "Zoho Cliq",
+  "hint": "zoho.com/cliq",
+  "category": "Communications and Messaging",
+  "one_line": "Zoho Cliq offers a broad REST API v2 authenticated via OAuth 2.0 with a free self-serve tier.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; REST API v2 with OAuth 2.0 auth and Free plan are documented.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "API Call Limit section is listed in docs navigation; specific limits are not shown in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "zoho_cliq",
+    "source": "https://docs.composio.dev/toolkits/zoho_cliq",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://www.zoho.com/cliq/help/restapi/v2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:35+00:00",
+      "quoted_snippet": "Zoho Cliq's Rest API's follows the OAuth 2.0 protocol to authorize and authenticate requests.",
+      "content_hash": "f6d3ae013176147025e391bf7a4a9343128162bef8fd26ab920542f34e0b5b91"
+    },
+    {
+      "url": "https://www.zoho.com/cliq/help/restapi/v2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:35+00:00",
+      "quoted_snippet": "This API follows HTTP rules, identifies Cliq users using OAuth and provides response as a JSON Object.",
+      "content_hash": "f6d3ae013176147025e391bf7a4a9343128162bef8fd26ab920542f34e0b5b91"
+    },
+    {
+      "url": "https://www.zoho.com/cliq/help/restapi/v2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:35+00:00",
+      "quoted_snippet": "About Cliq REST API",
+      "content_hash": "f6d3ae013176147025e391bf7a4a9343128162bef8fd26ab920542f34e0b5b91"
+    },
+    {
+      "url": "https://www.zoho.com/cliq/help/restapi/v2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:35+00:00",
+      "quoted_snippet": "Authentication OAuth Token",
+      "content_hash": "f6d3ae013176147025e391bf7a4a9343128162bef8fd26ab920542f34e0b5b91"
+    },
+    {
+      "url": "https://www.zoho.com/cliq/pricing.html",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:38+00:00",
+      "quoted_snippet": "Free Try Now Get Started",
+      "content_hash": "5f7fda513c568fa2d561116312e1ec2c98fca7cc11db81152ee2c04e6e455cd8"
+    },
+    {
+      "url": "https://www.zoho.com/cliq/pricing.html",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:38+00:00",
+      "quoted_snippet": "Cliq - Chat Pricing | Free Chat plans for all Teams size",
+      "content_hash": "5f7fda513c568fa2d561116312e1ec2c98fca7cc11db81152ee2c04e6e455cd8"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 70,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 15,
+    "total": 70
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "None; REST API v2 with OAuth token auth and Free plan are documented.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Confirmed REST API v2 with Zoho-oauthtoken (OAuth 2.0) and Free plan on pricing page; docs nav also mentions OpenAPI Specification (OAS), though no OAS URL was probed or printed."
+}

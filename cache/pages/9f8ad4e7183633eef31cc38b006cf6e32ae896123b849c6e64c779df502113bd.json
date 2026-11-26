@@ -1,0 +1,28 @@
+{
+  "url": "https://support.liveagent.com/.well-known/oauth-authorization-server",
+  "final_url": "https://support.liveagent.com/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "accept-ranges": "bytes",
+    "age": "0",
+    "cache-control": "no-cache, private",
+    "content-encoding": "gzip",
+    "content-type": "application/json",
+    "date": "Thu, 26 Nov 2026 13:26:59 GMT",
+    "la-ver": "5.71.11.20261120175904",
+    "server": "Apache",
+    "vary": "Accept-Encoding",
+    "via": "1.1 varnish (prod-ec1)",
+    "x-content-type-options": "nosniff",
+    "x-varnish": "2527426",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:26:58+00:00",
+  "content_hash": "86733525546b342b93b62d3835669ceeee2c95d39491bfe1928c80cb634b091d",
+  "raw_len": 540,
+  "text_len": 540,
+  "text": "{\"issuer\":\"https:\\/\\/support.liveagent.com\",\"authorization_endpoint\":\"https:\\/\\/support.liveagent.com\\/oauth\\/authorize\",\"token_endpoint\":\"https:\\/\\/support.liveagent.com\\/oauth\\/token\",\"registration_endpoint\":\"https:\\/\\/support.liveagent.com\\/oauth\\/register\",\"scopes_supported\":[\"mcp:tools\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"code_challenge_methods_supported\":[\"S256\"],\"authorization_response_iss_parameter_supported\":true}",
+  "error": null,
+  "robots_allowed": true
+}

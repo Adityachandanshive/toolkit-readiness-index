@@ -1,0 +1,25 @@
+{
+  "url": "https://api.docs.dealcloud.com/swagger.json",
+  "final_url": "https://api.docs.dealcloud.com/swagger.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:26:52 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "x-powered-by": "Next.js",
+    "etag": "\"w67k0xe1lb1nk\"",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "strict-transport-security": "max-age=31536000; includeSubDomains"
+  },
+  "fetched_at": "2026-11-26T13:26:51+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

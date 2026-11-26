@@ -1,0 +1,26 @@
+{
+  "url": "https://docs.higgsfield.ai/swagger.json",
+  "final_url": "https://docs.higgsfield.ai/swagger.json",
+  "http_status": 404,
+  "content_type": "text/plain; charset=UTF-8",
+  "headers": {
+    "cache-control": "public, max-age=0, must-revalidate",
+    "cf-cache-status": "EXPIRED",
+    "cf-ray": "a6093b5d5a05f34f-BOM",
+    "content-length": "9",
+    "content-type": "text/plain; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:27:40 GMT",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "x-content-type-options": "nosniff",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1:bom1:iad1::iad1::j2v6k-1795699660365-af7c651e8c2c"
+  },
+  "fetched_at": "2026-11-26T13:27:40+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

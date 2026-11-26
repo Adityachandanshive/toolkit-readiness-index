@@ -1,0 +1,33 @@
+{
+  "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+  "final_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:28 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Tue, 24 Nov 2026 19:53:59 GMT",
+    "zuplo-build": "be5ab419-766e-4aa7-bc6d-f1686a7a96da",
+    "cache-control": "public, max-age=0, s-maxage=60, must-revalidate",
+    "cf-cache-status": "DYNAMIC",
+    "vary": "Accept-Encoding",
+    "zuplo-trace": "2D3-jwWKFwEu3GN3o4oUNJshlayQbtPMz12Vg_qdAM8vjILMU6tIwA==",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "zuplo-cache": "Miss from origin",
+    "content-encoding": "gzip",
+    "cf-ray": "a60933be089203ba-BOM"
+  },
+  "fetched_at": "2026-11-26T13:22:29+00:00",
+  "content_hash": "8a5a3d5952ca383a5e2f5d97b8c8e83c2036239647275b666e5dced15c5a80d8",
+  "raw_len": 82942,
+  "text_len": 4265,
+  "text": "Squarespace Developer Platform: APIs, Apps, and Docs \nCommerce APIs \nMCP \nReseller APIs \nTemplates \nCustom Code \nUpcoming Changes \nGetting Started \nOverview Authentication and permissions OAuth Making requests Retrieve basic site information \nUsing Commerce APIs \nWebhooks \nContacts \nAnalytics \nDiscounts \nProducts \nWebsites \nInventory \nOrders \nTransactions \nProfiles \nWebhookSubscriptions \nSchemas \nMenu \nCopy page \nGetting Started \nAuthentication and permissions \nTo keep Squarespace merchant site data private and secure,\nevery request to Commerce APIs must be authenticated and have minimum permissions.\nHowever, authenticated requests automatically have access to public site data,\nsuch as site name, identifier, language, currency, time zone, and location. \nRead the permission levels for each Commerce API below.\nThen, depending on your development needs,\nauthenticate requests by using an API key or OAuth access token. \nRemember: Requests only have access to data for\nthe website that owns the API key or OAuth access token. \nAPI permission levels \nForms API \nRead Only : View form submission data; for Zapier integration only \nInventory API \nRead Only : View inventory stock levels \nRead and Write : Manage inventory stock levels \nOrders API \nRead Only : View order, fulfillment, and customer information (name, email, address, and more) \nRead and Write : View customer information (name, email, address, and more); manage order and fulfillment information \nProducts API \nRead Only : View product information, including information for any images and variants; view Store Page information \nRead and Write : Manage product information, including information for any images and variants; view Store Page information \nContacts API \nRead Only : View contact records, address books, and marketing preferences \nRead and Write : Manage contact records, address books, and marketing preferences \nDiscounts API \nRead Only : View discount records \nRead and Write : Manage discount records \nWebhook Subscriptions API (OAuth only) \nRead and Write : Create, update, delete, and test webhook subscriptions \nProfiles API (maintenance mode — new integrations should use the Contacts API ) \nRead Only : View the name, address, email, marketing preferences, and other profile information of customers, subscribers, and other website users \nTransactions API \nRead Only : View transactional order, donation data, and customer information (email) \nAuthenticating requests \nDepending on your development needs,\nyou can use a generated API key or start the OAuth process with Squarespace\nto become a registered OAuth client. A Squarespace merchant site can use both\nAPI keys and OAuth for data access, but Squarespace Extensions are required to use OAuth. \nCustom applications \nWith Squarespace's Commerce Advanced plan,\nyou can develop a custom application for a Squarespace merchant site. \nFollow the steps below to generate an API key for a custom application. \nLog in to a Squarespace site. \nIn the left nav, click Settings ; scroll down and click Advanced . \nClick Developer API Keys . \nClick the GENERATE KEY button. \nIn the dialog, add a key name under \"KEY NAME\",\nand select one or more Commerce APIs under \"PERMISSIONS\" and permission level. \nRecord the generated key in a safe and secure place. \nFor security reasons, this is the only time the API key is visible.\nAPI keys will never expire as long as the merchant site remains active. \nCommercial development \nSquarespace Extensions allow customers on any plan\nto optimize and expand their site in a few clicks.\nIf you'd like to develop a new Extension,\nstart the OAuth client process here .\nOnce you've obtained OAuth credentials, you can use our OAuth 2.0 Guide to learn how to authorize your application to integrate with Squarespace and use Squarespace APIs.\nRegistering an OAuth client, and having it reviewed and approved, only allows OAuth connections with Squarespace.\nIt doesn't list your application in Squarespace Extensions , which is a separate process. \nNext steps \nMake requests to Commerce APIs \nRead the FAQ for answers to common questions \nRead our brand guidelines \nOverview OAuth \nOn this page \nAPI permission levels \nAuthenticating requests Custom applications \nCommercial development \nNext steps",
+  "error": null,
+  "robots_allowed": true
+}

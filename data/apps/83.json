@@ -1,0 +1,121 @@
+{
+  "id": 83,
+  "app": "Binance",
+  "hint": "binance-docs.github.io",
+  "category": "Finance and Fintech",
+  "one_line": "Binance has a documented Spot REST API using HMAC/RSA/Ed25519 API keys (plus unauthenticated market data), though key-onboarding rules are not in the excerpt.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Official Spot REST API docs are readable on GitHub, but account/API-key onboarding (e.g., KYC/regional rules), sandbox, and webhook support are not documented in the retrieved excerpt.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "IP limits, unfilled order count limits, HTTP 429 rate-limit responses, and HTTP 403 WAF blocks on violations.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:29+00:00",
+      "quoted_snippet": "- [Public Rest API for Binance](#public-rest-api-for-binance)",
+      "content_hash": "d1d8d5e6fa09c3478b988ec98ebb3757c669a5d59eb268dc6a8babd450b25f9c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:29+00:00",
+      "quoted_snippet": "- We support HMAC, RSA, and Ed25519 keys.",
+      "content_hash": "d1d8d5e6fa09c3478b988ec98ebb3757c669a5d59eb268dc6a8babd450b25f9c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:29+00:00",
+      "quoted_snippet": "API_KEY='put your own API Key here",
+      "content_hash": "d1d8d5e6fa09c3478b988ec98ebb3757c669a5d59eb268dc6a8babd450b25f9c"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/general-api-information",
+      "http_status": 202,
+      "reason": "http_202",
+      "fetched_at": "2026-11-26T13:23:27+00:00"
+    },
+    {
+      "url": "https://binance-docs.github.io/apidocs/spot/en/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:29+00:00"
+    },
+    {
+      "url": "https://binance-docs.github.io",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:30+00:00"
+    },
+    {
+      "url": "https://docs.github.io/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:34+00:00"
+    },
+    {
+      "url": "https://developers.github.io/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:38+00:00"
+    },
+    {
+      "url": "https://developer.github.io/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:41+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 44,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 44
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (202, 404, and empty/thin page responses).",
+    "confidence": 0.1
+  },
+  "pass2_notes": "Refuted Pass 1 all-unknown verdict using HTTP 200 raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md and HTTP 200 probe on api.binance.com/api/v3/ping. Self-serve/KYC, sandbox, and webhooks remain unknown from this single excerpt.; Pass 1 marked all fields unknown due to failing binance-docs.github.io fetches, missing the HTTP 200 official GitHub Spot REST API docs and HTTP 200 /api/v3/ping probe."
+}

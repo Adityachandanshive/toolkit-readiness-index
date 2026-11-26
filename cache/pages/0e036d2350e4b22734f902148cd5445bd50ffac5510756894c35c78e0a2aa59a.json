@@ -1,0 +1,29 @@
+{
+  "url": "https://developers.intercom.com/.well-known/openid-configuration",
+  "final_url": "https://developers.intercom.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:26:56 GMT",
+    "vary": "Cookie, Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 2db45fca30e32290ada6a535979e28fa.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "P3iMi-LwRTgeQkhwIPQ90Dt8RLk_aUS_eQgi0yw65BhQG16T1QQM5A==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-amzn-requestid": "bc0b727e-81d3-4c6b-9640-1c4be0e3912a",
+    "x-amzn-trace-id": "Root=1-6b0833a0-728080de46e27db90d5537fd;Parent=66d71880b0a31c1d;Sampled=0;Lineage=1:cc894ebc:0",
+    "x-cache": "Error from cloudfront",
+    "x-request-id": "cds-dd3d6e8f-2e64-4aa4-8511-f87e0874e57e",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:26:56+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://www.salesforce.com/v3/api-docs",
+  "final_url": "https://www.salesforce.com/v3/api-docs/?bc=HL",
+  "http_status": 404,
+  "content_type": "",
+  "headers": {
+    "server": "AkamaiGHost",
+    "content-length": "0",
+    "location": "https://www.salesforce.com/404/?bc=HL",
+    "cache-control": "max-age=0",
+    "expires": "Thu, 26 Nov 2026 13:26:56 GMT",
+    "date": "Thu, 26 Nov 2026 13:26:56 GMT",
+    "connection": "keep-alive",
+    "set-cookie": "ak_loc=cc:IN,ct:MUMBAI,st:MH,msa:MH,pmsa:MH; path=/",
+    "server-timing": "cdn-cache; desc=HIT, edge; dur=1, ak_p; desc=\"1795699616668_400226703_3176281048_344_12292_13_0_-\";dur=1",
+    "strict-transport-security": "max-age=86400",
+    "ak-uuid": "0.8ff9da17.1795699616.bd5233d8"
+  },
+  "fetched_at": "2026-11-26T13:26:56+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,101 @@
+{
+  "id": 89,
+  "app": "Ramp",
+  "hint": "docs.ramp.com",
+  "category": "Finance and Fintech",
+  "one_line": "Ramp exposes a broad REST Developer API (OAuth 2.0 + Basic client auth), webhooks, OpenAPI spec, CLI, and official Ramp MCP via /llms.txt.",
+  "auth_methods": [
+    "oauth2",
+    "basic"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://docs.ramp.com/openapi/developer-api.json",
+    "existing_mcp": "official:Ramp MCP",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Individual guide/API files (/llms-api.txt, /llms-guides/*.txt) were not fetched yet, so self-serve onboarding and sandbox availability remain unverified.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits and 504 Gateway Timeout guidance documented at /llms-guides/rate-limiting.txt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "ramp",
+    "source": "https://docs.composio.dev/toolkits/ramp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.75,
+  "evidence": [
+    {
+      "url": "https://docs.ramp.com/developer-api/v1/overview/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:32+00:00",
+      "quoted_snippet": "This page uses JavaScript rendering and the HTML response is a shell, not the documentation content.",
+      "content_hash": "8577f710da043a1437b085068aac503c15afb78cf4a5ecd947d3686cf92e497a"
+    },
+    {
+      "url": "https://docs.ramp.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:28+00:00",
+      "quoted_snippet": "Ramp uses OAuth 2.0. Your app gets an access token from /developer/v1/token, authenticating with its client ID and secret",
+      "content_hash": "69cc9632daff5d2e1bc0bdcd92c3719a28cce1ebeeda9363a8dee0e179db091d"
+    },
+    {
+      "url": "https://docs.ramp.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:28+00:00",
+      "quoted_snippet": "The API exposes Custom Records, [Webhooks](/llms-guides/webhooks.txt) for event-driven integrations, and the full Ramp data model.",
+      "content_hash": "69cc9632daff5d2e1bc0bdcd92c3719a28cce1ebeeda9363a8dee0e179db091d"
+    },
+    {
+      "url": "https://docs.ramp.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:28+00:00",
+      "quoted_snippet": "It lets your team use Ramp MCP in Claude without each person signing in to Ramp.",
+      "content_hash": "69cc9632daff5d2e1bc0bdcd92c3719a28cce1ebeeda9363a8dee0e179db091d"
+    },
+    {
+      "url": "https://docs.ramp.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:36+00:00",
+      "quoted_snippet": "/openapi/developer-api.json (OpenAPI spec).",
+      "content_hash": "8577f710da043a1437b085068aac503c15afb78cf4a5ecd947d3686cf92e497a"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 75,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 75
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "Fetched Ramp pages are JavaScript-rendered HTML shells pointing to unfetched /llms*.txt and /openapi/developer-api.json paths.",
+    "confidence": 0.1
+  },
+  "pass2_notes": "Refuted Pass 1 all-unknown verdict using HTTP 200 docs.ramp.com/llms.txt, which documents OAuth 2.0 (/developer/v1/token with HTTP Basic Auth), Webhooks, Banking, Reimbursements, Custom Records, full Ramp data model, Ramp MCP, CLI, and /openapi/developer-api.json.; Pass 1 marked all fields unknown because it only inspected JS HTML shells and missed the HTTP 200 /llms.txt index fetched in Stage 3."
+}

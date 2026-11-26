@@ -1,0 +1,123 @@
+{
+  "id": 37,
+  "app": "systeme.io",
+  "hint": "systeme.io (funnel builder)",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "systeme.io offers a free no-credit-card tier and links a Public API, but developer documentation excerpts are unavailable to verify auth or API design.",
+  "auth_methods": [],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Developer API reference content is not included in the fetched excerpts (Stage 3 showed https://api.systeme.io/ redirects to HTTP 200 HTML at https://developer.systeme.io/reference/api).",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Pricing comparison lists 'API requests per minute' row, but values rendered as null in extracted text.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.45,
+  "evidence": [
+    {
+      "url": "https://systeme.io",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:10+00:00",
+      "quoted_snippet": "Public API",
+      "content_hash": "3fc4bde0af7b36eefe2094aaa49854661428f4d2365d0e16eb20f279a8725baa"
+    },
+    {
+      "url": "https://systeme.io",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:10+00:00",
+      "quoted_snippet": "No credit card required",
+      "content_hash": "3fc4bde0af7b36eefe2094aaa49854661428f4d2365d0e16eb20f279a8725baa"
+    },
+    {
+      "url": "https://systeme.io/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "Free: 2,000 contacts, 3 sales funnels, 1 course.",
+      "content_hash": "474684f87e7c8cf91e2dcb8c21c31691d01fb3b7cb9bb34f1efe9450f5ef7d18"
+    },
+    {
+      "url": "https://systeme.io/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "No credit card required Start for free",
+      "content_hash": "474684f87e7c8cf91e2dcb8c21c31691d01fb3b7cb9bb34f1efe9450f5ef7d18"
+    },
+    {
+      "url": "https://systeme.io/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "Systeme.io Pricing — Free, Startup, Webinar, Unlimited Plans",
+      "content_hash": "474684f87e7c8cf91e2dcb8c21c31691d01fb3b7cb9bb34f1efe9450f5ef7d18"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developer.systeme.io/reference",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:21:59+00:00"
+    },
+    {
+      "url": "https://docs.systeme.io/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:22:17+00:00"
+    },
+    {
+      "url": "https://developers.systeme.io/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:22:23+00:00"
+    },
+    {
+      "url": "https://developer.systeme.io/",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:22:23+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Free plan and Public API link are confirmed, but auth methods, API protocol, breadth, webhooks, sandbox, and rate limits require fetching the developer docs page.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 20,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 20,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 20
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "Developer docs at developer.systeme.io were blocked by robots.txt (HTTP 451) and other doc URLs returned 404.",
+    "confidence": 0.4
+  },
+  "pass2_notes": "Confirmed free_self_serve from pricing page. Stage 3 probe shows https://api.systeme.io/ redirects to https://developer.systeme.io/reference/api with HTTP 200 HTML, so docs may now be fetchable without 451, though no content excerpt was provided."
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://ahrefs.com/api",
+  "final_url": "https://docs.ahrefs.com",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:35 GMT",
+    "content-type": "text/html; charset=utf8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Wed, 25 Nov 2026 20:17:39 GMT",
+    "vary": "Accept-Encoding",
+    "server-timing": "cfCacheStatus;desc=\"DYNAMIC\", cfEdge;dur=13,cfOrigin;dur=159",
+    "cache-control": "no-cache",
+    "cf-apo-via": "origin,host",
+    "cf-cache-status": "DYNAMIC",
+    "link": "</openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\"",
+    "set-cookie": "__cflb=0N1X6zhtd6mszWgyWSbU59JPYqrtM6F7kYpb4ej5U2pNo1xe38bmJAbJVTL9tJRaL8EUzR61H7P563AwtnYZfvoN; HttpOnly; SameSite=None; Secure; Path=/; Expires=Fri, 27 Nov 2026 12:22:35 GMT",
+    "content-encoding": "gzip",
+    "cf-ray": "a60933e80c91fb88-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:22:34+00:00",
+  "content_hash": "afd59522ce9551e82e7c58db59187a9207ea1a4fdce3f3f02880d03928f4f31a",
+  "raw_len": 111793,
+  "text_len": 3589,
+  "text": "Ahrefs for Developers \nDocs Home REST API MCP Data Studio Bot Analytics Ahrefs Connect Search docs... ⌘K \n✕ \nProducts \nHome REST API MCP Data Studio Bot Analytics Ahrefs Connect \nBuild with \nAhrefs data \nAccess Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows. \nSearch documentation... ⌘K \nAPI Request \nResponse \n200 OK \nDomain / DR Ref. Domains \n1 wikipedia.org 98 \n2 github.com 96 \n3 medium.com 94 \n4 stackoverflow.com 93 \n5 producthunt.com 91 \nOutput for illustration purposes. \nREST API \nResearch keywords, analyze backlinks, track rankings, and monitor brand visibility across traditional search and AI platforms. \nIntroduction Overview, authentication, and rate limits \nFree test queries Try API endpoints without an Enterprise plan \nExplore endpoints Browse all available API endpoints \nAPI keys Create and manage your API keys \nChangelog Latest API updates and changes \nOpenAPI spec Full machine-readable spec for every endpoint \nIntroduction Overview, authentication, and rate limits \nFree test queries Try API endpoints without an Enterprise plan \nExplore endpoints Browse all available API endpoints \nAPI keys Create and manage your API keys \nChangelog Latest API updates and changes \nOpenAPI spec Full machine-readable spec for every endpoint \nMCP \nConnect your Ahrefs data to AI assistants and agents to enhance their answers with real marketing insights. \nIntroduction What is MCP and how to get started \nClaude Desktop / Web Connect Ahrefs to Claude on desktop or web \nChatGPT setup Use Ahrefs data in ChatGPT conversations \nClaude Code Integrate Ahrefs into your coding workflow \nIntroduction What is MCP and how to get started \nClaude Desktop / Web Connect Ahrefs to Claude on desktop or web \nChatGPT setup Use Ahrefs data in ChatGPT conversations \nClaude Code Integrate Ahrefs into your coding workflow \nData Studio \nBuild custom dashboards with Ahrefs data in Google Data Studio. \nIntroduction Get started with Ahrefs connectors for Data Studio \nSite Explorer connector Backlinks, organic traffic, and domain metrics \nRank Tracker connector Track keyword rankings over time \nSite Audit connector Monitor site health and technical SEO issues \nBrand Radar connector Track your brand presence in AI search \nIntroduction Get started with Ahrefs connectors for Data Studio \nSite Explorer connector Backlinks, organic traffic, and domain metrics \nRank Tracker connector Track keyword rankings over time \nSite Audit connector Monitor site health and technical SEO issues \nBrand Radar connector Track your brand presence in AI search \nBot Analytics \nUnderstand how bots interact with your website. Track crawl activity, identify bot types, and monitor their impact. \nIntroduction Overview of Bot Analytics \nCloudflare Logpush Recommended Cloudflare Enterprise setup \nCloudflare Worker Worker-based setup for any Cloudflare plan \nIntroduction Overview of Bot Analytics \nCloudflare Logpush Recommended Cloudflare Enterprise setup \nCloudflare Worker Worker-based setup for any Cloudflare plan \nAhrefs Connect \nBring Ahrefs data into third-party apps through our integration program. Built on API v3. \nIntroduction Overview of the integration program \nHow it works Architecture and data flow \nOAuth guide Implement OAuth 2.0 authorization \nHow to apply Steps to join the program \nIntroduction Overview of the integration program \nHow it works Architecture and data flow \nOAuth guide Implement OAuth 2.0 authorization \nHow to apply Steps to join the program \n© 2026 Ahrefs Pte. Ltd. llms.txt Legal Privacy Policy GitHub",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,113 @@
+{
+  "id": 75,
+  "app": "Asana",
+  "hint": "developers.asana.com",
+  "category": "Productivity and Project Management",
+  "one_line": "Asana offers a free self-serve REST API with developer sandbox, PAT/OAuth2 Bearer auth, webhooks, SDKs, and an official MCP server.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "bearer_token"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://developers.asana.com/docs/overview",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None for initial build; exact rate limit numbers are in an un-fetched subpage.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Rate limits guide exists at /docs/rate-limits.md per llms.txt, but exact thresholds were not fetched.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "asana",
+    "source": "https://docs.composio.dev/toolkits/asana",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://developers.asana.com/docs/oauth",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:19+00:00",
+      "quoted_snippet": "-H \"Authorization: Bearer ACCESS_TOKEN",
+      "content_hash": "5eab28eafe1f1097791352ef37d1b67f7f496adf0bb68ae38497e7abd83cd8d0"
+    },
+    {
+      "url": "https://developers.asana.com/docs/oauth",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:19+00:00",
+      "quoted_snippet": "Asana supports the authorization code grant flow",
+      "content_hash": "5eab28eafe1f1097791352ef37d1b67f7f496adf0bb68ae38497e7abd83cd8d0"
+    },
+    {
+      "url": "https://developers.asana.com/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:14+00:00",
+      "quoted_snippet": "The developer sandbox will allow you to test premium features not included in a free account.",
+      "content_hash": "206be0a8af389fd17272ab05b612fcc4160ad0592a3c87c33e1115361b42aab0"
+    },
+    {
+      "url": "https://developers.asana.com/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:14+00:00",
+      "quoted_snippet": "most developers test our API by creating a Personal Access Token (PAT) to make their first API calls.",
+      "content_hash": "206be0a8af389fd17272ab05b612fcc4160ad0592a3c87c33e1115361b42aab0"
+    },
+    {
+      "url": "https://developers.asana.com/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:14+00:00",
+      "quoted_snippet": "Asana apps use features like our rest API, app components, and webhooks.",
+      "content_hash": "206be0a8af389fd17272ab05b612fcc4160ad0592a3c87c33e1115361b42aab0"
+    },
+    {
+      "url": "https://developers.asana.com/docs/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:14+00:00",
+      "quoted_snippet": "Developer sandbox",
+      "content_hash": "206be0a8af389fd17272ab05b612fcc4160ad0592a3c87c33e1115361b42aab0"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://developers.asana.com/docs/overview",
+    "buildability": "ready_now",
+    "main_blocker": "Plan/pricing eligibility and specific rate limits are not included in fetched text.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Refuted Pass 1 unknown self_serve and sandbox claims using /docs/overview; added official: prefix to existing_mcp and confirmed webhooks.; Pass 1 marked self_serve and sandbox_available as unknown, whereas docs explicitly allow creating a free account or requesting a developer sandbox.; Pass 1 omitted 'official:' prefix on existing_mcp and omitted 'api_key' for Personal Access Token (PAT)."
+}

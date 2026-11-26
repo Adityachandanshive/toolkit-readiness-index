@@ -1,0 +1,95 @@
+{
+  "id": 16,
+  "app": "LiveAgent",
+  "hint": "liveagent.com",
+  "category": "Support and Helpdesk",
+  "one_line": "REST API with API keys, 30-day free trial, and official MCP server mention, but full API v3 docs missing.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:LiveAgent MCP server",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Fetched API doc only shows v1 PHP conversation example; full API v3 endpoint breadth, webhooks, sandbox, and numeric rate limits remain unverified.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Pricing page states technical and rate limits apply to AI agents, the API, and the MCP server, without numeric values.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.65,
+  "evidence": [
+    {
+      "url": "https://support.liveagent.com/061754-API-v3",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:31+00:00",
+      "quoted_snippet": "$service_url = 'https://example.com/api/conversations/[CONV_CODE]/messages&apikey=[API_KEY]';",
+      "content_hash": "7f025c5c3e7c2a229ee141afe6d2b231e1ed42bcc974f883cfb170346c2aee45"
+    },
+    {
+      "url": "https://support.liveagent.com/061754-API-v3",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:31+00:00",
+      "quoted_snippet": "LiveAgent API > REST API > API v1 > Documentation",
+      "content_hash": "7f025c5c3e7c2a229ee141afe6d2b231e1ed42bcc974f883cfb170346c2aee45"
+    },
+    {
+      "url": "https://www.liveagent.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:37+00:00",
+      "quoted_snippet": "30-day free trial, no credit card",
+      "content_hash": "dbc7583387ffec57d111f7454ee8206424de6f01b7c55f5c721dba710415a06c"
+    },
+    {
+      "url": "https://www.liveagent.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:37+00:00",
+      "quoted_snippet": "we apply technical and rate limits to AI agents, the API and the MCP server to prevent misuse.",
+      "content_hash": "dbc7583387ffec57d111f7454ee8206424de6f01b7c55f5c721dba710415a06c"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Full API v3 reference, endpoint breadth, webhook support, and numeric rate limits are not present in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 52,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 52
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Fetched API URL only displays v1 PHP conversation examples; full API breadth, webhooks, and rate limits unknown.",
+    "confidence": 0.65
+  },
+  "pass2_notes": "Confirmed Pass 1 api_key, trial, rest, and unknown breadth/webhooks; added official:LiveAgent MCP server and rate limit note found on liveagent.com/pricing/.; Pass 1 set existing_mcp to null, but liveagent.com/pricing/ explicitly references 'the MCP server'.; Stage 3 returned https://support.liveagent.com/.well-known/oauth-authorization-server, though LiveAgent API excerpts show only apikey query/parameter auth.; Probe discovered OAuth/OIDC metadata at https://support.liveagent.com/.well-known/oauth-authorization-server"
+}

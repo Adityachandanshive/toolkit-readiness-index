@@ -1,0 +1,32 @@
+{
+  "url": "https://developers.klaviyo.com/robots.txt",
+  "final_url": "https://developers.klaviyo.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:54 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "MISS",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "link": "</llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt\", </.well-known/api-catalog>; rel=\"api-catalog\"",
+    "vary": "Cookie",
+    "content-security-policy-report-only": "default-src * 'unsafe-inline' 'unsafe-eval' data: blob:; report-uri https://www.klaviyo.com/csp/",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "etag": "W/\"61319e5f3969240756a579eb10ef3140\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a60932ea38fc8575-BOM"
+  },
+  "fetched_at": "2026-11-26T13:21:55+00:00",
+  "content_hash": "82f1353bf35cdae6c0138e1fd0c73867fd2ceda322f8ba8a9822818e3fcd56df",
+  "raw_len": 137,
+  "text_len": 137,
+  "text": "User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\nSitemap: https://developers.klaviyo.com/sitemap-index.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

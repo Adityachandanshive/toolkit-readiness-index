@@ -1,0 +1,33 @@
+{
+  "url": "https://docs.clay.com/robots.txt",
+  "final_url": "https://university.clay.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:57 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "set-cookie": "_cfuvid=r2cNkx45oVd96jaLPQD83eq6Xe5zyuWz0LcGluEU7w8-1795699377.5086825-1.0.1.1-J2b.7mBe7iG.PV_D0OmUMfAq33IXCNHjJVFUga.E4vc; HttpOnly; SameSite=None; Secure; Path=/; Domain=university.clay.com",
+    "cf-ray": "a60934756f0547d8-BOM",
+    "cf-cache-status": "HIT",
+    "age": "23580",
+    "content-encoding": "gzip",
+    "last-modified": "Thu, 26 Nov 2026 13:22:57 GMT",
+    "server": "cloudflare",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "surrogate-control": "max-age=43200",
+    "surrogate-key": "university.clay.com 687563213dfbc91a782122b1 sp:c9e2d3e4ee3cb85ff0e5e9285fbfd5a3",
+    "x-robots-tag": "noindex",
+    "x-wf-region": "us-east-1",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:22:57+00:00",
+  "content_hash": "cf655a11fa598e7ecbb418ce7637656e3560926d645276b38959e186055b0aee",
+  "raw_len": 48,
+  "text_len": 48,
+  "text": "Sitemap: https://university.clay.com/sitemap.xml",
+  "error": null,
+  "robots_allowed": true
+}

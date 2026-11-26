@@ -1,0 +1,112 @@
+{
+  "id": 96,
+  "app": "Devin",
+  "hint": "docs.devin.ai (MCP)",
+  "category": "AI, Research and Media-native",
+  "one_line": "Devin has a broad REST API with Bearer API keys, but pricing and free vs paid self-serve requirements remain unverified.",
+  "auth_methods": [
+    "api_key",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Devin MCP and DeepWiki MCP (listed in docs.devin.ai navigation)",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Pricing and whether a paid Teams/Enterprise plan is required to obtain API keys are not in the fetched docs.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "429 Too Many Requests documented; numeric rate limits not in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "devin_mcp",
+    "source": "https://docs.composio.dev/toolkits/devin_mcp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.8,
+  "evidence": [
+    {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:41+00:00",
+      "quoted_snippet": "-H \"Authorization: Bearer $DEVIN_API_KEY",
+      "content_hash": "9c0903ec8492631040f35530aeec0b993eb8c43b19adaf2efd70dfdaddf9cf4e"
+    },
+    {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:41+00:00",
+      "quoted_snippet": "Quick start: Teams Quick start: Enterprise",
+      "content_hash": "9c0903ec8492631040f35530aeec0b993eb8c43b19adaf2efd70dfdaddf9cf4e"
+    },
+    {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:41+00:00",
+      "quoted_snippet": "401 Unauthorized : Missing or invalid API key",
+      "content_hash": "9c0903ec8492631040f35530aeec0b993eb8c43b19adaf2efd70dfdaddf9cf4e"
+    },
+    {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:41+00:00",
+      "quoted_snippet": "Learn how to programmatically interact with Devin using our REST APIs",
+      "content_hash": "9c0903ec8492631040f35530aeec0b993eb8c43b19adaf2efd70dfdaddf9cf4e"
+    },
+    {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:41+00:00",
+      "quoted_snippet": "Create a service user and make your first API call in minutes.",
+      "content_hash": "9c0903ec8492631040f35530aeec0b993eb8c43b19adaf2efd70dfdaddf9cf4e"
+    },
+    {
+      "url": "https://docs.devin.ai/api-reference/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:41+00:00",
+      "quoted_snippet": "Service User API Keys (Enterprise) [Beta]",
+      "content_hash": "9c0903ec8492631040f35530aeec0b993eb8c43b19adaf2efd70dfdaddf9cf4e"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Verify Devin pricing and whether self-serve free/trial access includes API v3 keys or requires a paid Teams/Enterprise plan.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 57,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 57
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "other"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Devin MCP and DeepWiki MCP (listed in docs.devin.ai navigation)",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing and whether a paid plan is required for Teams/Enterprise API access are not stated in the fetched docs.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Confirmed Pass 1's core assessment: docs.devin.ai/api-reference/overview confirms Bearer API key auth and Teams/Enterprise quickstarts, while no pricing page was fetched. Note docs.devin.ai/work-with-devin/mcp covers Devin connecting to external MCPs, and llms.txt mentions webhooks under enterprise/integrations.; Pass 1 listed auth_methods as ['api_key', 'other']; docs show Authorization: Bearer $DEVIN_API_KEY and Personal Access Tokens."
+}

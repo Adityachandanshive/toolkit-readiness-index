@@ -1,0 +1,121 @@
+{
+  "id": 64,
+  "app": "Cloudflare",
+  "hint": "developers.cloudflare.com/api",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Cloudflare provides broad REST and GraphQL APIs with Bearer token, Global API key, and OAuth2 auth, an OpenAPI spec, and official MCP servers.",
+  "auth_methods": [
+    "bearer_token",
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest_and_graphql",
+    "breadth": "broad",
+    "openapi_spec_url": "https://developers.cloudflare.com/openapi.json",
+    "existing_mcp": "official:https://github.com/cloudflare/mcp-server-cloudflare",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "No pricing page was fetched to confirm free vs paid plan eligibility across API products.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits documentation is linked in the API fundamentals sidebar; numeric limits are not in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "cloudflare",
+    "source": "https://docs.composio.dev/toolkits/cloudflare",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://developers.cloudflare.com/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:52+00:00",
+      "quoted_snippet": "reading, updating, or deleting an Organization requires a Global API key and your registered email address.",
+      "content_hash": "3c14757c312cde3c23f6bd098297315455cc2e965721a78ee2c690d54006ae24"
+    },
+    {
+      "url": "https://developers.cloudflare.com/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:52+00:00",
+      "quoted_snippet": "Webhooks Webhooks List webhooks Get a webhook Create a webhook Update a webhook Delete a webhook",
+      "content_hash": "3c14757c312cde3c23f6bd098297315455cc2e965721a78ee2c690d54006ae24"
+    },
+    {
+      "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:53+00:00",
+      "quoted_snippet": "curl \"https://api.cloudflare.com/client/v4/user/tokens/verify\" \\ --header \"Authorization: Bearer <API_TOKEN>",
+      "content_hash": "4df1025ec85b01686c903f67291be4580f335ae016e703be01af0321e6143f8a"
+    },
+    {
+      "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:53+00:00",
+      "quoted_snippet": "Create your OAuth client",
+      "content_hash": "4df1025ec85b01686c903f67291be4580f335ae016e703be01af0321e6143f8a"
+    },
+    {
+      "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:53+00:00",
+      "quoted_snippet": "--header \"Authorization: Bearer <API_TOKEN>",
+      "content_hash": "4df1025ec85b01686c903f67291be4580f335ae016e703be01af0321e6143f8a"
+    },
+    {
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:58+00:00",
+      "quoted_snippet": "Cloudflare offers the following MCP servers. The domain-specific servers are included in this repository",
+      "content_hash": "c03f4c867a4fbcbce126664b90379469be9f82940b4d7a9ff480b9d044b731be"
+    },
+    {
+      "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:58+00:00",
+      "quoted_snippet": "GitHub - cloudflare/mcp-server-cloudflare: Product specific Cloudflare MCP servers",
+      "content_hash": "c03f4c867a4fbcbce126664b90379469be9f82940b4d7a9ff480b9d044b731be"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Pricing/tier restrictions for specific API endpoints cannot be confirmed without pricing documentation.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 72,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 72
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token",
+      "api_key"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "No pricing page was fetched to confirm free vs paid self-serve eligibility.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Added openapi_spec_url from Stage 3, upgraded api_type to rest_and_graphql (GraphQL API linked in sidebar), added oauth2, and prefixed official MCP repo.; Pass 1 had openapi_spec_url=null, missed GraphQL in api_type, missed oauth2 in auth_methods, and lacked 'official:' prefix on existing_mcp."
+}

@@ -1,0 +1,117 @@
+{
+  "id": 63,
+  "app": "Netlify",
+  "hint": "docs.netlify.com/api",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Netlify offers a free self-serve REST API with OAuth2 Bearer auth, an OpenAPI spec, webhooks, and a 500 req/min rate limit.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://www.netlify.com/openapi.json",
+    "existing_mcp": "official:Netlify MCP Server",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Up to 500 requests per minute for most requests; up to 3 deploys per minute via the API.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "netlify_mcp",
+    "source": "https://docs.composio.dev/toolkits/netlify_mcp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://docs.netlify.com/api/get-started/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:49+00:00",
+      "quoted_snippet": "Netlify uses OAuth2 for authentication",
+      "content_hash": "dfe092bed750d2799dcd79747b3487aba10945c0a68ccbd3241ddc3906c087bb"
+    },
+    {
+      "url": "https://docs.netlify.com/api/get-started/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:49+00:00",
+      "quoted_snippet": "You can make up to 500 requests per minute for most requests.",
+      "content_hash": "dfe092bed750d2799dcd79747b3487aba10945c0a68ccbd3241ddc3906c087bb"
+    },
+    {
+      "url": "https://docs.netlify.com/api/get-started/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:49+00:00",
+      "quoted_snippet": "Use the Netlify REST API to manage atomic deploys of your sites and apps, manage form submissions",
+      "content_hash": "dfe092bed750d2799dcd79747b3487aba10945c0a68ccbd3241ddc3906c087bb"
+    },
+    {
+      "url": "https://docs.netlify.com/api/get-started/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:49+00:00",
+      "quoted_snippet": "You can browse the OpenAPI reference for the Netlify API to explore available endpoints.",
+      "content_hash": "dfe092bed750d2799dcd79747b3487aba10945c0a68ccbd3241ddc3906c087bb"
+    },
+    {
+      "url": "https://docs.netlify.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:43+00:00",
+      "quoted_snippet": "Enable notifications for deploy events using Slack, webhooks, email, your Git provider, or other integrations.",
+      "content_hash": "bad65a5bc46e3884d133358a1189a3eb233503679f2f4ee001bc746cd2f1918a"
+    },
+    {
+      "url": "https://www.netlify.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:55+00:00",
+      "quoted_snippet": "Start free.",
+      "content_hash": "c269ffa96cf5df931d9e521b77e36e63a8cecd6e6d47d3bb03c24ce752a3c914"
+    },
+    {
+      "url": "https://www.netlify.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:55+00:00",
+      "quoted_snippet": "Free Free forever. Build and deploy free forever. $0 / forever",
+      "content_hash": "c269ffa96cf5df931d9e521b77e36e63a8cecd6e6d47d3bb03c24ce752a3c914"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 100,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 100
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Authentication mechanism and rate limit details were truncated from the fetched API documentation page.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Resolved Pass 1 unknowns: OAuth2/Bearer auth and rate limits verified on docs.netlify.com/api/get-started/, OpenAPI spec found in Stage 3, webhooks in llms.txt, and official Netlify MCP Server referenced in llms.txt.; Pass 1 had auth_methods=[], openapi_spec_url=null, buildability='ready_with_caveats', and needs_human=true; targeted excerpts and Stage 3 resolve all blockers."
+}

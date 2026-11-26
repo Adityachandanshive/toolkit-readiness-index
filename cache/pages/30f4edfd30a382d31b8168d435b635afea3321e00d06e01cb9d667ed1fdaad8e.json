@@ -1,0 +1,28 @@
+{
+  "url": "https://support.liveagent.com/robots.txt",
+  "final_url": "https://support.liveagent.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain;charset=UTF-8",
+  "headers": {
+    "accept-ranges": "bytes",
+    "age": "0",
+    "content-encoding": "gzip",
+    "content-type": "text/plain;charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:21:29 GMT",
+    "la-ver": "5.71.11.20261120175904",
+    "server": "Apache",
+    "vary": "Accept-Encoding",
+    "via": "1.1 varnish (prod-ec1)",
+    "x-content-type-options": "nosniff",
+    "x-robots-tag": "index, follow",
+    "x-varnish": "2054862",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:21:29+00:00",
+  "content_hash": "e3696ca253cac5e5bf0ed13fc57ec5006d93c05796eda1404716f6f995674445",
+  "raw_len": 203,
+  "text_len": 203,
+  "text": "User-agent: *\nDisallow: /agent/\nDisallow: /api/\nDisallow: /include/\nDisallow: /install/\nDisallow: /build/\nDisallow: /plugins/\nDisallow: /samples_tests/\n\nSitemap: https://support.liveagent.com/sitemap.xml",
+  "error": null,
+  "robots_allowed": true
+}

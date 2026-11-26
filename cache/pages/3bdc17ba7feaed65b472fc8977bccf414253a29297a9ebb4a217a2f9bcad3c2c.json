@@ -1,0 +1,27 @@
+{
+  "url": "https://developer.adobe.com/llms.txt",
+  "final_url": "https://developer.adobe.com/llms.txt",
+  "http_status": 404,
+  "content_type": "",
+  "headers": {
+    "connection": "keep-alive",
+    "content-length": "2586",
+    "server": "Varnish",
+    "retry-after": "0",
+    "accept-ranges": "bytes",
+    "date": "Thu, 26 Nov 2026 13:28:39 GMT",
+    "via": "1.1 varnish",
+    "x-served-by": "cache-bom-vanm7210023-BOM",
+    "x-cache": "MISS",
+    "x-cache-hits": "0",
+    "x-timer": "S1795699718.347476,VS0,VE773",
+    "strict-transport-security": "max-age=31557600"
+  },
+  "fetched_at": "2026-11-26T13:28:38+00:00",
+  "content_hash": "85534b6293ddbac55f5d2b0f70b466fe963e500e5e72fc9f1d4f56446eccc175",
+  "raw_len": 2586,
+  "text_len": 56,
+  "text": "Page not found Error 404: Page not found \nGo to homepage",
+  "error": "http_404",
+  "robots_allowed": true
+}

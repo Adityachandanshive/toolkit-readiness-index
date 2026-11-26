@@ -1,0 +1,31 @@
+{
+  "url": "https://consensus.app/.well-known/openid-configuration",
+  "final_url": "https://consensus.app/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:40 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "referrer-policy": "origin-when-cross-origin",
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "set-cookie": "__consensus_country=in; Path=/; Max-Age=86400; SameSite=Lax; Secure",
+    "x-powered-by": "Next.js",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "vary": "Accept-Encoding",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cgHnSUkIl0mta%2BhK%2BzhuqCxk5qhknyWj%2BCI9XBo7GH6xSeueWwdJd0po8pkrYzla9%2FEC4cdIRo4r6bdB4PE0%2BFRJHahyFGuH0q1gzpnepI89MOKuUTBqFfa%2BtfwkNA4%3D\"}]}",
+    "via": "1.1 google",
+    "cf-cache-status": "DYNAMIC",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093b5d3b4099af-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:40+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

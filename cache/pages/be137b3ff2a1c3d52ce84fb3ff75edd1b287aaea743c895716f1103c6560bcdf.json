@@ -1,0 +1,24 @@
+{
+  "url": "https://sendgrid.com/.well-known/openid-configuration",
+  "final_url": "https://sendgrid.com/.well-known/openid-configuration",
+  "http_status": 403,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:13 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "etag": "W/\"6a7f54f7-1783\"",
+    "referrer-policy": "origin-when-cross-origin",
+    "strict-transport-security": "max-age=31536000",
+    "content-encoding": "gzip"
+  },
+  "fetched_at": "2026-11-26T13:27:13+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,87 @@
+{
+  "app_id": 3,
+  "app": "Pipedrive",
+  "probed_at": "2026-11-26T13:26:57+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developers.pipedrive.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.pipedrive.com/swagger.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.pipedrive.com/v3/api-docs",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://pipedrive.readme.io/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://pipedrive.readme.io/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://pipedrive.readme.io/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developers.pipedrive.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developers.pipedrive.com/.well-known/openid-configuration",
+      "http_status": 200,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://pipedrive.readme.io/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://pipedrive.readme.io/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.pipedrive.com/v1/deals",
+    "final_url": "https://api.pipedrive.com/v1/deals",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:26:56+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "WillDent/pipedrive-mcp-server",
+      "html_url": "https://github.com/WillDent/pipedrive-mcp-server",
+      "stars": 61,
+      "description": "Secure, self-hosted MCP server for Pipedrive CRM with v2 read tools, optional preview-first writes, stdio/HTTP transports, and Docker suppor"
+    },
+    {
+      "full_name": "nubiia-dev/mcp-pipedrive",
+      "html_url": "https://github.com/nubiia-dev/mcp-pipedrive",
+      "stars": 12,
+      "description": "Pipedrive CRM MCP server for AI assistants like Claude — 300+ tools covering the full Pipedrive API. Built by Nubiia."
+    },
+    {
+      "full_name": "ckalima/pipedrive-mcp-server",
+      "html_url": "https://github.com/ckalima/pipedrive-mcp-server",
+      "stars": 10,
+      "description": "MCP server for Pipedrive CRM. 155 contract-tested tools, v2-first API, gated destructive ops. Works with Claude Desktop, Claude Code, and an"
+    }
+  ]
+}

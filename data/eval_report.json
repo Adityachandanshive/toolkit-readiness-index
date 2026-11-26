@@ -1,0 +1,2597 @@
+{
+  "total_apps": 100,
+  "self_consistency_pass1_vs_pass2": {
+    "denominator": 100,
+    "per_field": {
+      "auth_methods": {
+        "matches": 52,
+        "denominator": 100,
+        "rate": 0.52
+      },
+      "self_serve": {
+        "matches": 86,
+        "denominator": 100,
+        "rate": 0.86
+      },
+      "api_surface_type": {
+        "matches": 85,
+        "denominator": 100,
+        "rate": 0.85
+      },
+      "buildability": {
+        "matches": 78,
+        "denominator": 100,
+        "rate": 0.78
+      }
+    },
+    "apps_changed_count": 85,
+    "changed_apps": [
+      {
+        "id": 1,
+        "app": "Salesforce",
+        "changes": {
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "trial"
+          }
+        },
+        "pass2_notes": "Updated self_serve from 'unknown' to 'trial' based on pricing page free trial offers and Developer Edition. Kept auth_methods=[] and api_type/api_breadth/buildability='unknown' because no HTTP 200 excerpt documents auth or API specs (though Stage 3 unauth probe to /services/oauth2/token returned 400 JSON).; Pass 1 set self_serve='unknown', but https://www.salesforce.com/pricing/ (HTTP 200) explicitly advertises free trial offers and Developer Edition."
+      },
+      {
+        "id": 3,
+        "app": "Pipedrive",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Pipedrive MCP (listed in product features)",
+            "pass2": "official: Pipedrive MCP (community: WillDent/pipedrive-mcp-server)"
+          }
+        },
+        "pass2_notes": "Core verdict confirmed; standardized existing_mcp prefix to 'official: Pipedrive MCP' and noted WillDent/pipedrive-mcp-server. Stage 3 probe to /v1/deals returned 401 JSON. Note readme.io TOC also references an App approval process for public marketplace apps.; Pass 1 omitted the required 'official:' prefix on existing_mcp and missed Stage 3 community GitHub MCP repos (e.g., WillDent/pipedrive-mcp-server)."
+      },
+      {
+        "id": 4,
+        "app": "Attio",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2",
+              "api_key"
+            ],
+            "pass2": [
+              "oauth2",
+              "api_key",
+              "basic",
+              "bearer_token"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Attio MCP (listed in docs and pricing)",
+            "pass2": "official: Attio MCP (community: kesslerio/attio-mcp-server)"
+          }
+        },
+        "pass2_notes": "Added 'basic' and 'bearer_token' to auth_methods based on authentication guide excerpt, and prefixed existing_mcp with 'official:'. Stage 3 probe to /v2/objects returned 401 JSON.; Pass 1 missed HTTP Basic authentication and Bearer header usage documented in https://docs.attio.com/rest-api/guides/authentication.; Pass 1 omitted the required 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 5,
+        "app": "Twenty",
+        "changes": {
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official: Twenty native MCP server (community: mhenry3164/twenty-crm-mcp-server)"
+          }
+        },
+        "pass2_notes": "Corrected two Pass 1 omissions: populated official native MCP server from twenty.com/pricing (plus Stage 3 community repo mhenry3164/twenty-crm-mcp-server) and documented explicit rate limits from docs and pricing. Note self-hosting open-source core is free while Cloud uses a 30-day free trial.; Pass 1 set existing_mcp=null, missing the native official MCP server explicitly listed on https://twenty.com/pricing.; Pass 1 claimed explicit rate limits were not stated, but docs.twenty.com states 100 req/min and 60 records/batch, and twenty.com/pricing states 50 or 100 API calls/min by plan."
+      },
+      {
+        "id": 6,
+        "app": "Podio",
+        "changes": {
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "community: Vuxified/podio-mcp-server"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 core verdict and populated existing_mcp from Stage 3 GitHub MCP hits. Stage 3 probe to https://api.podio.com/ returned HTTP 200 JSON. Pricing page remains gated behind login.; Pass 1 left existing_mcp=null, whereas Stage 3 found community GitHub MCP repos (Vuxified/podio-mcp-server, phases/mcp-server-for-podio)."
+      },
+      {
+        "id": 7,
+        "app": "Zoho CRM",
+        "changes": {
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "community: Officehub-Tech-LLC/MCP-Server"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 core verdict; populated existing_mcp from Stage 3 GitHub search. V6 docs list Notification APIs for change notifications; pricing page confirms Sandbox exists (restricted to fully licensed users). Note pricing excerpt does not confirm whether API access is enabled on the 3-user Free tier vs trial/paid tiers.; Pass 1 left existing_mcp=null, whereas Stage 3 found community GitHub MCP repos (e.g., Officehub-Tech-LLC/MCP-Server)."
+      },
+      {
+        "id": 8,
+        "app": "Close",
+        "changes": {
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://developer.close.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "Close MCP Server (listed in developer portal and pricing)",
+            "pass2": "official: Close MCP Server"
+          }
+        },
+        "pass2_notes": "Populated openapi_spec_url and .well-known OAuth discovery confirmed from Stage 3 probes; prefixed existing_mcp with 'official:'. Ignored Stage 3 GitHub MCP hits as false positives unrelated to Close CRM. Noted Solo tier excludes High-volume API access.; Pass 1 left openapi_spec_url=null, whereas Stage 3 found https://developer.close.com/openapi.json.; Pass 1 omitted the required 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 9,
+        "app": "Copper",
+        "changes": {
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "community:https://github.com/claynicholson/copper-kicad-mcp"
+          }
+        },
+        "pass2_notes": "Upgraded api_type from 'unknown' to 'rest' based on Postman Resources / Requests / Responses / Webhooks in docs nav plus Stage 3 HTTP 401 application/json probe on /developer_api/v1/account. Kept needs_human=true because auth details and plan-level API gating are missing. Ignored Stage 3 GitHub hits (KiCad PCB tools, unrelated to Copper CRM).; Pass 1 set api_type='unknown', whereas developer.copper.com lists Postman Resources, Requests/Responses, Webhooks, and Stage 3 probe to https://api.copper.com/developer_api/v1/account returned HTTP 401 application/json.; Probe found GitHub MCP repo claynicholson/copper-kicad-mcp (123 stars)"
+      },
+      {
+        "id": 10,
+        "app": "DealCloud",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "DealCloud MCP (listed in API docs)",
+            "pass2": "official: DealCloud MCP (community: jstewartrr/infra-20251230-mcp-dealcloud)"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 core verdict; prefixed existing_mcp with 'official:' and noted Stage 3 community repo. Stage 3 probe to https://api.dealcloud.com/ failed DNS resolution (getaddrinfo failed), likely indicating tenant-specific URLs or enterprise access.; Pass 1 omitted the required 'official:' prefix on existing_mcp and missed Stage 3 community repo jstewartrr/infra-20251230-mcp-dealcloud."
+      },
+      {
+        "id": 11,
+        "app": "Zendesk",
+        "changes": {
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "community:https://github.com/reminia/zendesk-mcp-server"
+          }
+        },
+        "pass2_notes": "Verified OAuth2 and broad REST APIs plus ZIS Inbound Webhooks / Webhooks section in developer docs, Try for free + Sandbox environment + 2500 req/min add-on on pricing page, and community MCP repos in Stage 3 (top: reminia/zendesk-mcp-server, 126 stars).; Pass 1 claimed sandbox availability and rate limits were not specified in fetched snippets, but pricing page explicitly lists Sandbox environment and Additional API volume (2500 requests per minute, 10+ agents required).; Pass 1 set existing_mcp to null, but Stage 3 GitHub probes found community MCP servers including reminia/zendesk-mcp-server (126 stars)."
+      },
+      {
+        "id": 12,
+        "app": "Intercom",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2",
+              "bearer_token"
+            ],
+            "pass2": [
+              "oauth2",
+              "bearer_token",
+              "basic"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Model Context Protocol (MCP) listed in official developer docs",
+            "pass2": "official:https://github.com/intercom/intercom-mcp-server"
+          }
+        },
+        "pass2_notes": "Core Pass 1 verdict confirmed; prefixed official MCP with 'official:' using Stage 3 repo intercom/intercom-mcp-server and dev docs sidebar; confirmed webhooks and free development workspace.; Pass 1 stated dev workspaces are US-region only, which is not present in the truncated excerpts provided.; Probe WWW-Authenticate header indicates Basic auth"
+      },
+      {
+        "id": 13,
+        "app": "Freshdesk",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key",
+              "basic",
+              "oauth2"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Freshdesk MCP and MCP actions mentioned on product and pricing pages",
+            "pass2": "official:Freshdesk MCP"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 empty auth_methods and needs_human=true: targeted API excerpt clearly shows OAuth 2.0 scopes and Base64 APIkey:X Basic auth. Sandbox is listed under Enterprise (included in 14-day trial). Webhooks remain unverified in excerpts.; Pass 1 left auth_methods empty and set needs_human=true claiming auth method was missing, whereas developers.freshdesk.com/api/ explicitly documents OAuth 2.0 scopes and Base64-encoded APIkey:X Authorization header.; Pass 1 lacked 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 14,
+        "app": "Front",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2",
+              "other"
+            ],
+            "pass2": [
+              "oauth2",
+              "bearer_token",
+              "api_key"
+            ]
+          }
+        },
+        "pass2_notes": "Replaced 'other' auth with bearer_token and api_key per dev.frontapp.com/docs/oauth; confirmed webhooks support and 14-day no-card trial; cleared unverified existing_mcp claim not present in excerpts or Stage 3 probes.; Pass 1 used 'other' in auth_methods, whereas OAuth docs explicitly specify Bearer authentication for API requests and list API tokens.; Pass 1 claimed 'MCP Server and Admin MCP Server listed in Front Guides' and 'End users authorizing OAuth apps must be Front admins', neither of which appears in the provided excerpts or Stage 3 probes."
+      },
+      {
+        "id": 15,
+        "app": "Pylon",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Pylon MCP listed in developer docs and pricing",
+            "pass2": "official:Pylon MCP"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 contact_sales and needs_outreach via pricing FAQ ('Your sales representative will work with you on setting up the demo organization'); confirmed Webhooks and Enterprise Sandbox Environment on pricing page, and prefixed official Pylon MCP.; Pass 1 lacked 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 16,
+        "app": "LiveAgent",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key"
+            ],
+            "pass2": [
+              "api_key",
+              "oauth2"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:LiveAgent MCP server"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 api_key, trial, rest, and unknown breadth/webhooks; added official:LiveAgent MCP server and rate limit note found on liveagent.com/pricing/.; Pass 1 set existing_mcp to null, but liveagent.com/pricing/ explicitly references 'the MCP server'.; Stage 3 returned https://support.liveagent.com/.well-known/oauth-authorization-server, though LiveAgent API excerpts show only apikey query/parameter auth.; Probe discovered OAuth/OIDC metadata at https://support.liveagent.com/.well-known/oauth-authorization-server"
+      },
+      {
+        "id": 17,
+        "app": "Plain",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key",
+              "bearer_token"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:Plain MCP"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 gaps: Stage 3 unauth_api_probe to core-api.uk.plain.com/graphql/v1 returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://core-api.uk.plain.com/.well-known/oauth-protected-resource\"; docs.plain.com confirms API key and webhooks; pricing lists API, Webhooks, Events, and MCP under Developer platform.; Pass 1 left auth_methods empty, existing_mcp null, and needs_human=true because /docs/api-reference/introduction returned 404; Stage 3 probe, docs.plain.com, pricing, and llms.txt confirm API key + Bearer auth, Webhooks, and MCP."
+      },
+      {
+        "id": 18,
+        "app": "Help Scout",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "api_key",
+              "basic"
+            ]
+          },
+          "self_serve": {
+            "pass1": "free_self_serve",
+            "pass2": "trial"
+          }
+        },
+        "pass2_notes": "Downgraded self_serve from free_self_serve to trial per pricing page; resolved all Pass 1 unknowns via developer.helpscout.com/llms.txt, authentication doc, and Stage 3 Bearer 401 probe.; Pass 1 marked self_serve as free_self_serve, whereas pricing page shows only a 15-day free trial (Standard/Plus) and paid plans starting at $25/user/mo (Pro requires talking to sales).; Pass 1 left auth_methods empty and needs_human=true due to truncated HTML, whereas targeted docs and llms.txt explicitly document OAuth 2.0, API key via Basic Auth, webhooks, and rate limits."
+      },
+      {
+        "id": 19,
+        "app": "Gorgias",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2"
+            ]
+          }
+        },
+        "pass2_notes": "Resolved Pass 1 missing auth_methods, sandbox, and rate limits via developers.gorgias.com/llms.txt and gorgias.com/pricing; webhook support remains unverified in excerpts.; Pass 1 left auth_methods empty and needs_human=true claiming auth and rate limits were unknown, whereas llms.txt documents OAuth2 Scopes + Developer Sandbox Account and pricing specifies 2 req/s (4 req/s Enterprise)."
+      },
+      {
+        "id": 20,
+        "app": "Gladly",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key"
+            ],
+            "pass2": [
+              "api_key",
+              "basic"
+            ]
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://developer.gladly.com/rest/openapi/openapi.yaml"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 contact_sales and needs_outreach, while filling all technical fields missed by Pass 1 from developer.gladly.com/rest/ and llms.txt (OpenAPI YAML spec, HTTP Basic auth with agent email + API token, webhooks, QA sandbox, and rate limits).; Pass 1 had openapi_spec_url=null, omitted basic auth, and claimed token header format and rate limits were unverified, whereas developer.gladly.com/rest/ and llms.txt document the OpenAPI 3.0.1 YAML spec, HTTP Basic Auth (agent email + API token), 35+ webhook events, sandbox URL, and exact rate limits."
+      },
+      {
+        "id": 21,
+        "app": "Slack",
+        "changes": {
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:mentioned_in_official_mcp_registry"
+          }
+        },
+        "pass2_notes": "Stage 3 .well-known/openid-configuration hit and official MCP registry flag plus slack.com/pricing Free forever tier resolve Pass 1 gaps; Events API and incoming-webhook scope confirm webhook support.; Pass 1 marked self_serve='unknown' and needs_human=true due to truncated pricing text, but https://slack.com/pricing confirms a Free forever tier and https://api.slack.com/llms.txt confirms free usage.; Pass 1 had existing_mcp=null, whereas Stage 3 probe confirms mentioned_in_official_mcp_registry=true and oauth-v2 docs note MCP authorization flow support."
+      },
+      {
+        "id": 22,
+        "app": "Twilio",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key",
+              "oauth2"
+            ],
+            "pass2": [
+              "api_key",
+              "basic",
+              "oauth2"
+            ]
+          }
+        },
+        "pass2_notes": "Stage 3 unauth probe returned HTTP 401 with WWW-Authenticate: Basic realm=\"Twilio API\", confirming Basic auth in addition to API keys and OAuth2; Test Credentials link appears in IAM nav.; Pass 1 omitted 'basic' from auth_methods, whereas Stage 3 probe returned WWW-Authenticate: Basic realm=\"Twilio API\" and docs document Basic auth alongside OAuth 2.0 and API keys."
+      },
+      {
+        "id": 25,
+        "app": "Pumble",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key"
+            ]
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          },
+          "existing_mcp": {
+            "pass1": "Homepage lists 'MCP Server' under Packed with Useful Features.",
+            "pass2": "official:https://mcp.pumble.com/mcp"
+          }
+        },
+        "pass2_notes": "pumble.com/llms.txt resolves Pass 1's missing auth, rate limit, webhook, and MCP URL details; scope is limited to sending messages/replies/reactions and creating channels.; Pass 1 set auth_methods=[], api_breadth='unknown', buildability='unknown', and unprefixed existing_mcp, missing pumble.com/llms.txt which documents the API add-on, API keys, 1,000 req/min rate limit, webhooks, and official MCP URL."
+      },
+      {
+        "id": 26,
+        "app": "Discord",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2",
+              "basic"
+            ],
+            "pass2": [
+              "oauth2",
+              "bearer_token"
+            ]
+          },
+          "buildability": {
+            "pass1": "ready_now",
+            "pass2": "ready_with_caveats"
+          }
+        },
+        "pass2_notes": "Stage 3 confirmed .well-known OAuth/OIDC discovery and JSON 401 on /api/v10/users/@me; downgraded buildability to ready_with_caveats and replaced unsupported 'basic' with 'bearer_token'.; Pass 1 set buildability='ready_now' despite self_serve='unknown' and needs_human=true, and included 'basic' auth which is not evidenced in fetched excerpts or probes.; OAuth2 excerpt notes that certain scopes are only available to approved partners via a Discord account representative."
+      },
+      {
+        "id": 28,
+        "app": "WhatsApp Business",
+        "changes": {
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          }
+        },
+        "pass2_notes": "Docs explicitly note 'OAuth (not 2.0) access tokens', test webhook setup, Calling sandbox account, and link github.com/meta/openapi (repo landing page, not raw OpenAPI JSON); developers.facebook.com/llms.txt also lists general Meta MCP docs.; Pass 1 marked api_type='unknown', whereas targeted excerpts show JSON HTTP POST endpoints on graph.facebook.com and link the WhatsApp API OpenAPI Specification."
+      },
+      {
+        "id": 30,
+        "app": "Vonage",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key",
+              "basic",
+              "bearer_token"
+            ],
+            "pass2": [
+              "api_key",
+              "basic",
+              "bearer_token",
+              "oauth2"
+            ]
+          }
+        },
+        "pass2_notes": "developer.vonage.com/llms.txt adds OAuth 2.0/CIBA for Network APIs, signed webhook verification for Messages/Voice APIs, and 10DLC/TFN registration requirements; authentication doc notes Basic auth does not support webhooks on Messages/Verify.; Pass 1 missed 'oauth2' documented in developer.vonage.com/llms.txt for Network APIs and missed US 10DLC/TFN carrier registration and Basic auth webhook limitations."
+      },
+      {
+        "id": 31,
+        "app": "Google Ads",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Google Ads MCP server",
+            "pass2": "official:Google Ads MCP server"
+          }
+        },
+        "pass2_notes": "Confirmed OAuth 2.0, official Google Ads MCP server in Developer toolkit navigation, and Lead form Webhook support. Self-serve vs developer token approval, API protocol, and sandbox remain unknown from excerpts.; Pass 1 did not identify webhook support ('Lead form Webhook') shown on developers.google.com/google-ads and did not prefix existing_mcp with 'official:'."
+      },
+      {
+        "id": 32,
+        "app": "Meta Ads",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2"
+            ]
+          }
+        },
+        "pass2_notes": "Corrected auth_methods from [] to ['oauth2'] using the OAuth dialog flow and System User token docs, and confirmed Ads Webhooks support. Confirmed admin_approval via App Review for Full Access.; Pass 1 reported auth_methods=[] even though the authorization doc explicitly provides the OAuth dialog flow (/v27.0/dialog/oauth) and System User access tokens; Pass 1 also missed Ads Webhooks in the navigation."
+      },
+      {
+        "id": 34,
+        "app": "GoHighLevel",
+        "changes": {
+          "buildability": {
+            "pass1": "ready_now",
+            "pass2": "ready_with_caveats"
+          }
+        },
+        "pass2_notes": "Confirmed REST API, OAuth 2.0 + Bearer Private Integration Token, 50+ webhooks, and 14-day free trial on paid plans ($97/mo Starter, $297/mo Unlimited). Downgraded buildability from ready_now to ready_with_caveats due to lack of free tier after 14 days.; Pass 1 rated buildability as 'ready_now' despite noting that a paid plan ($97-$297/mo) is required after the 14-day free trial; downgraded to 'ready_with_caveats'."
+      },
+      {
+        "id": 35,
+        "app": "Mailchimp",
+        "changes": {
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:Mailchimp MCP server"
+          }
+        },
+        "pass2_notes": "Resolved Pass 1 pricing gap: mailchimp.com/pricing confirms a Free plan (250 contacts, max 500 sends/mo or 250/day). Stage 3 OAuth2 metadata probe returned HTTP 200, and developer docs list MCP server under 'Build with AI tools'.; Pass 1 marked self_serve='unknown', buildability='ready_with_caveats', and needs_human=true because pricing failed to parse; targeted pricing excerpt proves a Free plan exists, and docs/llms/probes confirm REST, API key, OAuth 2.0, webhooks, and an official MCP server."
+      },
+      {
+        "id": 36,
+        "app": "Klaviyo",
+        "changes": {
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://developers.klaviyo.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "https://mcp.klaviyo.com/mcp",
+            "pass2": "official:https://mcp.klaviyo.com/mcp"
+          }
+        },
+        "pass2_notes": "Populated openapi_spec_url from Stage 3 probe (https://developers.klaviyo.com/openapi.json), prefixed existing_mcp with 'official:', and verified sandbox test account availability. Stage 3 401 probe also confirms Bearer and Klaviyo-API-Key WWW-Authenticate schemes.; Pass 1 had openapi_spec_url=null even though Stage 3 probe discovered https://developers.klaviyo.com/openapi.json; existing_mcp also lacked the 'official:' prefix."
+      },
+      {
+        "id": 38,
+        "app": "Pinterest",
+        "changes": {
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://raw.githubusercontent.com/pinterest/api-description/main/v5/openapi.yaml"
+          },
+          "existing_mcp": {
+            "pass1": "Pinterest MCP (announced/on the way)",
+            "pass2": "official:Pinterest MCP (announced/on the way)"
+          }
+        },
+        "pass2_notes": "Resolved api_type='rest', openapi_spec_url from developers.pinterest.com/llms.txt, and sandbox_available='yes'. Official Pinterest MCP is announced ('on the way') on the portal.; Pass 1 marked api_type='unknown', openapi_spec_url=null, and needs_human=true; targeted docs and /llms.txt prove REST API v5, a public OpenAPI YAML spec URL, and a Sandbox environment."
+      },
+      {
+        "id": 40,
+        "app": "SendGrid",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key"
+            ]
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          }
+        },
+        "pass2_notes": "Corrected auth_methods from [] to ['api_key'] and webhooks_supported to 'yes' from the v3 API reference; upgraded buildability from 'unknown' to 'ready_with_caveats' with free trial confirmed on pricing page. Stage 3 probe to /v3/user/profile returned 401 JSON.; Pass 1 reported auth_methods=[] and buildability='unknown', missing explicit API Keys and Event Webhooks endpoints in the SendGrid v3 API reference."
+      },
+      {
+        "id": 41,
+        "app": "Shopify",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Shopify MCP (listed in Dev tools on shopify.dev/docs/api)",
+            "pass2": "official: Shopify MCP (listed in Dev tools on shopify.dev/docs/api); Web MCP Tools"
+          }
+        },
+        "pass2_notes": "Pass 1 verified against HTTP 200 docs and pricing page; added official: prefix to existing_mcp and confirmed webhooks_supported=yes from shopify.dev/docs/api."
+      },
+      {
+        "id": 42,
+        "app": "WooCommerce",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key"
+            ],
+            "pass2": [
+              "api_key",
+              "basic",
+              "other"
+            ]
+          },
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 self_serve='unknown' using /llms.txt and core plugin docs; expanded auth_methods to include basic and OAuth 1.0a ('other') and confirmed webhooks_supported='yes'.; Pass 1 set self_serve='unknown' and auth_methods=['api_key'], but HTTP 200 woocommerce.com/llms.txt and woocommerce.com/document/woocommerce-rest-api/ confirm WooCommerce is a free open-source plugin and docs show Basic Auth over HTTPS plus OAuth 1.0a one-legged over HTTP."
+      },
+      {
+        "id": 43,
+        "app": "BigCommerce",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Store Management MCP Beta, Storefront MCP, WebMCP, Docs MCP Server",
+            "pass2": "official: Store Management MCP Beta, Storefront MCP, WebMCP, Docs MCP Server (developer.bigcommerce.com/docs/rest)"
+          }
+        },
+        "pass2_notes": "Pass 1 confirmed; Stage 3 .well-known/oauth-authorization-server hit also corroborates OAuth2, and docs nav confirms Sandboxes and Webhooks."
+      },
+      {
+        "id": 44,
+        "app": "Salesforce Commerce Cloud",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Hosted MCP Servers mentioned on general Salesforce Developer Portal (not Commerce Cloud specific)",
+            "pass2": "official: Hosted MCP Servers mentioned on general Salesforce Developer Portal (developer.salesforce.com), not confirmed Commerce Cloud specific"
+          }
+        },
+        "pass2_notes": "Agree with Pass 1 unknown verdict for Commerce Cloud; confirmed webhooks_supported='yes' from POS developer guide blurb on developer.salesforce.com/docs/commerce."
+      },
+      {
+        "id": 46,
+        "app": "Squarespace",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "MCP (listed in top navigation on developers.squarespace.com/commerce-apis/overview)",
+            "pass2": "official: MCP (listed in navigation on developers.squarespace.com/commerce-apis/overview)"
+          }
+        },
+        "pass2_notes": "Pass 1 confirmed; Stage 3 probe on api.squarespace.com/1.0/commerce/orders returned HTTP 401 JSON, and docs confirm Webhook Subscriptions API is OAuth-only."
+      },
+      {
+        "id": 47,
+        "app": "Ecwid",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Documentation MCP server mentioned on api-docs.ecwid.com/reference/overview",
+            "pass2": "official: Documentation MCP server (mentioned on api-docs.ecwid.com/reference/overview)"
+          }
+        },
+        "pass2_notes": "Agree with Pass 1 unknown buildability; confirmed webhooks_supported='yes' from overview nav ('Webhook automations' / 'Webhooks') and prefixed existing_mcp with 'official:'."
+      },
+      {
+        "id": 48,
+        "app": "Gumroad",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "bearer_token"
+            ]
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official: Gumroad MCP (gumroad.com/mcp, /.well-known/mcp.json)"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 unknown verdicts: gumroad.com/llms.txt proves public REST API and official Gumroad MCP (/.well-known/mcp.json), and Stage 3 found /.well-known/oauth-authorization-server plus 401 WWW-Authenticate Bearer realm='Doorkeeper' on api.gumroad.com/v2/user.; Pass 1 marked auth_methods=[], api_type='unknown', api_breadth='unknown', existing_mcp=null, and buildability='unknown' because gumroad.com/api failed to render, but gumroad.com/llms.txt and Stage 3 OAuth/Bearer probes prove a public REST API, OAuth2 + Bearer auth, and official Gumroad MCP."
+      },
+      {
+        "id": 49,
+        "app": "Amazon Selling Partner",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "other"
+            ],
+            "pass2": [
+              "oauth2",
+              "other"
+            ]
+          }
+        },
+        "pass2_notes": "Corrected Pass 1 auth_methods to include oauth2 (LWA OAuth token exchange proven in llms.txt and docs) and updated sandbox_available to 'yes'.; Pass 1 set auth_methods=['other'] and claimed LWA details were missing, but targeted docs and llms.txt explicitly document OAuth authorization workflows and Login with Amazon (LWA) token exchange plus SP-API Sandbox."
+      },
+      {
+        "id": 50,
+        "app": "fanbasis",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2"
+            ]
+          }
+        },
+        "pass2_notes": "Agree with Pass 1 unknown verdict; cleared unverified existing_mcp ('MCP beta' absent from current excerpts) and discounted Stage 3 .well-known OAuth hits because all paths/subdomains return marketing HTML.; Pass 1 noted 'MCP beta' on the homepage, which does not appear in the current Commas marketing page excerpts; Stage 3 .well-known OAuth hits appear to be catch-all marketing redirects like /llms.txt and api.fanbasis.com/.; Probe discovered OAuth/OIDC metadata at https://docs.fanbasis.com/.well-known/oauth-authorization-server"
+      },
+      {
+        "id": 51,
+        "app": "DataForSEO",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "basic"
+            ]
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "existing_mcp": {
+            "pass1": "DataForSEO MCP",
+            "pass2": "official:DataForSEO MCP"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 blocker: https://docs.dataforseo.com/v3/auth/ explicitly specifies Basic Authentication (Base64 login:password) and Stage 3 probe returned 401 with WWW-Authenticate: Basic realm=\"DataForSEO REST API\". Docs also reference YAML OpenAPI specification and Webhook Resend, though no OpenAPI JSON URL was returned by Stage 3 probes.; Pass 1 marked auth_methods=[] and needs_human=true due to truncated /v3/auth/ text; targeted /v3/auth/ excerpt and Stage 3 WWW-Authenticate header confirm HTTP Basic Auth."
+      },
+      {
+        "id": 52,
+        "app": "SE Ranking",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key",
+              "oauth2"
+            ]
+          },
+          "self_serve": {
+            "pass1": "trial",
+            "pass2": "paid_required"
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          },
+          "existing_mcp": {
+            "pass1": "MCP",
+            "pass2": "official:MCP"
+          }
+        },
+        "pass2_notes": "Targeted /api/ excerpt resolved auth_methods (api_key) and REST JSON protocol (with Postman collection and 401 on api.seranking.com). Stage 3 also hit https://seranking.com/.well-known/oauth-authorization-server. Downgraded self_serve from trial to paid_required based on 'API is included with every SE Ranking subscription' and Enterprise 'Full API & advanced integrations Talk to sales'.; Pass 1 marked auth_methods=[], api_type='unknown', and buildability='unknown'; /api/ excerpt confirms API key auth and JSON responses up to 10 req/s, and Stage 3 found /.well-known/oauth-authorization-server.; Pass 1 marked self_serve='trial', whereas /api/ states API is included with every SE Ranking subscription and Enterprise full API requires talking to sales."
+      },
+      {
+        "id": 53,
+        "app": "Ahrefs",
+        "changes": {
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://docs.ahrefs.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "MCP",
+            "pass2": "official:MCP"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 core verdict and added Stage 3 OpenAPI spec URL (https://docs.ahrefs.com/openapi.json) plus official:MCP prefix. Unauthenticated probe returned 403 as expected.; Pass 1 had openapi_spec_url=null; Stage 3 probe discovered https://docs.ahrefs.com/openapi.json."
+      },
+      {
+        "id": 54,
+        "app": "MrScraper",
+        "changes": {
+          "self_serve": {
+            "pass1": "free_self_serve",
+            "pass2": "trial"
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://docs.mrscraper.com/x402/circle/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "MCP Server",
+            "pass2": "official:MrScraper MCP Server"
+          }
+        },
+        "pass2_notes": "Downgraded self_serve from free_self_serve to trial because mrscraper.com/pricing states 'A card is required to start' for the 7-day / 1,000-token trial. Resolved api_type to rest and populated x402 OpenAPI spec URL and webhook support from /llms.txt and docs overview.; Pass 1 marked self_serve='free_self_serve'; /pricing reveals a 7-day / 1,000-token trial requiring a credit card before charging $99/month.; Pass 1 marked api_type='unknown', openapi_spec_url=null, and needs_human=true; /llms.txt links x402 OpenAPI JSON specs and api.mrscraper.com returns JSON 200."
+      },
+      {
+        "id": 55,
+        "app": "Apify",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "bearer_token",
+              "api_key",
+              "oauth2"
+            ]
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://docs.apify.com/api/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "Apify MCP server",
+            "pass2": "official:Apify MCP server"
+          }
+        },
+        "pass2_notes": "Resolved Pass 1 unknowns: docs.apify.com/api/v2 explicitly documents Bearer Auth, API Key (token query param), OpenAPI JSON/YAML download links, webhooks, and 429 rate limits. Stage 3 also found https://apify.com/openapi.json and https://apify.com/.well-known/oauth-authorization-server. Upgraded buildability to ready_now.; Pass 1 marked auth_methods=[], api_type='unknown', openapi_spec_url=null, buildability='ready_with_caveats', and needs_human=true; targeted /api/v2 docs and Stage 3 probes resolve all of these."
+      },
+      {
+        "id": 56,
+        "app": "Firecrawl",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "MCP",
+            "pass2": "official:MCP"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 verdict. Verified Bearer API key, keyless limited endpoints, OAuth for apps, signed webhooks, free no-card tier (1,000 credits/mo), and official hosted MCP URLs (https://mcp.firecrawl.dev/v2/mcp and mcp-oauth)."
+      },
+      {
+        "id": 57,
+        "app": "Bright Data",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "bearer_token",
+              "api_key",
+              "basic"
+            ],
+            "pass2": [
+              "bearer_token",
+              "api_key",
+              "basic",
+              "oauth2"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Bright Data MCP",
+            "pass2": "official:Bright Data MCP"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 verdict; added oauth2 from Stage 3 hit (https://brightdata.com/.well-known/oauth-authorization-server), webhook support from homepage/API reference, and official: prefix on Bright Data MCP."
+      },
+      {
+        "id": 60,
+        "app": "Clay",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Clay MCP",
+            "pass2": "official:Clay MCP"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1 verdict. Full pricing excerpt verifies 14-day trial (Launch from $167/mo) and webhook signal automation, while docs.clay.com still serves Clay University with no developer API reference or auth documentation and Stage 3 probes found no OpenAPI spec (api.clay.com returned 404)."
+      },
+      {
+        "id": 61,
+        "app": "GitHub",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2",
+              "other"
+            ],
+            "pass2": [
+              "oauth2",
+              "bearer_token",
+              "other"
+            ]
+          },
+          "api_surface_type": {
+            "pass1": "rest",
+            "pass2": "rest_and_graphql"
+          },
+          "existing_mcp": {
+            "pass1": "https://github.com/github/github-mcp-server",
+            "pass2": "official:https://github.com/github/github-mcp-server"
+          }
+        },
+        "pass2_notes": "Upgraded api_type to rest_and_graphql via llms.txt, added bearer_token via auth docs, confirmed webhooks in REST sidebar, and prefixed official MCP.; Pass 1 set api_type='rest', but docs.github.com/llms.txt confirms both REST and GraphQL APIs ('rest_and_graphql').; Pass 1 omitted 'bearer_token' from auth_methods, whereas authenticating-to-the-rest-api documents Authorization: Bearer.; Pass 1 did not prefix existing_mcp with 'official:'."
+      },
+      {
+        "id": 62,
+        "app": "Vercel",
+        "changes": {
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://vercel.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "https://vercel.com/docs/mcp",
+            "pass2": "official:https://mcp.vercel.com"
+          }
+        },
+        "pass2_notes": "Populated openapi_spec_url from Stage 3 probe, prefixed official remote MCP URL, and confirmed webhooks via REST API sidebar and llms.txt.; Pass 1 had openapi_spec_url=null, but Stage 3 found https://vercel.com/openapi.json.; Pass 1 listed https://vercel.com/docs/mcp for existing_mcp without the 'official:' prefix; docs specify https://mcp.vercel.com."
+      },
+      {
+        "id": 63,
+        "app": "Netlify",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "bearer_token"
+            ]
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://www.netlify.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:Netlify MCP Server"
+          }
+        },
+        "pass2_notes": "Resolved Pass 1 unknowns: OAuth2/Bearer auth and rate limits verified on docs.netlify.com/api/get-started/, OpenAPI spec found in Stage 3, webhooks in llms.txt, and official Netlify MCP Server referenced in llms.txt.; Pass 1 had auth_methods=[], openapi_spec_url=null, buildability='ready_with_caveats', and needs_human=true; targeted excerpts and Stage 3 resolve all blockers."
+      },
+      {
+        "id": 64,
+        "app": "Cloudflare",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "bearer_token",
+              "api_key"
+            ],
+            "pass2": [
+              "bearer_token",
+              "api_key",
+              "oauth2"
+            ]
+          },
+          "api_surface_type": {
+            "pass1": "rest",
+            "pass2": "rest_and_graphql"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://developers.cloudflare.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "https://github.com/cloudflare/mcp-server-cloudflare",
+            "pass2": "official:https://github.com/cloudflare/mcp-server-cloudflare"
+          }
+        },
+        "pass2_notes": "Added openapi_spec_url from Stage 3, upgraded api_type to rest_and_graphql (GraphQL API linked in sidebar), added oauth2, and prefixed official MCP repo.; Pass 1 had openapi_spec_url=null, missed GraphQL in api_type, missed oauth2 in auth_methods, and lacked 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 65,
+        "app": "Supabase",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "other"
+            ],
+            "pass2": [
+              "bearer_token",
+              "oauth2"
+            ]
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://supabase.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "https://mcp.supabase.com/mcp",
+            "pass2": "official:https://mcp.supabase.com/mcp"
+          }
+        },
+        "pass2_notes": "Resolved Pass 1 auth ambiguity via Management API docs (Authorization: Bearer PAT and OAuth), added OpenAPI URL from Stage 3, confirmed organization webhooks, and prefixed official MCP.; Pass 1 had auth_methods=['other'], openapi_spec_url=null, buildability='ready_with_caveats', needs_human=true, and unprefixed existing_mcp."
+      },
+      {
+        "id": 66,
+        "app": "Neo4j",
+        "changes": {
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:neo4j-mcp-server"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 all-unknown verdict using HTTP 200 docs at neo4j.com/docs/http-api/current/, llms.txt (Aura Free and neo4j-mcp-server), and pricing page.; Pass 1 marked self_serve, api_type, api_breadth, and buildability 'unknown' and existing_mcp=null due to 404/DNS errors; targeted HTTP 200 docs resolve them."
+      },
+      {
+        "id": 67,
+        "app": "Snowflake",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "bearer_token",
+              "other"
+            ]
+          }
+        },
+        "pass2_notes": "Populated auth_methods from targeted authentication docs while retaining trial self_serve and ready_with_caveats.; Pass 1 had auth_methods=[] due to truncation; targeted authentication docs document key-pair JWT Bearer, OAuth, PAT, and workload identity federation."
+      },
+      {
+        "id": 68,
+        "app": "MongoDB Atlas",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "api_key"
+            ]
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:https://www.mongodb.com/docs/mcp-server/get-started/"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 unknowns using targeted Atlas API docs and llms.txt confirming REST Admin API, OAuth 2.0/API key auth, Free tier, and official MCP server.; Pass 1 marked api_type, api_breadth, and buildability 'unknown', auth_methods=[], and existing_mcp=null due to nav-only excerpts; targeted docs resolve all of them."
+      },
+      {
+        "id": 69,
+        "app": "Datadog",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key",
+              "oauth2"
+            ]
+          },
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "trial"
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          },
+          "existing_mcp": {
+            "pass1": "MCP Server listed in platform navigation",
+            "pass2": "official:Datadog MCP Server"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 unknowns using targeted API docs and llms.txt confirming REST API, API/Application key + OAuth2 auth, Free Trial CTA, webhooks, and official MCP server.; Pass 1 marked self_serve, api_type, api_breadth, and buildability 'unknown' and auth_methods=[] due to nav-only truncation; targeted docs resolve them."
+      },
+      {
+        "id": 70,
+        "app": "Sentry",
+        "changes": {
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "existing_mcp": {
+            "pass1": "https://mcp.sentry.dev/mcp",
+            "pass2": "official:https://mcp.sentry.dev/mcp"
+          }
+        },
+        "pass2_notes": "Resolved Pass 1 self_serve unknown via docs.sentry.io/llms.txt pricing summary (free monthly quotas), upgraded buildability to ready_now, and prefixed official MCP server.; Pass 1 marked self_serve='unknown', buildability='ready_with_caveats', and needs_human=true because pricing wasn't fetched; docs.sentry.io/llms.txt confirms free monthly quotas.; Pass 1 did not prefix existing_mcp with 'official:'."
+      },
+      {
+        "id": 71,
+        "app": "Notion",
+        "changes": {
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://developers.notion.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "https://developers.notion.com/docs/mcp",
+            "pass2": "official:https://developers.notion.com/docs/mcp"
+          }
+        },
+        "pass2_notes": "Stage 3 probe confirmed OpenAPI JSON at https://developers.notion.com/openapi.json and 401 JSON at https://api.notion.com/v1/users/me; docs confirm webhooks (32 events) and official MCP.; Pass 1 set openapi_spec_url to null, whereas Stage 3 probe found https://developers.notion.com/openapi.json.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 72,
+        "app": "Airtable",
+        "changes": {
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "existing_mcp": {
+            "pass1": "https://airtable.com/developers",
+            "pass2": "official:https://airtable.com/developers"
+          }
+        },
+        "pass2_notes": "Stage 3 .well-known/oauth-authorization-server hit and 401 JSON response at https://api.airtable.com/v0/meta/whoami confirm OAuth2 and REST; developer portal documents official Airtable MCP.; Pass 1 marked api_type as 'unknown', whereas Web API pages plus Stage 3 401 JSON probe on https://api.airtable.com/v0/meta/whoami prove REST.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 73,
+        "app": "Linear",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "https://linear.app/docs/mcp",
+            "pass2": "official:https://linear.app/docs/mcp"
+          }
+        },
+        "pass2_notes": "Pass 1 confirmed; updated existing_mcp with 'official:' prefix and confirmed webhooks support from developer navigation and llms.txt.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 74,
+        "app": "Jira",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2",
+              "basic",
+              "api_key"
+            ],
+            "pass2": [
+              "oauth2",
+              "bearer_token"
+            ]
+          }
+        },
+        "pass2_notes": "Updated auth_methods to match excerpt evidence (oauth2, bearer_token) and confirmed webhooks support in REST v3 navigation.; Pass 1 listed basic and api_key in auth_methods without bearer_token, whereas the targeted excerpts only evidence OAuth 2.0 (3LO) and Authorization: Bearer tokens."
+      },
+      {
+        "id": 75,
+        "app": "Asana",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2",
+              "bearer_token"
+            ],
+            "pass2": [
+              "oauth2",
+              "api_key",
+              "bearer_token"
+            ]
+          },
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          },
+          "existing_mcp": {
+            "pass1": "https://developers.asana.com/docs/overview",
+            "pass2": "official:https://developers.asana.com/docs/overview"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 unknown self_serve and sandbox claims using /docs/overview; added official: prefix to existing_mcp and confirmed webhooks.; Pass 1 marked self_serve and sandbox_available as unknown, whereas docs explicitly allow creating a free account or requesting a developer sandbox.; Pass 1 omitted 'official:' prefix on existing_mcp and omitted 'api_key' for Personal Access Token (PAT)."
+      },
+      {
+        "id": 76,
+        "app": "Monday.com",
+        "changes": {
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "existing_mcp": {
+            "pass1": "https://developer.monday.com",
+            "pass2": "official:https://developer.monday.com"
+          }
+        },
+        "pass2_notes": "Upgraded self_serve to free_self_serve and buildability to ready_now based on the full authentication excerpt; also confirmed webhooks and official hosted MCP.; Pass 1 marked self_serve as unknown and downgraded buildability due to truncated authentication body, whereas the targeted excerpt confirms a free developer account for API testing.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 77,
+        "app": "ClickUp",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key",
+              "oauth2"
+            ],
+            "pass2": [
+              "api_key",
+              "oauth2",
+              "bearer_token"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "https://developer.clickup.com/",
+            "pass2": "official:https://developer.clickup.com/"
+          }
+        },
+        "pass2_notes": "Added bearer_token to auth_methods, official: prefix to existing_mcp, confirmed webhooks, and noted Workspace admin and Enterprise-tier endpoint restrictions.; Pass 1 omitted bearer_token from auth_methods and omitted 'official:' prefix on existing_mcp.; Targeted llms.txt shows guest endpoints are gated to Enterprise Plan, and auth docs require Workspace owners or admins to create OAuth apps."
+      },
+      {
+        "id": 78,
+        "app": "Coda",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "bearer_token",
+              "api_key",
+              "oauth2"
+            ]
+          }
+        },
+        "pass2_notes": "Corrected Pass 1 empty auth_methods using API reference excerpt plus Stage 3 .well-known OAuth hit and 401 probe; cleared false-positive existing_mcp.; Pass 1 returned empty auth_methods [], whereas /developers/apis/v1 shows Bearer authorization and API keys, and Stage 3 found https://coda.io/.well-known/oauth-authorization-server.; Pass 1 incorrectly set existing_mcp to the REST API docs URL https://coda.io/developers/apis/v1, which has no MCP mention."
+      },
+      {
+        "id": 79,
+        "app": "Smartsheet",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "api_key"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "https://developers.smartsheet.com/api/smartsheet/introduction",
+            "pass2": "official:https://developers.smartsheet.com/api/smartsheet/introduction"
+          }
+        },
+        "pass2_notes": "Confirmed paid_required from introduction excerpt; populated auth_methods from llms.txt OAuth guide, Tokens nav, and Stage 3 .well-known OAuth hit; confirmed webhooks.; Pass 1 returned empty auth_methods [], whereas Stage 3 found .well-known/oauth-authorization-server and docs/llms.txt list OAuth and Tokens.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+      },
+      {
+        "id": 81,
+        "app": "Stripe",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key",
+              "oauth2"
+            ],
+            "pass2": [
+              "api_key",
+              "oauth2",
+              "basic",
+              "bearer_token"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "https://mcp.stripe.com",
+            "pass2": "official:https://mcp.stripe.com"
+          }
+        },
+        "pass2_notes": "Confirmed REST API, broad resource coverage, webhooks, sandboxes, and official MCP server at https://mcp.stripe.com. Stage 3 probe returned 401 with WWW-Authenticate: Basic realm=\"Stripe\", and docs also show Bearer auth and OAuth for MCP.; Pass 1 listed existing_mcp without 'official:' prefix and omitted 'basic'/'bearer_token' auth transports documented in Stripe API reference and WWW-Authenticate: Basic header."
+      },
+      {
+        "id": 82,
+        "app": "Plaid",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Plaid MCP Server",
+            "pass2": "official:Plaid MCP Server"
+          }
+        },
+        "pass2_notes": "Confirmed self-serve Dashboard signup for client_id/secret, free Sandbox, Pay-as-you-go ($0/mo, no monthly minimum) for core products, webhooks, REST/OpenAPI architecture, and official Plaid MCP Server.; Pass 1 listed existing_mcp as 'Plaid MCP Server' without the 'official:' prefix."
+      },
+      {
+        "id": 83,
+        "app": "Binance",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key"
+            ]
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 all-unknown verdict using HTTP 200 raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md and HTTP 200 probe on api.binance.com/api/v3/ping. Self-serve/KYC, sandbox, and webhooks remain unknown from this single excerpt.; Pass 1 marked all fields unknown due to failing binance-docs.github.io fetches, missing the HTTP 200 official GitHub Spot REST API docs and HTTP 200 /api/v3/ping probe."
+      },
+      {
+        "id": 85,
+        "app": "iPayX",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2"
+            ]
+          }
+        },
+        "pass2_notes": "Updated auth_methods to ['oauth2'] based on Stage 3 wellknown_oauth_hits. Kept buildability='unknown', needs_human=true, and evidence=[] because no HTTP 200 docs exist.; Pass 1 left auth_methods empty, whereas Stage 3 probe detected https://ipayx.ai/.well-known/oauth-authorization-server."
+      },
+      {
+        "id": 86,
+        "app": "QuickBooks",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "bearer_token"
+            ]
+          }
+        },
+        "pass2_notes": "Stage 3 found developer.intuit.com/.well-known/openid-configuration and 401 WWW-Authenticate: Bearer realm=\"Intuit\" on quickbooks.api.intuit.com/v3/company/. Kept self_serve/api_type/api_breadth/buildability unknown since quickbooks.intuit.com/pricing/ covers QuickBooks Online plans rather than developer API onboarding.; Pass 1 missed Stage 3 .well-known/openid-configuration hit, WWW-Authenticate: Bearer realm=\"Intuit\" probe, and HTTP 200 quickbooks.intuit.com/pricing/ page."
+      },
+      {
+        "id": 87,
+        "app": "Xero",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "oauth2"
+            ],
+            "pass2": [
+              "oauth2",
+              "bearer_token"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Xero MCP Server (in Xero's AI Toolkit)",
+            "pass2": "official:Xero MCP Server"
+          }
+        },
+        "pass2_notes": "Confirmed free_self_serve, Webhooks in Documentation nav, and official Xero MCP Server from developer.xero.com; added bearer_token from Stage 3 401 WWW-Authenticate: Bearer probe. API type, breadth, and sandbox remain unknown.; Pass 1 marked webhooks unconfirmed, missed bearer_token from Stage 3 WWW-Authenticate: Bearer header, and lacked 'official:' prefix on Xero MCP Server."
+      },
+      {
+        "id": 88,
+        "app": "Brex",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "bearer_token"
+            ],
+            "pass2": [
+              "bearer_token",
+              "oauth2"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Brex MCP (listed in docs sidebar)",
+            "pass2": "official:Brex MCP"
+          }
+        },
+        "pass2_notes": "Confirmed REST/OpenAPI, broad endpoints (Accounting, Budgets, Expenses, Payments, Team, Transactions, Travel, Webhooks), production-only server (no sandbox), and official Brex MCP. Added oauth2 based on Stage 3 .well-known/oauth-authorization-server hit.; Pass 1 omitted 'oauth2' (evidenced by Stage 3 .well-known/oauth-authorization-server and Partner authentication sidebar) and lacked 'official:' prefix on Brex MCP."
+      },
+      {
+        "id": 89,
+        "app": "Ramp",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2",
+              "basic"
+            ]
+          },
+          "api_surface_type": {
+            "pass1": "unknown",
+            "pass2": "rest"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "ready_with_caveats"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://docs.ramp.com/openapi/developer-api.json"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official:Ramp MCP"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1 all-unknown verdict using HTTP 200 docs.ramp.com/llms.txt, which documents OAuth 2.0 (/developer/v1/token with HTTP Basic Auth), Webhooks, Banking, Reimbursements, Custom Records, full Ramp data model, Ramp MCP, CLI, and /openapi/developer-api.json.; Pass 1 marked all fields unknown because it only inspected JS HTML shells and missed the HTTP 200 /llms.txt index fetched in Stage 3."
+      },
+      {
+        "id": 92,
+        "app": "Otter AI",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "oauth2"
+            ]
+          },
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "contact_sales"
+          },
+          "buildability": {
+            "pass1": "unknown",
+            "pass2": "needs_outreach"
+          },
+          "existing_mcp": {
+            "pass1": "Otter MCP server (listed under Basic Free plan on otter.ai/pricing)",
+            "pass2": "official: Otter MCP server (https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server)"
+          }
+        },
+        "pass2_notes": "Refuted Pass 1's 'unknown' self_serve/buildability: otter.ai/pricing explicitly puts 'Otter API & Webhooks' in Enterprise and otter.ai/llms.txt states 'Enterprise contact sales.' Stage 3 also found .well-known/oauth-authorization-server and openid-configuration on otter.ai/help.otter.ai, supporting oauth2, and Otter MCP server is listed under Basic Free.; Pass 1 marked self_serve and buildability 'unknown', whereas otter.ai/pricing gates 'Otter API & Webhooks' to Enterprise and otter.ai/llms.txt states 'Enterprise contact sales.'; Otter MCP server is included on the Basic Free plan while Otter API & Webhooks is Enterprise-only."
+      },
+      {
+        "id": 93,
+        "app": "Fathom",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Fathom MCP (documented in MCP section on developers.fathom.ai and pricing page)",
+            "pass2": "official: Fathom MCP (documented at developers.fathom.ai)"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1: Stage 3 .well-known/oauth-authorization-server and openid-configuration hits on fathom.video corroborate 'Building with OAuth' on developers.fathom.ai, alongside Webhooks, SDK Docs, MCP, and Free plan on fathom.video/pricing (api_key inferred from truncated 'Quickstart Guide Generate...' text)."
+      },
+      {
+        "id": 94,
+        "app": "Consensus",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key"
+            ],
+            "pass2": [
+              "api_key",
+              "oauth2"
+            ]
+          },
+          "self_serve": {
+            "pass1": "unknown",
+            "pass2": "free_self_serve"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://docs.consensus.app/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": null,
+            "pass2": "official: Consensus MCP server (https://mcp.consensus.app/mcp)"
+          }
+        },
+        "pass2_notes": "Corrected Pass 1 using consensus.app/llms.txt, consensus.app/home/api/, and Stage 3 .well-known/oauth-authorization-server hit: added oauth2, official MCP (https://mcp.consensus.app/mcp), free_self_serve access tiers, and openapi_spec_url (https://docs.consensus.app/openapi.json).; Pass 1 missed OAuth2, free self-serve tiers, official MCP server, and OpenAPI spec URL documented in consensus.app/llms.txt and /home/api/."
+      },
+      {
+        "id": 95,
+        "app": "Reducto",
+        "changes": {
+          "auth_methods": {
+            "pass1": [],
+            "pass2": [
+              "api_key",
+              "bearer_token",
+              "oauth2"
+            ]
+          },
+          "buildability": {
+            "pass1": "ready_with_caveats",
+            "pass2": "ready_now"
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://docs.reducto.ai/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "Reducto MCP server (listed under Developer tools on docs.reducto.ai/overview)",
+            "pass2": "official: Reducto MCP server (https://docs.reducto.ai/mcp-server/index.md)"
+          }
+        },
+        "pass2_notes": "Upgraded Pass 1 from ready_with_caveats to ready_now (needs_human=false): docs.reducto.ai/api-reference/parse shows Authorization: Bearer $REDUCTO_API_KEY and webhooks, and Stage 3 hit https://docs.reducto.ai/openapi.json.; Pass 1 marked auth_methods empty, openapi_spec_url null, buildability ready_with_caveats, and needs_human true, which are resolved by docs.reducto.ai/api-reference/parse and Stage 3 openapi.json hit.; Probe discovered OAuth/OIDC metadata at https://docs.reducto.ai/.well-known/openid-configuration"
+      },
+      {
+        "id": 96,
+        "app": "Devin",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key",
+              "other"
+            ],
+            "pass2": [
+              "api_key",
+              "bearer_token"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Devin MCP and DeepWiki MCP (listed in docs.devin.ai navigation)",
+            "pass2": "official: Devin MCP and DeepWiki MCP (listed in docs.devin.ai navigation)"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1's core assessment: docs.devin.ai/api-reference/overview confirms Bearer API key auth and Teams/Enterprise quickstarts, while no pricing page was fetched. Note docs.devin.ai/work-with-devin/mcp covers Devin connecting to external MCPs, and llms.txt mentions webhooks under enterprise/integrations.; Pass 1 listed auth_methods as ['api_key', 'other']; docs show Authorization: Bearer $DEVIN_API_KEY and Personal Access Tokens."
+      },
+      {
+        "id": 97,
+        "app": "higgsfield",
+        "changes": {
+          "existing_mcp": {
+            "pass1": "Higgsfield MCP (mentioned on higgsfield.ai and higgsfield.ai/cli)",
+            "pass2": "official: Higgsfield MCP (documented at higgsfield.ai/cli)"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1: docs.higgsfield.ai confirms 'Authorization: Key ${HF_API_KEY_ID}:${HF_API_KEY_SECRET}' and webhook callbacks; higgsfield.ai/cli confirms MCP authenticates via Higgsfield account and uses platform credits, but pricing page was not fetched."
+      },
+      {
+        "id": 98,
+        "app": "Mermaid CLI",
+        "changes": {
+          "buildability": {
+            "pass1": "ready_now",
+            "pass2": "ready_with_caveats"
+          }
+        },
+        "pass2_notes": "Confirmed Pass 1: GitHub repo and README confirm local MIT-licensed CLI tool; docs.github.com and github.com/llms.txt in excerpts are generic GitHub docs unrelated to mermaid-cli."
+      },
+      {
+        "id": 99,
+        "app": "YouTube Transcript",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "api_key",
+              "bearer_token"
+            ],
+            "pass2": [
+              "api_key",
+              "bearer_token",
+              "oauth2"
+            ]
+          },
+          "openapi_spec_url": {
+            "pass1": null,
+            "pass2": "https://transcriptapi.com/openapi.json"
+          },
+          "existing_mcp": {
+            "pass1": "YouTube MCP (TranscriptAPI MCP integration)",
+            "pass2": "official: TranscriptAPI MCP server (https://transcriptapi.com/mcp)"
+          }
+        },
+        "pass2_notes": "Updated Pass 1: Stage 3 found https://transcriptapi.com/openapi.json, .well-known/oauth-authorization-server, and HTTP 401 WWW-Authenticate: Bearer; docs confirm OAuth for some MCP clients and /pricing shows $5/mo and $4.50/mo annual plans alongside free signup.; Pass 1 missed openapi_spec_url, oauth2 auth for MCP clients, and credit pricing shown on /pricing."
+      },
+      {
+        "id": 100,
+        "app": "Grain",
+        "changes": {
+          "auth_methods": {
+            "pass1": [
+              "bearer_token"
+            ],
+            "pass2": [
+              "bearer_token",
+              "oauth2"
+            ]
+          },
+          "existing_mcp": {
+            "pass1": "Grain MCP Docs (linked on developers.grain.com and MCP Server & API on grain.com)",
+            "pass2": "official: Grain MCP Docs (linked on developers.grain.com)"
+          }
+        },
+        "pass2_notes": "Updated Pass 1 auth_methods to include oauth2 based on Stage 3 hit at https://grain.com/.well-known/oauth-authorization-server and developers.grain.com referencing 'other ways to authenticate'; also confirmed Hooks (webhooks_supported=yes) and free-forever individual tier.; Pass 1 listed only bearer_token, whereas Stage 3 .well-known/oauth-authorization-server hit and docs ('other ways to authenticate') indicate OAuth2 support."
+      }
+    ]
+  },
+  "human_ground_truth": {
+    "status": "pending",
+    "sample_target": 25,
+    "human_reviewed_count": 0,
+    "stages": {
+      "pass1": {
+        "auth_methods": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "self_serve": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "api_surface_type": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "buildability": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        }
+      },
+      "pass2": {
+        "auth_methods": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "self_serve": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "api_surface_type": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "buildability": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        }
+      },
+      "post_human_correction": {
+        "auth_methods": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "self_serve": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "api_surface_type": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        },
+        "buildability": {
+          "correct": null,
+          "denominator": 0,
+          "accuracy": null,
+          "status": "pending"
+        }
+      }
+    },
+    "error_taxonomy": {},
+    "confidence_calibration": [],
+    "misses": []
+  },
+  "defeated_or_needs_human": {
+    "count": 52,
+    "denominator": 100,
+    "apps": [
+      {
+        "id": 1,
+        "app": "Salesforce",
+        "category": "CRM and Sales",
+        "buildability": "unknown",
+        "confidence": 0.35,
+        "needs_human_reason": "HTTP 200 doc excerpts lack API protocol, endpoint breadth, webhooks, sandbox, and explicit auth documentation.",
+        "fetch_failures": [
+          {
+            "url": "https://help.salesforce.com/s/articleView?id=sf.remoteaccess_oauth_flows.htm",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "app": "Podio",
+        "category": "CRM and Sales",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.68,
+        "needs_human_reason": "podio.com/pricing rendered only a login screen, leaving free vs paid plan gating unverified.",
+        "fetch_failures": []
+      },
+      {
+        "id": 9,
+        "app": "Copper",
+        "category": "CRM and Sales",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.65,
+        "needs_human_reason": "Developer doc body text (auth token/API key mechanics, rate limits) was not captured, and pricing excerpt does not confirm API availability per plan.",
+        "fetch_failures": []
+      },
+      {
+        "id": 10,
+        "app": "DealCloud",
+        "category": "CRM and Sales",
+        "buildability": "unknown",
+        "confidence": 0.45,
+        "needs_human_reason": "Self-serve pricing/access is unknown (product page returned 403) and docs excerpt only captured the sidebar TOC without auth/rate-limit body details.",
+        "fetch_failures": [
+          {
+            "url": "https://www.intapp.com/dealcloud/",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://docs.dealcloud.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.dealcloud.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developer.dealcloud.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "app": "Intercom",
+        "category": "Support and Helpdesk",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.75,
+        "needs_human_reason": "Conflicting evidence flagged by adversarial verifier: Stage 3 unauth_api_probe to https://api.intercom.io/me returned 401 with WWW-Authenticate: Basic realm=\"intercom.io\", whereas docs instruct ",
+        "fetch_failures": []
+      },
+      {
+        "id": 15,
+        "app": "Pylon",
+        "category": "Support and Helpdesk",
+        "buildability": "needs_outreach",
+        "confidence": 0.85,
+        "needs_human_reason": "Sales outreach is required to obtain a demo/trial organization, and the API token header format and numeric rate limits are not shown in excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 16,
+        "app": "LiveAgent",
+        "category": "Support and Helpdesk",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.65,
+        "needs_human_reason": "Full API v3 reference, endpoint breadth, webhook support, and numeric rate limits are not present in the fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 24,
+        "app": "Lark (Larksuite)",
+        "category": "Communications and Messaging",
+        "buildability": "unknown",
+        "confidence": 0.1,
+        "needs_human_reason": "No HTTP 200 docs exist in cache and Stage 3 probes returned 404 HTML with no OpenAPI or OAuth discovery hits.",
+        "fetch_failures": [
+          {
+            "url": "https://open.larksuite.com/document/home/index",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://www.larksuite.com/en_us/plans",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://open.larksuite.com",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://docs.larksuite.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developers.larksuite.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.larksuite.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "app": "Pumble",
+        "category": "Communications and Messaging",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.63,
+        "needs_human_reason": "API endpoint reference/schema pages did not load in cache; llms.txt confirms capabilities, API keys, rate limits, webhooks, and MCP endpoint but not exact HTTP schema/protocol style.",
+        "fetch_failures": [
+          {
+            "url": "https://pumble.com/help/integrations/pumble-api/",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://docs.pumble.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developers.pumble.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.pumble.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "app": "Discord",
+        "category": "Communications and Messaging",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.8,
+        "needs_human_reason": "Self-serve pricing/developer tier terms are not stated in fetched Discord pages.",
+        "fetch_failures": []
+      },
+      {
+        "id": 28,
+        "app": "WhatsApp Business",
+        "category": "Communications and Messaging",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.8,
+        "needs_human_reason": "Pricing/prepaid billing terms and Meta App Review gating requirements are linked in navigation but not detailed in fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 30,
+        "app": "Vonage",
+        "category": "Communications and Messaging",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.71,
+        "needs_human_reason": "Vonage pricing page returned HTTP 403; although developer portal invites free account creation, usage pricing/trial credit terms cannot be confirmed from fetched text.",
+        "fetch_failures": [
+          {
+            "url": "https://www.vonage.com/communications-apis/pricing/",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://docs.vonage.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.vonage.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "app": "Google Ads",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "unknown",
+        "confidence": 0.65,
+        "needs_human_reason": "Access level approval rules, REST vs gRPC protocol details, sandbox availability, and rate limits require reading the linked docs beyond navigation headers.",
+        "fetch_failures": []
+      },
+      {
+        "id": 32,
+        "app": "Meta Ads",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.8,
+        "needs_human_reason": "API protocol details (Graph API REST/JSON vs GraphQL), sandbox availability, and exact rate limits are not explicitly stated in the fetched excerpts.",
+        "fetch_failures": [
+          {
+            "url": "https://docs.facebook.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "app": "LinkedIn Ads",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "unknown",
+        "confidence": 0.6,
+        "needs_human_reason": "Getting API Access requirements (potentially partner/approval gated), API protocol, webhooks, sandbox, and rate limits require reading the unretrieved subpages.",
+        "fetch_failures": []
+      },
+      {
+        "id": 37,
+        "app": "systeme.io",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "unknown",
+        "confidence": 0.45,
+        "needs_human_reason": "Free plan and Public API link are confirmed, but auth methods, API protocol, breadth, webhooks, sandbox, and rate limits require fetching the developer docs page.",
+        "fetch_failures": [
+          {
+            "url": "https://developer.systeme.io/reference",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          },
+          {
+            "url": "https://docs.systeme.io/",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://developers.systeme.io/",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://developer.systeme.io/",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "app": "SendGrid",
+        "category": "Marketing, Ads, Email and Social",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.75,
+        "needs_human_reason": "Exact API protocol confirmation, sandbox availability, numeric rate limits, and post-trial pricing limits need verification from full reference pages.",
+        "fetch_failures": []
+      },
+      {
+        "id": 44,
+        "app": "Salesforce Commerce Cloud",
+        "category": "Ecommerce",
+        "buildability": "unknown",
+        "confidence": 0.3,
+        "needs_human_reason": "Fetched developer.salesforce.com/docs/commerce only gives high-level product/POS descriptions; Commerce Cloud auth methods, API type/breadth, and licensing/self-serve access remain unverified.",
+        "fetch_failures": [
+          {
+            "url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/overview",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developers.salesforce.com/",
+            "status": 403,
+            "reason": "http_403"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "app": "Magento (Adobe Commerce)",
+        "category": "Ecommerce",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.75,
+        "needs_human_reason": "No pricing or account provisioning page was fetched for Adobe Commerce vs Magento Open Source; webhooks and rate limits are also unverified in excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 47,
+        "app": "Ecwid",
+        "category": "Ecommerce",
+        "buildability": "unknown",
+        "confidence": 0.5,
+        "needs_human_reason": "Auth methods, rate limits, and sandbox availability could not be verified because the authentication page and llms.txt repeated the generic overview page.",
+        "fetch_failures": []
+      },
+      {
+        "id": 49,
+        "app": "Amazon Selling Partner",
+        "category": "Ecommerce",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.85,
+        "needs_human_reason": "Exact per-API rate limit values and Notifications/webhook push configuration details are not shown in the fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 50,
+        "app": "fanbasis",
+        "category": "Ecommerce",
+        "buildability": "unknown",
+        "confidence": 0.25,
+        "needs_human_reason": "FanBasis rebranded to Commas and all fetched URLs serve marketing copy mentioning 'Enterprise & APIs' without actual API documentation, auth, or self-serve pricing.",
+        "fetch_failures": []
+      },
+      {
+        "id": 52,
+        "app": "SE Ranking",
+        "category": "Data, SEO and Scraping",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.63,
+        "needs_human_reason": "Verify whether free trial accounts can generate API keys or if a paid subscription is strictly required, and inspect full endpoint schemas.",
+        "fetch_failures": [
+          {
+            "url": "https://seranking.com/api-documentation/",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://seranking.com/api",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://docs.seranking.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.seranking.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "app": "Sherlock",
+        "category": "Data, SEO and Scraping",
+        "buildability": "unknown",
+        "confidence": 0.55,
+        "needs_human_reason": "Fetch sherlockproject.xyz Usage/Installation pages or repo source/README to confirm CLI-only/Python library capabilities and lack of hosted API.",
+        "fetch_failures": [
+          {
+            "url": "https://raw.githubusercontent.com/sherlock-project/sherlock/master/README.md",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://developers.github.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.github.com/",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "app": "Waterfall.io",
+        "category": "Data, SEO and Scraping",
+        "buildability": "needs_outreach",
+        "confidence": 0.85,
+        "needs_human_reason": "Confirm via docs.waterfall.io/v1/authentication.md or sales whether API keys can be self-provisioned without booking a call.",
+        "fetch_failures": [
+          {
+            "url": "https://api.waterfall.io/",
+            "status": 404,
+            "reason": "http_404"
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "app": "Clay",
+        "category": "Data, SEO and Scraping",
+        "buildability": "unknown",
+        "confidence": 0.55,
+        "needs_human_reason": "Confirm whether Clay exposes a documented public REST/GraphQL API for external developers beyond table HTTP/webhook integrations and Clay MCP.",
+        "fetch_failures": []
+      },
+      {
+        "id": 61,
+        "app": "GitHub",
+        "category": "Developer, Infra and Data platforms",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.9,
+        "needs_human_reason": "No pricing page was fetched to confirm free vs paid plan eligibility for API endpoints.",
+        "fetch_failures": []
+      },
+      {
+        "id": 62,
+        "app": "Vercel",
+        "category": "Developer, Infra and Data platforms",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.9,
+        "needs_human_reason": "Self-serve plan tier requirements cannot be verified without fetching vercel.com/pricing.md.",
+        "fetch_failures": []
+      },
+      {
+        "id": 64,
+        "app": "Cloudflare",
+        "category": "Developer, Infra and Data platforms",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.9,
+        "needs_human_reason": "Pricing/tier restrictions for specific API endpoints cannot be confirmed without pricing documentation.",
+        "fetch_failures": []
+      },
+      {
+        "id": 66,
+        "app": "Neo4j",
+        "category": "Developer, Infra and Data platforms",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.63,
+        "needs_human_reason": "Need to inspect the Authorize requests page of the HTTP API docs to verify exact auth headers/methods.",
+        "fetch_failures": [
+          {
+            "url": "https://neo4j.com/docs/api/",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://neo4j.com/docs/aura/platform/api/",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://neo4j.com/docs/api",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://docs.neo4j.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.neo4j.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "app": "Snowflake",
+        "category": "Developer, Infra and Data platforms",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.85,
+        "needs_human_reason": "Need pricing details beyond the trial account and exact rate limits/OpenAPI spec URLs.",
+        "fetch_failures": []
+      },
+      {
+        "id": 69,
+        "app": "Datadog",
+        "category": "Developer, Infra and Data platforms",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.85,
+        "needs_human_reason": "Pricing page not fetched to determine whether permanent free API access exists beyond the Free Trial.",
+        "fetch_failures": []
+      },
+      {
+        "id": 71,
+        "app": "Notion",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.88,
+        "needs_human_reason": "Self-serve plan/pricing eligibility, exact request limits, and sandbox availability are not stated in the fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 72,
+        "app": "Airtable",
+        "category": "Productivity and Project Management",
+        "buildability": "unknown",
+        "confidence": 0.55,
+        "needs_human_reason": "Web API docs failed to render due to browser check; API breadth, scopes, self-serve pricing, webhooks, sandbox, and rate limits remain unread.",
+        "fetch_failures": []
+      },
+      {
+        "id": 73,
+        "app": "Linear",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_now",
+        "confidence": 0.88,
+        "needs_human_reason": "Linear plan/pricing eligibility for API access, specific rate limits, and sandbox availability are not explicitly stated in the fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 74,
+        "app": "Jira",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.82,
+        "needs_human_reason": "Self-serve plan/pricing requirements, rate limit quotas, and sandbox availability are not stated in the fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 76,
+        "app": "Monday.com",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_now",
+        "confidence": 0.88,
+        "needs_human_reason": "Exact GraphQL rate limit quotas are not present in the fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 77,
+        "app": "ClickUp",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.71,
+        "needs_human_reason": "Full API availability by plan, specific rate limits, and sandbox availability are not detailed in the fetched excerpts.",
+        "fetch_failures": [
+          {
+            "url": "https://developer.clickup.com/docs/index",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://docs.clickup.com/",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://developers.clickup.com/",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "app": "Coda",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.63,
+        "needs_human_reason": "Free vs Paid Workspace API restrictions, exact rate limits, webhooks support, and sandbox availability are not stated in the fetched excerpts.",
+        "fetch_failures": [
+          {
+            "url": "https://coda.io/pricing",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://docs.coda.io/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.coda.io/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developer.coda.io/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "app": "Smartsheet",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.82,
+        "needs_human_reason": "Exact rate limit quotas and sandbox availability are not stated in the fetched excerpts.",
+        "fetch_failures": []
+      },
+      {
+        "id": 80,
+        "app": "Harvest",
+        "category": "Productivity and Project Management",
+        "buildability": "ready_now",
+        "confidence": 0.63,
+        "needs_human_reason": "Self-serve plan/pricing eligibility, rate limits, webhooks support, and sandbox availability are not stated in the fetched excerpts.",
+        "fetch_failures": [
+          {
+            "url": "https://harvestapp.com",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          },
+          {
+            "url": "https://docs.harvestapp.com/",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          },
+          {
+            "url": "https://developers.harvestapp.com/",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          },
+          {
+            "url": "https://developer.harvestapp.com/",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "app": "Paygent Connect",
+        "category": "Finance and Fintech",
+        "buildability": "unknown",
+        "confidence": 0.1,
+        "needs_human_reason": "No HTTP 200 documentation content or Stage 3 probe signals were retrieved for Paygent Connect.",
+        "fetch_failures": [
+          {
+            "url": "https://www.paygent.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://paygentconnect.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://secure.nmi.com/merchants/resources/integration/integration_portal.php",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          },
+          {
+            "url": "https://paygent",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://docs.paygent/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.paygent/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "app": "iPayX",
+        "category": "Finance and Fintech",
+        "buildability": "unknown",
+        "confidence": 0.2,
+        "needs_human_reason": "No HTTP 200 documentation content was retrieved for iPayX; only OAuth2 metadata discovery succeeded.",
+        "fetch_failures": [
+          {
+            "url": "https://ipayx.ai/docs",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://ipayx.ai/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://docs.ipayx.ai/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.ipayx.ai/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developer.ipayx.ai/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://ipayx.ai/pricing",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "app": "QuickBooks",
+        "category": "Finance and Fintech",
+        "buildability": "unknown",
+        "confidence": 0.35,
+        "needs_human_reason": "No HTTP 200 developer API docs were retrieved from developer.intuit.com; only consumer/SMB pricing and Stage 3 auth probes succeeded.",
+        "fetch_failures": [
+          {
+            "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities/account",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.intuit.com",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://docs.intuit.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.intuit.com/",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://developer.intuit.com/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "app": "Xero",
+        "category": "Finance and Fintech",
+        "buildability": "unknown",
+        "confidence": 0.45,
+        "needs_human_reason": "Only the developer portal landing page loaded; API reference, OAuth2 guide, and rate limit docs were empty/thin.",
+        "fetch_failures": [
+          {
+            "url": "https://developer.xero.com/documentation/api/accounting/overview",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.xero.com/documentation/guides/oauth2/overview/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://developer.xero.com/documentation/guides/oauth2/limits/",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://docs.xero.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.xero.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "app": "PitchBook",
+        "category": "Finance and Fintech",
+        "buildability": "unknown",
+        "confidence": 0.1,
+        "needs_human_reason": "No HTTP 200 documentation content or Stage 3 probe signals were retrieved for PitchBook.",
+        "fetch_failures": [
+          {
+            "url": "https://pitchbook.com/products/direct-data/api",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://developer.pitchbook.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://pitchbook.com",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://docs.pitchbook.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.pitchbook.com/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://pitchbook.com/docs",
+            "status": 403,
+            "reason": "http_403"
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "app": "NotebookLM",
+        "category": "AI, Research and Media-native",
+        "buildability": "unknown",
+        "confidence": 0.45,
+        "needs_human_reason": "NotebookLM Enterprise API endpoints, protocol, auth mechanism, and API licensing are missing from fetched HTTP 200 excerpts (other fetched URLs cover generic Gemini API).",
+        "fetch_failures": [
+          {
+            "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview",
+            "status": 404,
+            "reason": "http_404"
+          },
+          {
+            "url": "https://docs.google.com/",
+            "status": 451,
+            "reason": "disallowed_by_robots_txt"
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "app": "Otter AI",
+        "category": "AI, Research and Media-native",
+        "buildability": "needs_outreach",
+        "confidence": 0.63,
+        "needs_human_reason": "Help Center articles for Public API beta and MCP server returned HTTP 403, so endpoint specs and API key/token details require human inspection or sales outreach.",
+        "fetch_failures": [
+          {
+            "url": "https://help.otter.ai/hc/en-us",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://help.otter.ai/hc/en-us/articles/40489056718103-Otter-MCP-Server",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://help.otter.ai",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://docs.otter.ai/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          },
+          {
+            "url": "https://developers.otter.ai/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 93,
+        "app": "Fathom",
+        "category": "AI, Research and Media-native",
+        "buildability": "ready_now",
+        "confidence": 0.75,
+        "needs_human_reason": "N/A - OAuth/Quickstart docs, webhooks, SDK docs, official MCP, and free-forever plan are confirmed.",
+        "fetch_failures": []
+      },
+      {
+        "id": 94,
+        "app": "Consensus",
+        "category": "AI, Research and Media-native",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.63,
+        "needs_human_reason": "Verify REST API key header format and whether Free-tier quotas cover REST API calls (since docs.consensus.app returned 403 in Pass 1).",
+        "fetch_failures": [
+          {
+            "url": "https://consensus.app/docs/",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://consensus.app",
+            "status": 200,
+            "reason": "empty_or_thin_page"
+          },
+          {
+            "url": "https://docs.consensus.app/",
+            "status": 403,
+            "reason": "http_403"
+          },
+          {
+            "url": "https://developers.consensus.app/",
+            "status": null,
+            "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed"
+          }
+        ]
+      },
+      {
+        "id": 96,
+        "app": "Devin",
+        "category": "AI, Research and Media-native",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.8,
+        "needs_human_reason": "Verify Devin pricing and whether self-serve free/trial access includes API v3 keys or requires a paid Teams/Enterprise plan.",
+        "fetch_failures": []
+      },
+      {
+        "id": 97,
+        "app": "higgsfield",
+        "category": "AI, Research and Media-native",
+        "buildability": "ready_with_caveats",
+        "confidence": 0.85,
+        "needs_human_reason": "Check higgsfield.ai pricing page to determine whether API/MCP generation includes free self-serve credits or requires purchasing credits/a paid plan.",
+        "fetch_failures": []
+      }
+    ]
+  }
+}

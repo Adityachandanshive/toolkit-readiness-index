@@ -1,0 +1,68 @@
+{
+  "app_id": 97,
+  "app": "higgsfield",
+  "probed_at": "2026-11-26T13:27:42+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.higgsfield.ai/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.higgsfield.ai/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.higgsfield.ai/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://higgsfield.ai/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://higgsfield.ai/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://higgsfield.ai/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.higgsfield.ai/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.higgsfield.ai/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://higgsfield.ai/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://higgsfield.ai/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.higgsfield.ai/",
+    "final_url": "https://api.higgsfield.ai/",
+    "http_status": 405,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:42+00:00"
+  },
+  "github_mcp_repos": []
+}

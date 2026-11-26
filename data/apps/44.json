@@ -1,0 +1,117 @@
+{
+  "id": 44,
+  "app": "Salesforce Commerce Cloud",
+  "hint": "developer.salesforce.com/docs/commerce",
+  "category": "Ecommerce",
+  "one_line": "Salesforce Commerce Cloud confirms POS APIs, SPIs, and webhooks on its overview page, but auth, API specs, and Commerce Cloud self-serve access remain unverified.",
+  "auth_methods": [],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Hosted MCP Servers mentioned on general Salesforce Developer Portal (developer.salesforce.com), not confirmed Commerce Cloud specific",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Commerce Cloud API reference, auth, and B2C/B2B Commerce Cloud pricing/provisioning details are not present in the fetched overview excerpts or Stage 3 probes.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.3,
+  "evidence": [
+    {
+      "url": "https://developer.salesforce.com/docs/commerce",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:26+00:00",
+      "quoted_snippet": "Extend your POS operations with comprehensive APIs, SPIs, and webhooks that enable seamless integration with external systems.",
+      "content_hash": "e5712352ad9774a969ec7d6dc778fb8ff8b13ca6e0f2cde754272ba2b2c2fe40"
+    },
+    {
+      "url": "https://developer.salesforce.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:41+00:00",
+      "quoted_snippet": "Salesforce Developer Edition now includes Agentforce Vibes IDE, Claude Sonnet 4.5, and Hosted MCP Servers – all free.",
+      "content_hash": "10b208eee4df34346d63b34a91787c89779ffec7fb33d971768d039deac814e9"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/commerce",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:26+00:00",
+      "quoted_snippet": "Salesforce Commerce Cloud offers distinct solutions for B2B/D2C (business-to-business and direct-to-consumer) and B2C (business-to-consumer) commerce.",
+      "content_hash": "e5712352ad9774a969ec7d6dc778fb8ff8b13ca6e0f2cde754272ba2b2c2fe40"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/commerce",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:26+00:00",
+      "quoted_snippet": "Understand the key differences between the various B2C options and which APIs and tools you can use with each option.",
+      "content_hash": "e5712352ad9774a969ec7d6dc778fb8ff8b13ca6e0f2cde754272ba2b2c2fe40"
+    },
+    {
+      "url": "https://docs.salesforce.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:31+00:00",
+      "quoted_snippet": "Developer : Salesforce APIs, programming guides, SDKs, and reference documentation.",
+      "content_hash": "9c230b8a0b8ef83a9ac1b052851fe277e942ba28c9f064b4c5b82f4e47429535"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developer.salesforce.com/docs/commerce/commerce-api/overview",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:17+00:00"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/overview",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:21+00:00"
+    },
+    {
+      "url": "https://developers.salesforce.com/",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:22:34+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Fetched developer.salesforce.com/docs/commerce only gives high-level product/POS descriptions; Commerce Cloud auth methods, API type/breadth, and licensing/self-serve access remain unverified.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 10,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 10
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "Hosted MCP Servers mentioned on general Salesforce Developer Portal (not Commerce Cloud specific)",
+    "buildability": "unknown",
+    "main_blocker": "Commerce API and B2C Commerce overview pages failed to load meaningful content (empty_or_thin_page / 403), leaving API details and auth unverified.",
+    "confidence": 0.25
+  },
+  "pass2_notes": "Agree with Pass 1 unknown verdict for Commerce Cloud; confirmed webhooks_supported='yes' from POS developer guide blurb on developer.salesforce.com/docs/commerce."
+}

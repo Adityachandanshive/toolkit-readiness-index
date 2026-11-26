@@ -1,0 +1,32 @@
+{
+  "url": "https://www.shopify.com/robots.txt",
+  "final_url": "https://www.shopify.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:21 GMT",
+    "content-type": "text/plain",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+    "x-dc": "gcp-asia-southeast1,gcp-asia-southeast1",
+    "x-request-id": "10f80100-eca8-47c6-b301-50e2fd56bb4a-1795699341",
+    "cf-cache-status": "DYNAMIC",
+    "cache-control": "max-age=60, stale-while-revalidate=0",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=15552000; includeSubDomains; preload",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wZ8lGO2Dy%2F6oAwr%2FfgmQ8O%2F6mtmPdfd97NinAdu0rwODT%2FW7i%2FdWMCW6fVeKue5yR4vOgjA1Msar9l0DnLH4QPNRtWC3CnOIFqQnDgaU%2BqGK7fv2CQ2DyWXv9Yo0DySGAA%3D%3D\"}]}",
+    "x-content-type-options": "nosniff",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "content-encoding": "gzip",
+    "vary": "accept-encoding",
+    "cf-ray": "a6093392bd0ef9b4-BOM"
+  },
+  "fetched_at": "2026-11-26T13:22:21+00:00",
+  "content_hash": "8908a0de43780d1ea6ebbb9e0a9ccca748f9a03febee98a22d2d8bf8ce7cb1b6",
+  "raw_len": 3803,
+  "text_len": 3803,
+  "text": "\n#                               ,:\n#                             ,' |\n#                            /   :\n#                         --'   /\n#                         / />/\n#                         / <//_\n#                      __/   /\n#                      )'-. /\n#                      ./  :\n#                       /.' '\n# No need to shop around. Board the rocketship today - great SEO careers to checkout at shopify.com/careers\n\n# robots.txt file for www.shopify.com\nUser-agent: GoogleDocs\nDisallow: /\n\nUser-agent: AdIdxBot\nAllow: */ppc/*\nAllow: *utm_medium=cpc*\n\nUser-agent: Pinterestbot\nAllow: */ppc/*\nAllow: *utm_medium=cpc*\n\nUser-agent: AdsBot-Google-Mobile\nAllow: */ppc/*\nAllow: *utm_medium=cpc*\n\nUser-agent: AdsBot-Google\nAllow: */ppc/*\nAllow: *utm_medium=cpc*\n\nUser-agent: *\nDisallow: *.data$\nDisallow: */account$\nDisallow: */auth/callback\nDisallow: */authenticate\nDisallow: */authentication\nDisallow: */editor$\nDisallow: */finalize$\nDisallow: */legal/tools/report-an-issue/dispute/\nDisallow: */legal/tools/report-an-issue/theme-license-appeal/\nDisallow: */loading$\nDisallow: */login$\nDisallow: */login?\nDisallow: */onboarding$\nDisallow: */ppc/*\nDisallow: */result$\nDisallow: */stock-photos/*?*page=*?*page=*\nDisallow: */stock-photos/*?link_search=\nDisallow: */stock-photos/*?q=\nDisallow: */stock-photos/@*\nDisallow: */stock-photos/admin\nDisallow: */stock-photos/photos/search$\nDisallow: */stock-photos/photos/search?\nDisallow: */store/account\nDisallow: */store/admin\nDisallow: */store/cart\nDisallow: */store/carts\nDisallow: */store/checkout\nDisallow: */store/checkouts/\nDisallow: */store/orders\nDisallow: */tools/*/show*\nDisallow: */webinar/record-attendance$\nDisallow: *?flags=*\nDisallow: *_cf_worker_selection=*\nDisallow: *country=*\nDisallow: *itcat=*\nDisallow: *itterm=*\nDisallow: *lang=*\nDisallow: *link_search=*\nDisallow: *page=*\nDisallow: *prev_msid=*\nDisallow: *utm_medium=cpc*\nDisallow: /*/*?*shpxid=*\nDisallow: /*/*?services*\nDisallow: /*/*digital_wallets/dialog\nDisallow: /*/account$\nDisallow: /*/account/\nDisallow: /*/account?\nDisallow: /*/admin/\nDisallow: /*/apple-app-site-association\nDisallow: /*/blog-article-remove-faq-utms-*.js\nDisallow: /*/blog.atom\nDisallow: /*/blog/search$\nDisallow: /*/blog/search?\nDisallow: /*/blogs/blog.atom\nDisallow: /*/blogs/technology.atom\nDisallow: /*/blogsearch$\nDisallow: /*/cdn-cgi/challenge-platform*\nDisallow: /*/email-validation\nDisallow: /*/enterprise/blog/search$\nDisallow: /*/enterprise/blog/search?\nDisallow: /*/growth-tools-assets\nDisallow: /*/landing/\nDisallow: /*/retail/search$\nDisallow: /*/retail/search?\nDisallow: /*/step/\nDisallow: /*/submit$\nDisallow: /*/submitted$\nDisallow: /*/technology.atom\nDisallow: /*/technology/tagged/*page*\nDisallow: /*/tools/business-name-generator/searchbutton*\nDisallow: /*/tools/business-name-generator/searchpage*\nDisallow: /*/tools/business-name-generator/searchutf8*\nDisallow: /*/ventureone\nDisallow: /*CampaignId*\nDisallow: /*hashid=%subscriber_hash%\nDisallow: /*hubs_content*\nDisallow: /.s/assets/shopifycloud/collabs-community-widget/widget.js\nDisallow: /.well-known/traffic-advice\nDisallow: /500\nDisallow: /__dux\nDisallow: /__exp/get\nDisallow: /__manifest\nDisallow: /__pb/ce\nDisallow: /__pb/mm\nDisallow: /__pb/rr\nDisallow: /admin\nDisallow: /authenticate\nDisallow: /blog-article-remove-faq-utms-*.js\nDisallow: /blog/search$\nDisallow: /blog/search?\nDisallow: /blogs/technology.atom\nDisallow: /blogsearch\nDisallow: /careers/portal/*\nDisallow: /careers/search?*\nDisallow: /cdn-cgi/challenge-platform*\nDisallow: /email-validation\nDisallow: /enterprise/blog/search$\nDisallow: /enterprise/blog/search?\nDisallow: /meta.json\nDisallow: /oauth\nDisallow: /perf/\nDisallow: /retail/search$\nDisallow: /retail/search?\n\n# Sitemap list for www.shopify.com\nSitemap: https://www.shopify.com/sitemaps_list.xml\n\n",
+  "error": null,
+  "robots_allowed": true
+}

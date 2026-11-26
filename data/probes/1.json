@@ -1,0 +1,68 @@
+{
+  "app_id": 1,
+  "app": "Salesforce",
+  "probed_at": "2026-11-26T13:27:00+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.salesforce.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.salesforce.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.salesforce.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.salesforce.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.salesforce.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.salesforce.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.salesforce.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.salesforce.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.salesforce.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.salesforce.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://login.salesforce.com/services/oauth2/token",
+    "final_url": "https://login.salesforce.com/services/oauth2/token",
+    "http_status": 400,
+    "www_authenticate": "",
+    "content_type": "application/json;charset=UTF-8",
+    "probed_at": "2026-11-26T13:27:00+00:00"
+  },
+  "github_mcp_repos": []
+}

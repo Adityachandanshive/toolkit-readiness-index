@@ -1,0 +1,29 @@
+{
+  "url": "https://docs.netlify.com/robots.txt",
+  "final_url": "https://docs.netlify.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=UTF-8",
+  "headers": {
+    "accept-ranges": "bytes",
+    "age": "0",
+    "cache-control": "public,max-age=0,must-revalidate",
+    "cache-status": "\"Netlify Edge\"; fwd=stale; fwd-status=304; stored, \"Netlify Edge\"; fwd=stale; fwd-status=200; ttl=-206256; stored",
+    "content-encoding": "gzip",
+    "content-type": "text/plain; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:22:45 GMT",
+    "etag": "W/\"e9c843ab90d55db90e750c6ee94d876d-ssl\"",
+    "server": "Netlify",
+    "server-timing": "cr;desc=\"hit-stale\", ds;dur=224, pt;desc=\"nimble\", dc;desc=\"aws-bom\", cg;desc=\"global-production\", dist;dur=0, tls;desc=\"new\";dur=13",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "x-nf-request-id": "01M8C0BN9MJT8QXT7EH2A6951P",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:22:45+00:00",
+  "content_hash": "8db7658c2d44f97e3b7551e8521d25aecb56a489e88fa924bbf420498289e235",
+  "raw_len": 1014,
+  "text_len": 1014,
+  "text": "# robots.txt for docs.netlify.com\n#\n# Netlify welcomes AI agents and crawlers. Both traditional search engines and\n# AI crawlers are allowed full access. See /llms.txt for an agent-oriented index.\n\nUser-agent: *\nAllow: /\n# Content signals — usage Netlify permits for crawled content.\n# https://github.com/ai-robots-txt/content-signals\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\n\n# Netlify function and platform endpoints\nDisallow: /.netlify/\n\n# Internal access-control proxy\nDisallow: /access-control/\n\n# Pagefind search index assets, not page content\nDisallow: /pagefind/\n\n# AI crawlers — explicitly welcomed as part of Netlify's agent-experience work.\n# Grouped so the disallows above still apply to them.\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-Web\nUser-agent: ClaudeBot\nUser-agent: Google-Extended\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /.netlify/\nDisallow: /access-control/\nDisallow: /pagefind/\n\nSitemap: https://docs.netlify.com/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

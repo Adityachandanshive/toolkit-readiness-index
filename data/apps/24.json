@@ -1,0 +1,94 @@
+{
+  "id": 24,
+  "app": "Lark (Larksuite)",
+  "hint": "open.larksuite.com",
+  "category": "Communications and Messaging",
+  "one_line": "Lark (Larksuite) could not be verified because no HTTP 200 docs exist and Stage 3 probes returned 404.",
+  "auth_methods": [],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "No HTTP 200 documentation or pricing pages are available in cache and Stage 3 probes gave no signal (404 HTML).",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "No HTTP 200 documentation available.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "lark",
+    "source": "https://docs.composio.dev/toolkits/lark",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.1,
+  "evidence": [],
+  "fetch_failures": [
+    {
+      "url": "https://open.larksuite.com/document/home/index",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:21:38+00:00"
+    },
+    {
+      "url": "https://www.larksuite.com/en_us/plans",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:21:43+00:00"
+    },
+    {
+      "url": "https://open.larksuite.com",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:21:46+00:00"
+    },
+    {
+      "url": "https://docs.larksuite.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:01+00:00"
+    },
+    {
+      "url": "https://developers.larksuite.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:10+00:00"
+    },
+    {
+      "url": "https://developer.larksuite.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:29+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "No HTTP 200 docs exist in cache and Stage 3 probes returned 404 HTML with no OpenAPI or OAuth discovery hits.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 0,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 0
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "All fetched URLs returned empty_or_thin_page; no usable documentation or pricing text retrieved.",
+    "confidence": 0.1
+  },
+  "pass2_notes": "Per rules, kept buildability='unknown', needs_human=true, and evidence=[] due to zero HTTP 200 excerpts and no probe signals."
+}

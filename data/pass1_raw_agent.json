@@ -1,0 +1,3443 @@
+[
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.2,
+    "evidence": [
+      {
+        "quoted_snippet": "Developer Documentation | Salesforce Developers",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.salesforce.com/docs"
+      },
+      {
+        "quoted_snippet": "Salesforce Pricing: See Pricing Plans for All Salesforce Products",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.salesforce.com/pricing/"
+      }
+    ],
+    "id": 1,
+    "main_blocker": "Fetched developer docs and pricing pages contain only navigation menus without auth, pricing, or API specification details.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched pages lack explicit authentication methods, self-serve pricing/trial terms, and API specification details.",
+    "one_line": "Enterprise CRM platform; fetched pages show only navigation menus without API or pricing details.",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "GET /crm/objects/2026-09/contacts",
+        "source_type": "official_api_docs",
+        "url": "https://developers.hubspot.com/docs/api/overview"
+      },
+      {
+        "quoted_snippet": "HubSpot supports the OAuth 2.0 Authorization Code grant type",
+        "source_type": "official_api_docs",
+        "url": "https://developers.hubspot.com/docs/api/oauth-quickstart-guide"
+      },
+      {
+        "quoted_snippet": "Get started free with HubSpot's free tools",
+        "source_type": "official_pricing_auth",
+        "url": "https://hubspot.com"
+      }
+    ],
+    "id": 2,
+    "main_blocker": "Super Admin role is required to install an app in a HubSpot account; numeric rate limits not in fetched text.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "CRM and customer platform with broad REST APIs, OAuth 2.0, webhooks, test accounts, and free tools.",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "yes",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "This reference helps you implement the RESTful Pipedrive API.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.pipedrive.com/docs/api/v1"
+      },
+      {
+        "quoted_snippet": "The API token must be provided in the x-api-token header for all requests",
+        "source_type": "official_api_docs",
+        "url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication"
+      },
+      {
+        "quoted_snippet": "14-day free trial, no credit card required",
+        "source_type": "official_pricing_auth",
+        "url": "https://pipedrive.com"
+      }
+    ],
+    "existing_mcp": "Pipedrive MCP (listed in product features)",
+    "id": 3,
+    "main_blocker": "Pricing page returned HTTP 403; sandbox account requires requesting access and rate limit numbers are not in excerpt.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Sales CRM with broad RESTful API (v1/v2 OpenAPI 3), OAuth 2.0 and API token auth, webhooks, and 14-day trial.",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "yes",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "Attio provides a public REST API which exchanges JSON over HTTPS.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.attio.com/rest-api/overview"
+      },
+      {
+        "quoted_snippet": "Attio implements the standard OAuth 2.0 specification",
+        "source_type": "official_api_docs",
+        "url": "https://docs.attio.com/rest-api/guides/authentication"
+      },
+      {
+        "quoted_snippet": "Start for free with plans for every stage of growth, whether startup or enterprise.",
+        "source_type": "official_pricing_auth",
+        "url": "https://attio.com/pricing"
+      }
+    ],
+    "existing_mcp": "Attio MCP (listed in docs and pricing)",
+    "id": 4,
+    "main_blocker": "Unpublished OAuth apps are limited to 25 workspaces; numeric rate limits not shown in excerpt.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "CRM with broad public REST API, OAuth 2.0 and workspace API keys, webhooks, MCP, and free plan up to 3 users.",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest_and_graphql",
+    "auth_methods": [
+      "api_key",
+      "bearer_token",
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "REST and GraphQL APIs generated from your workspace schema.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.twenty.com/developers/extend/api"
+      },
+      {
+        "quoted_snippet": "Authorization: Bearer YOUR_API_KEY",
+        "source_type": "official_api_docs",
+        "url": "https://docs.twenty.com/developers/extend/api"
+      },
+      {
+        "quoted_snippet": "Start your free trial today",
+        "source_type": "official_pricing_auth",
+        "url": "https://twenty.com/pricing"
+      }
+    ],
+    "id": 5,
+    "main_blocker": "Batch requests capped at 60 records per request; explicit rate limits and sandbox environment not stated.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Open-source CRM with schema-generated REST and GraphQL APIs, Bearer API keys and OAuth, webhooks, and free trial.",
+    "rate_limit_notes": "Both REST and GraphQL support batching up to 60 records per request; per-minute rate limits not stated.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "quoted_snippet": "The Podio API is a complete programmable interface to all Podio functionality.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.podio.com/"
+      },
+      {
+        "quoted_snippet": "The Podio API uses the OAuth2 protocol for authentication.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.podio.com/authentication"
+      },
+      {
+        "quoted_snippet": "If you want to build event-driven applications, you have the ability to register webhooks in your Podio apps.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.podio.com/"
+      }
+    ],
+    "id": 6,
+    "main_blocker": "Pricing page redirected to login screen without plan or self-serve tier details.",
+    "needs_human": true,
+    "needs_human_reason": "Pricing page (podio.com/pricing) rendered only a login screen and config JSON, leaving self-serve pricing status unknown.",
+    "one_line": "CRM and work platform with full REST API, OAuth2/API keys, and webhooks, but pricing page requires login.",
+    "rate_limit_notes": "Sensible rate-limits in place; numeric limits not in excerpt and require contacting Podio to raise.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "Perform CRUD operations on CRM module entities and integrate with any third party application through flexible RESTful endpoints.",
+        "source_type": "official_api_docs",
+        "url": "https://www.zoho.com/crm/developer/docs/api/v6/"
+      },
+      {
+        "quoted_snippet": "The Zoho CRM API uses the OAuth2.0 protocol for authentication.",
+        "source_type": "official_api_docs",
+        "url": "https://www.zoho.com/crm/developer/docs/api/v6/oauth-overview.html"
+      },
+      {
+        "quoted_snippet": "Zoho CRM Pricing and Editions - Free for 3 users",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.zoho.com/crm/zohocrm-pricing.html"
+      }
+    ],
+    "id": 7,
+    "main_blocker": "Sandbox access is restricted to fully licensed users; rate limits and webhooks not explicitly detailed in excerpts.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "CRM with broad RESTful V6 APIs (CRUD, Bulk, Query, Notification), OAuth 2.0 auth, sandbox, and free tier for 3 users.",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "yes",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "basic",
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "API keys for scripts or OAuth 2.0 for user-facing integrations.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.close.com/"
+      },
+      {
+        "quoted_snippet": "API keys use HTTP Basic client side authentication .",
+        "source_type": "official_api_docs",
+        "url": "https://developer.close.com/topics/authentication/"
+      },
+      {
+        "quoted_snippet": "No daily API request quota or per-request fees.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.close.com/pricing"
+      }
+    ],
+    "existing_mcp": "Close MCP Server (listed in developer portal and pricing)",
+    "id": 8,
+    "main_blocker": "Sandbox availability not mentioned in fetched pages.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Sales CRM with broad REST API, API key (HTTP Basic) and OAuth 2.0 auth, webhooks, MCP server, and free trial.",
+    "rate_limit_notes": "Essentials plan notes no daily API request quota or per-request fees; Rate Limits doc exists.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "quoted_snippet": "OAuth2.0 OAuth2.0 Overview",
+        "source_type": "official_api_docs",
+        "url": "https://developer.copper.com/"
+      },
+      {
+        "quoted_snippet": "Postman Resources Import the Collection",
+        "source_type": "official_api_docs",
+        "url": "https://developer.copper.com/"
+      },
+      {
+        "quoted_snippet": "Start free, no credit card required.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.copper.com/pricing"
+      }
+    ],
+    "id": 9,
+    "main_blocker": "Developer portal capture only includes sidebar navigation without protocol, endpoint payload, webhook, or rate limit body text.",
+    "needs_human": true,
+    "needs_human_reason": "Developer API page only captured navigation headings (no explicit REST/protocol declaration, webhook, or rate-limit details).",
+    "one_line": "Google Workspace CRM with OAuth 2.0 and broad CRM object endpoints in docs TOC, plus free trial.",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "other"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.45,
+    "evidence": [
+      {
+        "quoted_snippet": "Intapp REST Client Getting Started",
+        "source_type": "official_api_docs",
+        "url": "https://api.docs.dealcloud.com/"
+      },
+      {
+        "quoted_snippet": "Relationship Intelligence POST Emails",
+        "source_type": "official_api_docs",
+        "url": "https://api.docs.dealcloud.com/"
+      },
+      {
+        "quoted_snippet": "MCP Getting Started AI Clients Authentication Available Tools Custom MCP Servers",
+        "source_type": "official_api_docs",
+        "url": "https://api.docs.dealcloud.com/"
+      }
+    ],
+    "existing_mcp": "DealCloud MCP (listed in API docs)",
+    "id": 10,
+    "main_blocker": "Product/pricing page returned HTTP 403; self-serve access, exact auth token scheme, and rate limits not in excerpt.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve pricing/onboarding status is unknown (intapp.com/dealcloud returned 403) and auth/rate-limit pages were not fetched beyond TOC.",
+    "one_line": "DealCloud API docs show REST endpoints, Python/C# SDKs, MCP, and API Keys/Authorization Token, but pricing is unavailable.",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "You can use the Zendesk REST API to read, update, and create data in a Zendesk product.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.zendesk.com/documentation/ticketing/getting-started/making-requests-to-the-zendesk-api/"
+      },
+      {
+        "quoted_snippet": "Before running the examples, make sure you've created an OAuth client and obtained an access token.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.zendesk.com/documentation/ticketing/getting-started/making-requests-to-the-zendesk-api/"
+      },
+      {
+        "quoted_snippet": "Zendesk Pricing Plans | Starting from $19/month",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.zendesk.com/pricing/"
+      }
+    ],
+    "id": 11,
+    "main_blocker": "Sandbox availability and rate limits are not specified in fetched snippets.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Broad REST API across ticketing, help center, messaging, voice, and CRM with OAuth2 and free trial.",
+    "rate_limit_notes": "Not specified in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "you will need to use a development workspace: sign up here to create your free account.",
+        "source_type": "official_dev_portal",
+        "url": "https://developers.intercom.com/docs"
+      },
+      {
+        "quoted_snippet": "OAuth is for if you're building a public app that accesses other people's Intercom data.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication"
+      },
+      {
+        "quoted_snippet": "simply provide it as an Authorization:Bearer header in your requests, as shown below.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication"
+      }
+    ],
+    "existing_mcp": "Model Context Protocol (MCP) listed in official developer docs",
+    "id": 12,
+    "main_blocker": "Public apps require OAuth and Intercom review/approval; dev workspaces are US-region only.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Broad REST API and SDKs with free dev workspace, Bearer/OAuth2 auth, webhooks, and public app review.",
+    "rate_limit_notes": "Not specified in fetched text.",
+    "sandbox_available": "yes",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "quoted_snippet": "Create a Ticket /api/v2/tickets",
+        "source_type": "official_api_docs",
+        "url": "https://developers.freshdesk.com/api/"
+      },
+      {
+        "quoted_snippet": "Getting Started Authentication How does it work?",
+        "source_type": "official_api_docs",
+        "url": "https://developers.freshdesk.com/api/"
+      },
+      {
+        "quoted_snippet": "$19 /agent/month, billed annually Launch AI-powered service over email",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.freshworks.com/freshdesk/pricing/"
+      }
+    ],
+    "existing_mcp": "Freshdesk MCP and MCP actions mentioned on product and pricing pages",
+    "id": 13,
+    "main_blocker": "Auth mechanism and webhook support are not present in fetched text; Sandbox requires Enterprise plan.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched API reference index lists Authentication and Rate Limit links but does not include auth method or webhook details.",
+    "one_line": "Broad v2 REST API with free trial and Enterprise sandbox, but auth method is missing from fetched text.",
+    "rate_limit_notes": "Rate Limit (API calls per hour) section linked in docs, exact limits not in fetched text.",
+    "sandbox_available": "yes",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "other"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "Contacts List contacts get Create contact post Merge contacts post",
+        "source_type": "official_api_docs",
+        "url": "https://dev.frontapp.com/docs/getting-started"
+      },
+      {
+        "quoted_snippet": "OAuth 2.0 is a protocol that lets external applications request authorization to API access in a secure way.",
+        "source_type": "official_api_docs",
+        "url": "https://dev.frontapp.com/docs/oauth"
+      },
+      {
+        "quoted_snippet": "$25 /seat/mo, up to 10 seats",
+        "source_type": "official_pricing_auth",
+        "url": "https://front.com/pricing"
+      }
+    ],
+    "existing_mcp": "MCP Server and Admin MCP Server listed in Front Guides",
+    "id": 14,
+    "main_blocker": "End users authorizing OAuth apps must be Front admins; API tokens format and sandbox not detailed in fetched text.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Broad REST Core API with OAuth 2.0, API tokens, webhooks, MCP servers, and self-serve free trial.",
+    "rate_limit_notes": "Rate limits guide linked in docs sidebar, exact limits not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "needs_outreach",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "quoted_snippet": "Only Admin users can create API tokens.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.usepylon.com/pylon-docs/developer/api"
+      },
+      {
+        "quoted_snippet": "To call the API from TypeScript, Python, or Go, use our SDKs",
+        "source_type": "official_api_docs",
+        "url": "https://docs.usepylon.com/pylon-docs/developer/api"
+      },
+      {
+        "quoted_snippet": "Sign in Book a demo",
+        "source_type": "official_pricing_auth",
+        "url": "https://usepylon.com/pricing"
+      }
+    ],
+    "existing_mcp": "Pylon MCP listed in developer docs and pricing",
+    "id": 15,
+    "main_blocker": "Pricing page only offers Book a demo / Talk to sales; only Admin users can create API tokens.",
+    "needs_human": true,
+    "needs_human_reason": "No self-serve trial/signup visible on pricing page (Book a demo only), and full API reference/auth header format not fetched.",
+    "one_line": "API with TypeScript/Python/Go SDKs, CLI, webhooks, and admin-only API tokens; pricing requires booking a demo.",
+    "rate_limit_notes": "Rate limits page linked for 429 handling, exact limits not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "contact_sales",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "quoted_snippet": "LiveAgent API > REST API > API v1 > Documentation",
+        "source_type": "official_api_docs",
+        "url": "https://support.liveagent.com/061754-API-v3"
+      },
+      {
+        "quoted_snippet": "$service_url = 'https://example.com/api/conversations/[CONV_CODE]/messages&apikey=[API_KEY]';",
+        "source_type": "official_api_docs",
+        "url": "https://support.liveagent.com/061754-API-v3"
+      },
+      {
+        "quoted_snippet": "30-day free trial, no credit card",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.liveagent.com/pricing/"
+      }
+    ],
+    "id": 16,
+    "main_blocker": "Fetched API URL only displays v1 PHP conversation examples; full API breadth, webhooks, and rate limits unknown.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched API page shows v1 PHP conversation examples under an API-v3 URL; full endpoint list and webhooks not present.",
+    "one_line": "REST API using API key auth with 30-day cardless free trial, but full endpoint breadth not fetched.",
+    "rate_limit_notes": "Not specified in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "graphql",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "quoted_snippet": "Plain is a support platform for B2B teams, built API-first",
+        "source_type": "official_api_docs",
+        "url": "https://docs.plain.com/"
+      },
+      {
+        "quoted_snippet": "Everything the app can do, the GraphQL API can do",
+        "source_type": "official_api_docs",
+        "url": "https://docs.plain.com/"
+      },
+      {
+        "quoted_snippet": "Support for teams that ship. Start today, no credit card required.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.plain.com/pricing"
+      }
+    ],
+    "id": 17,
+    "main_blocker": "API auth method, webhooks, and rate limits not in fetched text (api-reference introduction returned HTTP 404).",
+    "needs_human": true,
+    "needs_human_reason": "Authentication method, webhooks, and rate limits are missing because /docs/api-reference/introduction returned 404.",
+    "one_line": "API-first GraphQL platform with 7-day cardless free trial, but auth details missing due to 404 on API ref.",
+    "rate_limit_notes": "Not specified in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "quoted_snippet": "Inbox API 2.0",
+        "source_type": "official_api_docs",
+        "url": "https://developer.helpscout.com/mailbox-api/"
+      },
+      {
+        "quoted_snippet": "List Conversations (v3)",
+        "source_type": "official_api_docs",
+        "url": "https://developer.helpscout.com/mailbox-api/"
+      },
+      {
+        "quoted_snippet": "The Free plan includes 5 users, 1 Inbox, and 1 Docs site.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.helpscout.com/pricing/"
+      }
+    ],
+    "id": 18,
+    "main_blocker": "Fetched authentication page truncated before body text; auth method and webhook support unverified.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication doc page truncated at sidebar navigation; auth method and webhooks could not be extracted.",
+    "one_line": "Broad Inbox API 2.0/v3 REST endpoints with a Free plan, but authentication doc body was truncated.",
+    "rate_limit_notes": "Rate limiting listed in sidebar, exact limits not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "quoted_snippet": "Gorgias REST API",
+        "source_type": "official_api_docs",
+        "url": "https://developers.gorgias.com/reference/introduction"
+      },
+      {
+        "quoted_snippet": "Tickets The Ticket object",
+        "source_type": "official_api_docs",
+        "url": "https://developers.gorgias.com/reference/introduction"
+      },
+      {
+        "quoted_snippet": "Start free trial No credit card required",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.gorgias.com/pricing"
+      }
+    ],
+    "id": 19,
+    "main_blocker": "Authentication page not fetched (only sidebar link visible); auth method and webhooks unverified.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication doc page was not fetched, so auth method, webhooks, and rate limits remain unknown.",
+    "one_line": "Broad Gorgias REST API with cardless free trial, but authentication method was not fetched.",
+    "rate_limit_notes": "Rate Limits listed in sidebar, exact limits not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "needs_outreach",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "quoted_snippet": "Overview REST API",
+        "source_type": "official_api_docs",
+        "url": "https://developer.gladly.com/rest/"
+      },
+      {
+        "quoted_snippet": "Creating API Tokens",
+        "source_type": "official_api_docs",
+        "url": "https://developer.gladly.com/rest/"
+      },
+      {
+        "quoted_snippet": "Get a Demo Try it yourself",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.gladly.com/pricing/"
+      }
+    ],
+    "id": 20,
+    "main_blocker": "Pricing URL only shows marketing copy with Get a Demo (no self-serve signup or pricing tiers); token header format unverified.",
+    "needs_human": true,
+    "needs_human_reason": "Pricing page shows no public pricing or self-serve trial (Get a Demo only), and API token auth scheme/rate limits are not detailed.",
+    "one_line": "Broad REST API with OpenAPI spec, webhooks, and API tokens, but pricing page is demo-gated.",
+    "rate_limit_notes": "Default Rate Limit and Reporting API Rate Limit listed in sidebar, exact limits not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "contact_sales",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rpc_or_sdk",
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "The Web API is a collection of HTTP RPC-style methods",
+        "source_type": "official_api_docs",
+        "url": "https://api.slack.com/web"
+      },
+      {
+        "quoted_snippet": "You must transmit your token as a bearer token in the Authorization HTTP header.",
+        "source_type": "official_api_docs",
+        "url": "https://api.slack.com/web"
+      },
+      {
+        "quoted_snippet": "Slack apps are installed with a v2 OAuth 2.0 flow.",
+        "source_type": "official_api_docs",
+        "url": "https://api.slack.com/authentication/oauth-v2"
+      }
+    ],
+    "id": 21,
+    "main_blocker": "Pricing page excerpt was truncated before plan tiers appeared; self-serve plan tier cannot be confirmed from fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve pricing/plan tiers are not visible in the truncated slack.com/pricing text.",
+    "one_line": "HTTP RPC-style Web API with OAuth 2.0 and bearer token auth across workspace messaging, conversations, calls, and search.",
+    "rate_limit_notes": "Rate limits section listed in Web API docs navigation, but numeric limits are not in excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "The Twilio APIs are organized around REST .",
+        "source_type": "official_api_docs",
+        "url": "https://www.twilio.com/docs/usage/api"
+      },
+      {
+        "quoted_snippet": "API keys represent the required credentials that you'll use to authenticate to Twilio's REST API",
+        "source_type": "official_api_docs",
+        "url": "https://www.twilio.com/docs/iam/keys/api-key"
+      },
+      {
+        "quoted_snippet": "Sign up for a free trial—no credit card required.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.twilio.com/en-us/pricing"
+      }
+    ],
+    "id": 22,
+    "main_blocker": "None; REST API, API key/OAuth2 auth, webhooks, and free trial are documented.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Comprehensive REST APIs for messaging, voice, video, and verification with API key/OAuth2 auth, webhooks, and free trial.",
+    "rate_limit_notes": "Not specified in provided excerpts.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "About Cliq REST API",
+        "source_type": "official_api_docs",
+        "url": "https://www.zoho.com/cliq/help/restapi/v2/"
+      },
+      {
+        "quoted_snippet": "Authentication OAuth Token",
+        "source_type": "official_api_docs",
+        "url": "https://www.zoho.com/cliq/help/restapi/v2/"
+      },
+      {
+        "quoted_snippet": "Cliq - Chat Pricing | Free Chat plans for all Teams size",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.zoho.com/cliq/pricing.html"
+      }
+    ],
+    "id": 23,
+    "main_blocker": "None; REST API v2 with OAuth token auth and Free plan are documented.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Broad v2 REST API with OAuth token auth covering chats, channels, messages, users, bots, and free self-serve plan.",
+    "rate_limit_notes": "API Call Limit section listed in REST API docs navigation; specifics not in excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0,
+    "evidence": [],
+    "id": 24,
+    "main_blocker": "All fetched URLs returned empty_or_thin_page; no usable documentation or pricing text retrieved.",
+    "needs_human": true,
+    "needs_human_reason": "No HTTP 200 page content was retrieved for Lark (Larksuite).",
+    "one_line": "No HTTP 200 page content retrieved; all fetched developer and pricing pages were empty or thin.",
+    "rate_limit_notes": "Unknown; no page content retrieved.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.3,
+    "evidence": [
+      {
+        "quoted_snippet": "Start using Pumble for free, and upgrade when you need more features.",
+        "source_type": "official_pricing_auth",
+        "url": "https://pumble.com/pricing"
+      },
+      {
+        "quoted_snippet": "The all-in-one team communication app",
+        "source_type": "official_pricing_auth",
+        "url": "https://pumble.com"
+      }
+    ],
+    "existing_mcp": "Homepage lists 'MCP Server' under Packed with Useful Features.",
+    "id": 25,
+    "main_blocker": "API documentation URLs returned 404 or empty_or_thin_page; fetched marketing/pricing pages lack API and auth details.",
+    "needs_human": true,
+    "needs_human_reason": "API docs failed to load; auth methods, API type, and endpoints are absent from fetched text.",
+    "one_line": "Free self-serve team chat app listing an MCP server and integrations, but API docs failed to load.",
+    "rate_limit_notes": "Not specified in fetched pages.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "basic"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "OAuth2 enables application developers to build applications that utilize authentication and data from the Discord API.",
+        "source_type": "official_api_docs",
+        "url": "https://discord.com/developers/docs/topics/oauth2"
+      },
+      {
+        "quoted_snippet": "client_secret_basic : send the client ID and client secret using HTTP Basic authentication.",
+        "source_type": "official_api_docs",
+        "url": "https://discord.com/developers/docs/topics/oauth2"
+      },
+      {
+        "quoted_snippet": "Build bots and integrations on Discord, or connect your game with rich presence, voice chat, and more.",
+        "source_type": "official_dev_portal",
+        "url": "https://discord.com/developers/docs/intro"
+      }
+    ],
+    "id": 26,
+    "main_blocker": "Fetched pages do not explicitly state pricing or free self-serve terms for developer usage.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve pricing/free status is not explicitly stated in the fetched Discord text.",
+    "one_line": "HTTP API and SDK platform with OAuth2, Gateway, and Webhook Events across guilds, channels, messages, and voice.",
+    "rate_limit_notes": "Rate Limits section listed in API Reference navigation; specifics not in excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rpc_or_sdk",
+    "auth_methods": [
+      "other"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "The Bot API is an HTTP-based interface created for developers keen on building bots for Telegram.",
+        "source_type": "official_api_docs",
+        "url": "https://core.telegram.org/bots/api"
+      },
+      {
+        "quoted_snippet": "You are welcome to use both APIs free of charge.",
+        "source_type": "official_dev_portal",
+        "url": "https://core.telegram.org/api"
+      },
+      {
+        "quoted_snippet": "It is 100% open for all developers who wish to create Telegram applications on our platform.",
+        "source_type": "official_dev_portal",
+        "url": "https://core.telegram.org/api"
+      }
+    ],
+    "id": 27,
+    "main_blocker": "Bot API auth/token and webhook sections were not reached in the truncated excerpt.",
+    "needs_human": true,
+    "needs_human_reason": "Bot API token auth details and webhook support are not present in the truncated Bot API excerpt.",
+    "one_line": "Free, open HTTP Bot API, Telegram client API, TDLib SDK, and Gateway API for messaging and bots.",
+    "rate_limit_notes": "Not specified in provided excerpts.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [
+      "bearer_token"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "quoted_snippet": "The WhatsApp Business Platform Cloud API enables you to programmatically message and call on WhatsApp.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/whatsapp/cloud-api"
+      },
+      {
+        "quoted_snippet": "Click Generate access token to generate a temporary access token to send a test message.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"
+      },
+      {
+        "quoted_snippet": "registering as a developer, creating a Meta app, sending your first message, and setting up a test webhook endpoint.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"
+      }
+    ],
+    "id": 28,
+    "main_blocker": "API protocol style (REST vs GraphQL) and pricing/App Review gating details are not explicitly stated in excerpts.",
+    "needs_human": true,
+    "needs_human_reason": "API type (REST vs GraphQL) and self-serve pricing/App Review requirements are not explicitly detailed in fetched text.",
+    "one_line": "WhatsApp Cloud, Business Management, and Marketing Messages APIs with access tokens, test webhooks, and calling sandbox.",
+    "rate_limit_notes": "Supported features and limits listed in docs navigation; specifics not in excerpt.",
+    "sandbox_available": "yes",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "basic"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "REST API Authentication Introduction",
+        "source_type": "official_api_docs",
+        "url": "https://developer.aircall.io/api-references/"
+      },
+      {
+        "quoted_snippet": "Basic Auth ﹣ Aircall customers",
+        "source_type": "official_api_docs",
+        "url": "https://developer.aircall.io/api-references/"
+      },
+      {
+        "quoted_snippet": "Plans that scale with your business, with AI Voice Agents built in from day one.",
+        "source_type": "official_pricing_auth",
+        "url": "https://aircall.io/pricing/"
+      }
+    ],
+    "id": 29,
+    "main_blocker": "OAuth is scoped to Technology Partners while Aircall customers use Basic Auth with a trial/paid account.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "REST API with Basic Auth for customers and OAuth for partners covering calls, users, campaigns, and messaging.",
+    "rate_limit_notes": "Rate limiting section listed in API docs navigation; specifics not in excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "basic",
+      "bearer_token"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "When you create a Vonage account, an API key and secret will be created for you.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.vonage.com/en/getting-started/concepts/authentication"
+      },
+      {
+        "quoted_snippet": "Messages supports both JWT and Basic authentication, however basic authentication does not support webhooks or advanced features such as ACLs.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.vonage.com/en/getting-started/concepts/authentication"
+      },
+      {
+        "quoted_snippet": "Video REST API",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.vonage.com"
+      }
+    ],
+    "id": 30,
+    "main_blocker": "Pricing page returned HTTP 403; self-serve pricing/free tier cannot be confirmed from fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Vonage pricing page returned HTTP 403, so self-serve pricing/trial terms are unknown.",
+    "one_line": "Video, Voice, and Messaging REST APIs with API key/secret, Basic, and JWT auth plus webhook support.",
+    "rate_limit_notes": "Not specified in provided excerpts.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "quoted_snippet": "Use OAuth 2.0 to access Google Ads API",
+        "source_type": "official_api_docs",
+        "url": "https://developers.google.com/google-ads/api/docs/oauth/overview"
+      },
+      {
+        "quoted_snippet": "Google Ads MCP server",
+        "source_type": "official_api_docs",
+        "url": "https://developers.google.com/google-ads/api/docs/start"
+      },
+      {
+        "quoted_snippet": "Use webhook to send data from Google Ads to your CRM system.",
+        "source_type": "official_dev_portal",
+        "url": "https://developers.google.com/google-ads"
+      }
+    ],
+    "existing_mcp": "Google Ads MCP server",
+    "id": 31,
+    "main_blocker": "Self-serve/developer token approval requirements, API protocol type, sandbox availability, and rate limits are not stated in the fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched pages show navigation and overview only; self-serve access/approval model, API protocol (REST/gRPC), sandbox, and rate limits need verification.",
+    "one_line": "Google Ads API uses OAuth 2.0 (user and service account workflows), covers campaigns/ads/bidding/billing/assets, lists a Google Ads MCP server, and supports lead form webhooks.",
+    "rate_limit_notes": "Not stated in provided docs.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "Calls on ANY access level are against production data.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization"
+      },
+      {
+        "quoted_snippet": "Your tier is determined by whether your app has been approved through App Review.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization"
+      },
+      {
+        "quoted_snippet": "For development only. Not for production apps running for live advertisers.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization"
+      }
+    ],
+    "id": 32,
+    "main_blocker": "Production Full Access requires Meta App Review and 500 Marketing API calls in the past 15 days; no sandbox (calls hit production data).",
+    "needs_human": true,
+    "needs_human_reason": "Authentication mechanism (e.g., OAuth 2.0/access tokens), API protocol type, and webhook support are not explicitly stated in the fetched text.",
+    "one_line": "Meta Marketing API provides broad ad management across Facebook, Instagram, and Threads, with dev-only Limited Access by default and App Review required for Full Access.",
+    "rate_limit_notes": "Limited access is heavily rate-limited per ad account (dev only); Full access is lightly rate-limited and requires 500 Marketing API calls in past 15 days plus App Review.",
+    "sandbox_available": "no",
+    "self_serve": "admin_approval",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "quoted_snippet": "The LinkedIn API uses OAuth 2.0 for member (user) authorization and API authentication.",
+        "source_type": "official_api_docs",
+        "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication"
+      },
+      {
+        "quoted_snippet": "For example, Marketing APIs you must use Member Authorization explained above.",
+        "source_type": "official_api_docs",
+        "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authentication"
+      },
+      {
+        "quoted_snippet": "With Advertising APIs, streamline your campaign management, audience targeting, and track performance to optimize advertising efforts.",
+        "source_type": "official_api_docs",
+        "url": "https://learn.microsoft.com/en-us/linkedin/marketing/"
+      }
+    ],
+    "id": 33,
+    "main_blocker": "Access approval/tier requirements, API protocol type, webhooks, sandbox, and rate limits are not stated in the fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve vs gated approval details (Getting API Access page not fetched), API protocol type, webhooks, sandbox, and rate limits are not in provided text.",
+    "one_line": "LinkedIn Marketing API uses 3-legged OAuth 2.0 Member Authorization and covers campaigns, reporting, events, community, Lead Sync, matched audiences, insights, and conversions.",
+    "rate_limit_notes": "Not stated in provided docs.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "Complete REST API documentation for the HighLevel CRM platform.",
+        "source_type": "official_api_docs",
+        "url": "https://marketplace.gohighlevel.com/docs/"
+      },
+      {
+        "quoted_snippet": "Set Up Authentication - OAuth 2.0 or Private Integration Token",
+        "source_type": "official_api_docs",
+        "url": "https://marketplace.gohighlevel.com/docs/"
+      },
+      {
+        "quoted_snippet": "Start with a FREE 14-day trial on any plan below!",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.gohighlevel.com/pricing"
+      }
+    ],
+    "id": 34,
+    "main_blocker": "Paid plan required after the 14-day free trial (Basic API access listed on $297/mo Unlimited plan).",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "GoHighLevel offers a REST API with OAuth 2.0 and Bearer Private Integration Tokens, SDKs, 50+ webhook events, and a 14-day free trial.",
+    "rate_limit_notes": "Enterprise plan offers 'Increase API Limit by request'; exact numeric rate limits not stated.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "The Marketing API generally follows REST conventions, with some deviations.",
+        "source_type": "official_api_docs",
+        "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/"
+      },
+      {
+        "quoted_snippet": "We use the OpenAPI Specification (formerly known as Swagger) to describe each endpoint.",
+        "source_type": "official_api_docs",
+        "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/"
+      },
+      {
+        "quoted_snippet": "Registering gives you the client_id and client_secret your server needs.",
+        "source_type": "official_api_docs",
+        "url": "https://mailchimp.com/developer/marketing/guides/access-user-data-oauth-2/"
+      }
+    ],
+    "id": 35,
+    "main_blocker": "Pricing/plan tiers were not present in the fetched pricing page text; sandbox availability and exact rate limits are not stated.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched mailchimp.com/pricing text only contained navigation menus, so free/trial/paid self-serve tier could not be confirmed from provided text.",
+    "one_line": "Mailchimp Marketing API follows REST conventions with OpenAPI specs, supports API keys and OAuth 2.0, and includes webhooks and batch operations.",
+    "rate_limit_notes": "Rate limits and timeouts docs are linked in navigation; numeric limits not stated in provided text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "Klaviyo provides 3 methods of authentication including private key authentication and OAuth",
+        "source_type": "official_api_docs",
+        "url": "https://developers.klaviyo.com/en/docs/authenticate_"
+      },
+      {
+        "quoted_snippet": "Learn how to create a sandbox account that is linked to your production account login.",
+        "source_type": "official_dev_portal",
+        "url": "https://developers.klaviyo.com"
+      },
+      {
+        "quoted_snippet": "Klaviyo Pricing | Start Free with Email & SMS",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.klaviyo.com/pricing"
+      }
+    ],
+    "existing_mcp": "https://mcp.klaviyo.com/mcp",
+    "id": 36,
+    "main_blocker": "None; free start, OpenAPI spec, private key and OAuth auth, SDKs, CLI, MCP server, and sandbox test accounts are available.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Klaviyo offers free self-serve start, private API key and OAuth authentication, OpenAPI specs, SDKs, CLI, sandbox accounts, and a remote MCP server.",
+    "rate_limit_notes": "OAuth provides improved rate limits compared to private key integrations; exact numeric limits not stated.",
+    "sandbox_available": "yes",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "quoted_snippet": "Systeme.io Pricing — Free, Startup, Webinar, Unlimited Plans",
+        "source_type": "official_pricing_auth",
+        "url": "https://systeme.io/pricing"
+      },
+      {
+        "quoted_snippet": "Public API",
+        "source_type": "official_pricing_auth",
+        "url": "https://systeme.io"
+      },
+      {
+        "quoted_snippet": "No credit card required",
+        "source_type": "official_pricing_auth",
+        "url": "https://systeme.io"
+      }
+    ],
+    "id": 37,
+    "main_blocker": "Developer docs at developer.systeme.io were blocked by robots.txt (HTTP 451) and other doc URLs returned 404.",
+    "needs_human": true,
+    "needs_human_reason": "Public API is linked on homepage, but developer documentation failed to fetch (451/404), leaving auth, API type, breadth, webhooks, sandbox, and rate limits unknown.",
+    "one_line": "systeme.io offers a free-forever self-serve plan and links to a Public API, but API documentation could not be fetched due to HTTP 451/404 errors.",
+    "rate_limit_notes": "Not stated in provided docs.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "Application requests are reviewed by Pinterest.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.pinterest.com/docs/getting-started/introduction/"
+      },
+      {
+        "quoted_snippet": "Build a working authentication flow based on OAuth 2",
+        "source_type": "official_api_docs",
+        "url": "https://developers.pinterest.com/docs/getting-started/introduction/"
+      },
+      {
+        "quoted_snippet": "Our sandbox environment allows you to make test calls without impacting the Pinterest product environment.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.pinterest.com/docs/getting-started/introduction/"
+      }
+    ],
+    "existing_mcp": "Pinterest MCP (announced/on the way)",
+    "id": 38,
+    "main_blocker": "Requires a Pinterest business account and application review by Pinterest for Trial access before generating tokens.",
+    "needs_human": true,
+    "needs_human_reason": "API protocol type (REST vs GraphQL), webhook support, and rate limits are not explicitly stated in the fetched text.",
+    "one_line": "Pinterest API uses OAuth 2.0 (Authorization Code and Client Credentials), provides a Python SDK and sandbox, and requires Pinterest app review for Trial access.",
+    "rate_limit_notes": "Not stated in provided docs.",
+    "sandbox_available": "yes",
+    "self_serve": "admin_approval",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "API authentication is handled by Threads user access tokens that conform to the OAuth 2.0 protocol.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/threads/get-started"
+      },
+      {
+        "quoted_snippet": "each permission must first be approved through the App Review process, and your app must be published.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/threads/get-started"
+      },
+      {
+        "quoted_snippet": "Use the Threads API to create and publish posts, retrieve media and profiles, moderate replies, and access insights.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.facebook.com/docs/threads"
+      }
+    ],
+    "id": 39,
+    "main_blocker": "External user access requires Meta App Review and app publication; published media must be hosted on a publicly accessible server.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Threads API uses OAuth 2.0 user access tokens for HTTP GET/POST endpoints covering posts, media, profiles, replies, insights, and webhooks, gated by Meta App Review for external users.",
+    "rate_limit_notes": "Not stated in provided docs.",
+    "sandbox_available": "unknown",
+    "self_serve": "admin_approval",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "quoted_snippet": "SendGrid v3 API Documentation Getting Started",
+        "source_type": "official_api_docs",
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference"
+      },
+      {
+        "quoted_snippet": "Authentication Authorization Errors On Behalf Of Rate Limits Requests Responses",
+        "source_type": "official_api_docs",
+        "url": "https://www.twilio.com/docs/sendgrid/api-reference"
+      },
+      {
+        "quoted_snippet": "Sign up for a free trial—no credit card required.",
+        "source_type": "official_pricing_auth",
+        "url": "https://sendgrid.com/en-us/pricing"
+      }
+    ],
+    "id": 40,
+    "main_blocker": "Fetched API reference index does not include authentication mechanism details, protocol type, webhooks, sandbox, or rate limit values.",
+    "needs_human": true,
+    "needs_human_reason": "Auth methods (only section names Authentication/Authorization shown), API protocol type, webhooks, sandbox, and rate limits are not explicitly stated in the provided text.",
+    "one_line": "Twilio SendGrid v3 API covers mail send, validation, domain authentication, and IP/account management with a free trial, though auth method and protocol details were not in the fetched index.",
+    "rate_limit_notes": "Rate Limits section is linked in navigation; numeric limits not stated in provided text.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest_and_graphql",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "Some APIs also require Shopify's approval or a specific Shopify plan .",
+        "source_type": "official_api_docs",
+        "url": "https://shopify.dev/docs/api"
+      },
+      {
+        "quoted_snippet": "You don't implement OAuth by hand for most apps.",
+        "source_type": "official_api_docs",
+        "url": "https://shopify.dev/docs/apps/build/authentication-authorization"
+      },
+      {
+        "quoted_snippet": "Try 3 days free, then ₹20/month for 3 months.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.shopify.com/pricing"
+      }
+    ],
+    "existing_mcp": "Shopify MCP (listed in Dev tools on shopify.dev/docs/api)",
+    "id": 41,
+    "main_blocker": "Some APIs require Shopify's approval or a specific Shopify plan; REST Admin API is marked legacy in favor of GraphQL Admin API.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Shopify offers GraphQL (and legacy REST) Admin/Storefront APIs with OAuth token flows, webhooks, dev stores, and a 3-day free trial before paid plans.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Rate limiting and pagination depth are referenced under Core concepts > Limits, but exact figures are not in the fetched page.",
+    "sandbox_available": "yes",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "WooCommerce REST API Documentation - WP REST API v3",
+        "source_type": "official_api_docs",
+        "url": "https://woocommerce.github.io/woocommerce-rest-api-docs/"
+      },
+      {
+        "quoted_snippet": "The WooCommerce REST API uses a key system to control access.",
+        "source_type": "official_api_docs",
+        "url": "https://woocommerce.com/document/woocommerce-rest-api/"
+      },
+      {
+        "quoted_snippet": "Most integrations require you to generate API keys in WooCommerce and enter them in the external service",
+        "source_type": "official_api_docs",
+        "url": "https://woocommerce.com/document/woocommerce-rest-api/"
+      }
+    ],
+    "existing_mcp": "",
+    "id": 42,
+    "main_blocker": "Requires an existing WordPress/WooCommerce store with human-readable permalinks and per-store Consumer Key/Secret generation; legacy REST API requires a separate plugin.",
+    "needs_human": true,
+    "needs_human_reason": "No pricing or store-provisioning page was fetched; self-serve availability, sandbox environment, and rate limits are not stated in the fetched text.",
+    "one_line": "WooCommerce provides a broad WP REST API v3 authenticated via per-store Consumer Key/Secret API keys, with legacy webhooks noted.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest_and_graphql",
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "BigCommerce offers three types of OAuth-based API accounts to developers who wish to use BigCommerce’s REST APIs:",
+        "source_type": "official_api_docs",
+        "url": "https://developer.bigcommerce.com/docs/start/authentication"
+      },
+      {
+        "quoted_snippet": "using the REST Storefront API, the REST Management API, or the GraphQL Storefront API.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.bigcommerce.com/docs/rest"
+      },
+      {
+        "quoted_snippet": "Start with a free trial. Scale when you’re ready.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.bigcommerce.com/essentials/pricing/"
+      }
+    ],
+    "existing_mcp": "Store Management MCP Beta, Storefront MCP, WebMCP, Docs MCP Server",
+    "id": 43,
+    "main_blocker": "None noted beyond standard OAuth-based API account setup and scope configuration.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "BigCommerce provides broad REST and GraphQL APIs with OAuth-based API accounts, JWT/access tokens, webhooks, MCP toolkits, and a free trial.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.25,
+    "evidence": [
+      {
+        "quoted_snippet": "Salesforce Commerce Cloud offers distinct solutions for B2B/D2C (business-to-business and direct-to-consumer) and B2C (business-to-consumer) commerce.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.salesforce.com/docs/commerce"
+      },
+      {
+        "quoted_snippet": "Understand the key differences between the various B2C options and which APIs and tools you can use with each option.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.salesforce.com/docs/commerce"
+      },
+      {
+        "quoted_snippet": "Developer : Salesforce APIs, programming guides, SDKs, and reference documentation.",
+        "source_type": "official_dev_portal",
+        "url": "https://docs.salesforce.com/"
+      }
+    ],
+    "existing_mcp": "Hosted MCP Servers mentioned on general Salesforce Developer Portal (not Commerce Cloud specific)",
+    "id": 44,
+    "main_blocker": "Commerce API and B2C Commerce overview pages failed to load meaningful content (empty_or_thin_page / 403), leaving API details and auth unverified.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched Commerce Cloud pages only describe product overview/storefront options; auth methods, API type, self-serve pricing/access, webhooks, sandbox, and rate limits are not stated.",
+    "one_line": "Salesforce Commerce Cloud portal pages confirm B2B/D2C/B2C storefront options, but API specs, auth, and self-serve details failed to load.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest_and_graphql",
+    "auth_methods": [
+      "bearer_token",
+      "other"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "Third-party applications authenticate with OAuth 1.0a .",
+        "source_type": "official_api_docs",
+        "url": "https://developer.adobe.com/commerce/webapi/rest/"
+      },
+      {
+        "quoted_snippet": "Both of these authentication methods require every request to be signed with an IMS Access Token.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.adobe.com/commerce/webapi/rest/"
+      },
+      {
+        "quoted_snippet": "However, access to similar functionality remains available with the GraphQL APIs .",
+        "source_type": "official_api_docs",
+        "url": "https://developer.adobe.com/commerce/webapi/rest/"
+      }
+    ],
+    "existing_mcp": "",
+    "id": 45,
+    "main_blocker": "PaaS/on-prem (OAuth 1.0a, login tokens) and SaaS Cloud Service (Adobe IMS Access Token) differ in endpoints and auth; no pricing/provisioning info fetched.",
+    "needs_human": true,
+    "needs_human_reason": "No pricing or account provisioning page was fetched, so self-serve access vs enterprise licensing, webhooks support, and rate limits are unverified.",
+    "one_line": "Adobe Commerce (Magento) supports broad REST and GraphQL APIs using OAuth 1.0a/tokens on PaaS and Adobe IMS Access Tokens on SaaS.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "All Commerce APIs are built on HTTPS and designed with REST principles in mind.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.squarespace.com/commerce-apis/overview"
+      },
+      {
+        "quoted_snippet": "authenticate requests by using an API key or OAuth access token.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
+      },
+      {
+        "quoted_snippet": "With Squarespace's Commerce Advanced plan, you can develop a custom application for a Squarespace merchant site.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"
+      }
+    ],
+    "existing_mcp": "MCP (listed in top navigation on developers.squarespace.com/commerce-apis/overview)",
+    "id": 46,
+    "main_blocker": "Custom applications using API keys require Squarespace's Commerce Advanced plan, while OAuth and the Webhook Subscriptions API require becoming a registered Squarespace Extension.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Squarespace offers REST Commerce APIs with API keys (Commerce Advanced plan) or OAuth (Squarespace Extensions), including webhook subscriptions.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "paid_required",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "quoted_snippet": "Explore our guides and examples to integrate Ecwid Ecommerce",
+        "source_type": "official_api_docs",
+        "url": "https://api-docs.ecwid.com/reference/overview"
+      },
+      {
+        "quoted_snippet": "Agents can also search and read this documentation through its MCP server .",
+        "source_type": "official_api_docs",
+        "url": "https://api-docs.ecwid.com/reference/overview"
+      },
+      {
+        "quoted_snippet": "Offer your app to thousands of users of the Ecwid App Market.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.ecwid.com/pricing"
+      }
+    ],
+    "existing_mcp": "Documentation MCP server mentioned on api-docs.ecwid.com/reference/overview",
+    "id": 47,
+    "main_blocker": "The authentication docs URL rendered the generic overview page without auth mechanism details; App Market access requires paid Venture plan or higher.",
+    "needs_human": true,
+    "needs_human_reason": "Auth methods, rate limits, and sandbox availability are not explicitly stated in the fetched text because the authentication URL repeated the overview page.",
+    "one_line": "Ecwid documents a broad REST API, JS storefront API, and webhooks across paid plans, but auth details were missing from the fetched page.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "paid_required",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.3,
+    "evidence": [
+      {
+        "quoted_snippet": "No hidden fees, no monthly charges.",
+        "source_type": "official_pricing_auth",
+        "url": "https://gumroad.com/pricing"
+      },
+      {
+        "quoted_snippet": "Unlike other platforms, Gumroad doesn't charge you a monthly fee.",
+        "source_type": "official_pricing_auth",
+        "url": "https://gumroad.com/pricing"
+      }
+    ],
+    "existing_mcp": "",
+    "id": 48,
+    "main_blocker": "All API/developer documentation URLs returned empty or thin pages; only pricing page text was fetched.",
+    "needs_human": true,
+    "needs_human_reason": "Only gumroad.com/pricing returned content (confirming fee-per-sale pricing with no monthly fee); all API docs URLs failed, leaving API type, auth, and capabilities unknown.",
+    "one_line": "Gumroad has self-serve transaction-fee pricing with no monthly fee, but all API documentation URLs returned empty pages.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "other"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "Learn how to get started and build applications with Amazon's REST-based SP-API.",
+        "source_type": "official_api_docs",
+        "url": "https://developer-docs.amazon.com/sp-api"
+      },
+      {
+        "quoted_snippet": "Service Provider Registration and Role Approval Process Overview",
+        "source_type": "official_api_docs",
+        "url": "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api"
+      },
+      {
+        "quoted_snippet": "Step 4: Register a Sandbox Application",
+        "source_type": "official_api_docs",
+        "url": "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api"
+      }
+    ],
+    "existing_mcp": "",
+    "id": 49,
+    "main_blocker": "Requires Solution Provider Portal account, identity verification, developer registration, and Seller Central role approval before production access.",
+    "needs_human": true,
+    "needs_human_reason": "Exact LWA Credentials / Restricted Data Token auth protocol details, webhooks support, and per-API rate limit values are not in the fetched sidebar/landing text.",
+    "one_line": "Amazon Selling Partner API (SP-API) is a broad REST API with a Sandbox, LWA Credentials/RDT auth, and gated developer/role approval.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Per-API rate limit docs exist (e.g., Catalog Items, A+ Content, Customer Feedback), but exact numbers are not in the fetched text.",
+    "sandbox_available": "yes",
+    "self_serve": "partner_gated",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.25,
+    "evidence": [
+      {
+        "quoted_snippet": "Embedded checkouts, multi-rail payouts, APIs and SDKs.",
+        "source_type": "official_dev_portal",
+        "url": "https://docs.fanbasis.com/"
+      },
+      {
+        "quoted_snippet": "Run Commas from your AI assistant.",
+        "source_type": "official_dev_portal",
+        "url": "https://docs.fanbasis.com/"
+      },
+      {
+        "quoted_snippet": "FanBasis is now Commas!",
+        "source_type": "official_pricing_auth",
+        "url": "https://fanbasis.com/pricing"
+      }
+    ],
+    "existing_mcp": "MCP beta (mentioned on fanbasis.com/docs.fanbasis.com homepage)",
+    "id": 50,
+    "main_blocker": "Both docs.fanbasis.com and fanbasis.com/pricing returned the marketing homepage (rebranded to Commas) without technical API docs, auth, or pricing details.",
+    "needs_human": true,
+    "needs_human_reason": "Auth methods, self-serve pricing/terms, API type/breadth, webhooks, sandbox, and rate limits are not stated in the fetched marketing page text.",
+    "one_line": "FanBasis (now Commas) advertises APIs, SDKs, and an MCP beta on its homepage, but docs and pricing URLs only returned marketing text.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Not specified in fetched documentation.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "quoted_snippet": "DataForSEO API v3 Documentation: SEO Data API Reference",
+        "source_type": "official_api_docs",
+        "url": "https://docs.dataforseo.com/v3/"
+      },
+      {
+        "quoted_snippet": "DataForSEO API Pricing – Pay-As-You-Go Rates, No Subscriptions",
+        "source_type": "official_pricing_auth",
+        "url": "https://dataforseo.com/pricing"
+      },
+      {
+        "quoted_snippet": "Try for free",
+        "source_type": "official_pricing_auth",
+        "url": "https://dataforseo.com/pricing"
+      }
+    ],
+    "existing_mcp": "DataForSEO MCP",
+    "id": 51,
+    "main_blocker": "Authentication mechanism is not visible in the truncated /v3/auth/ text.",
+    "needs_human": true,
+    "needs_human_reason": "The fetched https://docs.dataforseo.com/v3/auth/ text only contains the navigation sidebar, so exact auth method is not explicitly stated.",
+    "one_line": "Broad SEO, SERP, AI optimization, and reviews HTTP API with pay-as-you-go pricing, free trial, and official MCP; auth page truncated.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "quoted_snippet": "SEO API by SE Ranking: SEO & AEO Data at Scale",
+        "source_type": "official_api_docs",
+        "url": "https://seranking.com/api/"
+      },
+      {
+        "quoted_snippet": "Start free 14-day trial No credit card required",
+        "source_type": "official_pricing_auth",
+        "url": "https://seranking.com/subscription.html"
+      },
+      {
+        "quoted_snippet": "25K API credits & MCP access",
+        "source_type": "official_pricing_auth",
+        "url": "https://seranking.com/subscription.html"
+      }
+    ],
+    "existing_mcp": "MCP",
+    "id": 52,
+    "main_blocker": "API docs URLs failed (404/DNS) and /api/ only captured the sidebar without auth or protocol details.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication method and API protocol details are not stated in the fetched sidebar/pricing text.",
+    "one_line": "SEO and AI search API offering a 14-day free trial and MCP access, but auth and protocol details were not captured.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Core plan includes 25K API credits; Growth includes 100K API credits (rate limits page not fetched).",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "Ahrefs API is available on eligible paid plans .",
+        "source_type": "official_api_docs",
+        "url": "https://docs.ahrefs.com/docs/api/reference/introduction"
+      },
+      {
+        "quoted_snippet": "API keys Create and manage your API keys",
+        "source_type": "official_dev_portal",
+        "url": "https://ahrefs.com/api"
+      },
+      {
+        "quoted_snippet": "OAuth guide Implement OAuth 2.0 authorization",
+        "source_type": "official_dev_portal",
+        "url": "https://ahrefs.com/api"
+      }
+    ],
+    "existing_mcp": "MCP",
+    "id": 53,
+    "main_blocker": "Full API access requires eligible paid plans (though free test queries are available for testing).",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Broad REST API v3 with API keys, OAuth 2.0 (Ahrefs Connect), OpenAPI spec, and official MCP; requires eligible paid plan.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Consumes API units (minimum 50 units per request); units are non-refundable once consumed.",
+    "sandbox_available": "unknown",
+    "self_serve": "paid_required",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "unknown",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "quoted_snippet": "Learn how tokens work and create an API token for authentication.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.mrscraper.com/"
+      },
+      {
+        "quoted_snippet": "Activate a scraper as an API endpoint and run it programmatically.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.mrscraper.com/"
+      },
+      {
+        "quoted_snippet": "MrScraper Pricing: Start Free, Plans From $99/Month",
+        "source_type": "official_pricing_auth",
+        "url": "https://mrscraper.com/pricing"
+      }
+    ],
+    "existing_mcp": "MCP Server",
+    "id": 54,
+    "main_blocker": "Only the docs overview was fetched; exact API protocol and endpoint schemas on the API Reference page were not captured.",
+    "needs_human": true,
+    "needs_human_reason": "API protocol type (e.g. REST) and exact request/header format are not explicitly stated on the overview page.",
+    "one_line": "AI web scraping platform with API token auth, webhooks, CLI, SDKs, MCP server, and free tier; API reference not fetched.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Essential plan: 20 concurrent requests; Enterprise: 200 concurrent requests.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "unknown",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "- [Webhooks](https://docs.apify.com/api/v2/webhooks-webhooks.md)",
+        "source_type": "official_api_docs",
+        "url": "https://docs.apify.com/api/v2"
+      },
+      {
+        "quoted_snippet": "Start for free No credit card required.",
+        "source_type": "official_pricing_auth",
+        "url": "https://apify.com/pricing"
+      },
+      {
+        "quoted_snippet": "The official Python library to access the Apify API, with automatic retries, async support, and comprehensive API coverage.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.apify.com"
+      }
+    ],
+    "existing_mcp": "Apify MCP server",
+    "id": 55,
+    "main_blocker": "Auth mechanism and HTTP protocol details are in sub-pages (e.g. getting-started.md) not included in fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication method and explicit API protocol type are not stated in the fetched API v2 index and overview pages.",
+    "one_line": "Broad web scraping and Actor automation API with JS/Python clients, webhooks, MCP server, and $0 free tier; auth details un-fetched.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "bearer_token",
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "quoted_snippet": "The header should contain Bearer fc-123456789 , where fc-123456789 represents your API Key.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.firecrawl.dev/api-reference/introduction"
+      },
+      {
+        "quoted_snippet": "To let users connect their own Firecrawl account to your app instead, use OAuth for apps .",
+        "source_type": "official_api_docs",
+        "url": "https://docs.firecrawl.dev/api-reference/introduction"
+      },
+      {
+        "quoted_snippet": "Free tier 1,000 credits every month, refreshed monthly, no credit card required.",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.firecrawl.dev/pricing"
+      }
+    ],
+    "existing_mcp": "MCP",
+    "id": 56,
+    "main_blocker": "None",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Ready-to-build REST API for web scraping, search, crawl, and extraction with Bearer API key, OAuth for apps, webhooks, MCP, and free tier.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "Free plan: 2 concurrent requests (low rate limits); Hobby 5, Standard 25, Growth 50, Scale 100 concurrent; 429 responses documented.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "bearer_token",
+      "api_key",
+      "basic"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "quoted_snippet": "Authenticate with Bright Data using 1 of 2 methods: API Access with an API key or Native Access",
+        "source_type": "official_api_docs",
+        "url": "https://docs.brightdata.com/api-reference/introduction"
+      },
+      {
+        "quoted_snippet": "This <token> is your API key , which is required for every API request.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.brightdata.com/api-reference/introduction"
+      },
+      {
+        "quoted_snippet": "Free tier pricing available",
+        "source_type": "official_pricing_auth",
+        "url": "https://brightdata.com/pricing"
+      }
+    ],
+    "existing_mcp": "Bright Data MCP",
+    "id": 57,
+    "main_blocker": "None",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "Broad REST scraping/proxy API with Bearer API key and proxy username/password auth, free tiers across APIs, SDKs, CLI, and MCP.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "none",
+    "api_type": "cli_only",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "quoted_snippet": "Hunt down social media accounts by username across social networks",
+        "source_type": "public_github",
+        "url": "https://github.com/sherlock-project/sherlock"
+      },
+      {
+        "quoted_snippet": "MIT license",
+        "source_type": "public_github",
+        "url": "https://github.com/sherlock-project/sherlock"
+      }
+    ],
+    "existing_mcp": "",
+    "id": 58,
+    "main_blocker": "README.md returned HTTP 404; only GitHub repo metadata and CLI/Python topics were fetched.",
+    "needs_human": true,
+    "needs_human_reason": "README.md failed with HTTP 404, so usage, programmatic interface, and any auth details could not be verified.",
+    "one_line": "Open-source (MIT) Python CLI tool for username OSINT across social networks; README returned 404 so full details need verification.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "needs_outreach",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "The Waterfall API is available at https://api.waterfall.io . Send your API key in the x-api-key header.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.waterfall.io/"
+      },
+      {
+        "quoted_snippet": "Fetch public Ed25519 keys for verifying signed webhook deliveries.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.waterfall.io/"
+      },
+      {
+        "quoted_snippet": "Pay only for what you actually use. No monthly commitments or short-term credit expiration",
+        "source_type": "official_pricing_auth",
+        "url": "https://waterfall.io/"
+      }
+    ],
+    "existing_mcp": "",
+    "id": 59,
+    "main_blocker": "Homepage offers Book a Call / request review without a visible self-serve sign-up or pricing page.",
+    "needs_human": true,
+    "needs_human_reason": "Homepage only shows Book a Call and request review; confirm whether self-serve API key provisioning exists.",
+    "one_line": "Broad B2B contact/company enrichment REST API with x-api-key auth and signed webhooks; onboarding appears Book-a-Call gated.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "contact_sales",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.45,
+    "evidence": [
+      {
+        "quoted_snippet": "Build in Clay directly via a coding agent with API and CLI",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.clay.com/pricing"
+      },
+      {
+        "quoted_snippet": "Start free trial",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.clay.com/pricing"
+      },
+      {
+        "quoted_snippet": "Clay MCP for Reps",
+        "source_type": "official_dev_portal",
+        "url": "https://docs.clay.com/"
+      }
+    ],
+    "existing_mcp": "Clay MCP",
+    "id": 60,
+    "main_blocker": "docs.clay.com serves Clay University rather than API docs, and pricing text is truncated before plan details.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication method, API protocol, and API endpoints are not stated in the fetched Clay University and truncated pricing text.",
+    "one_line": "GTM data platform mentioning API/CLI and Clay MCP with a free trial, but no API docs or auth details in fetched pages.",
+    "openapi_spec_url": "",
+    "rate_limit_notes": "unknown",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "other"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "GitHub REST API documentation - GitHub Docs",
+        "source_type": "official_api_docs",
+        "url": "https://docs.github.com/en/rest"
+      },
+      {
+        "quoted_snippet": "Endpoints for GitHub App installation tokens Endpoints for GitHub App user tokens",
+        "source_type": "official_api_docs",
+        "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api"
+      },
+      {
+        "quoted_snippet": "GitHub - github/github-mcp-server: GitHub's official MCP Server",
+        "source_type": "public_github",
+        "url": "https://github.com/github/github-mcp-server"
+      }
+    ],
+    "existing_mcp": "https://github.com/github/github-mcp-server",
+    "id": 61,
+    "main_blocker": "Pricing/self-serve terms and authentication body text were not included in the truncated sidebar-only excerpts.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve pricing eligibility and exact token/header usage details were not present in the fetched excerpts.",
+    "one_line": "Broad REST API with OAuth/PAT/App token entries, webhooks, and official MCP server; pricing/auth body truncated.",
+    "rate_limit_notes": "Rate limits section listed in sidebar; numeric limits not in fetched excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "bearer_token",
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "All endpoints live under the URL https://api.vercel.com and follow the REST architecture.",
+        "source_type": "official_api_docs",
+        "url": "https://vercel.com/docs/rest-api"
+      },
+      {
+        "quoted_snippet": "Vercel Access Tokens are required to authenticate and use the Vercel API.",
+        "source_type": "official_api_docs",
+        "url": "https://vercel.com/docs/rest-api"
+      },
+      {
+        "quoted_snippet": "Vercel sends the user to the provider redirectLoginUrl , that includes the OAuth authorization code parameter.",
+        "source_type": "official_api_docs",
+        "url": "https://vercel.com/docs/rest-api/authentication"
+      }
+    ],
+    "existing_mcp": "https://vercel.com/docs/mcp",
+    "id": 62,
+    "main_blocker": "Pricing and plan tier eligibility for API access are not stated in the fetched documentation pages.",
+    "needs_human": true,
+    "needs_human_reason": "No pricing page was fetched, so free vs paid self-serve eligibility cannot be confirmed strictly from fetched text.",
+    "one_line": "Broad REST API using Bearer access tokens and OAuth SSO token exchange, plus webhooks and Vercel MCP.",
+    "rate_limit_notes": "Rate limits enforced and returned via X-RateLimit-Limit, X-RateLimit-Remaining, and X-RateLimit-Reset headers.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "Use the Netlify REST API to manage atomic deploys of your sites and apps, manage form submissions",
+        "source_type": "official_api_docs",
+        "url": "https://docs.netlify.com/api/get-started/"
+      },
+      {
+        "quoted_snippet": "You can browse the OpenAPI reference for the Netlify API to explore available endpoints.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.netlify.com/api/get-started/"
+      },
+      {
+        "quoted_snippet": "Free Free forever. Build and deploy free forever. $0 / forever",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.netlify.com/pricing/"
+      }
+    ],
+    "id": 63,
+    "main_blocker": "Authentication mechanism and rate limit details were truncated from the fetched API documentation page.",
+    "needs_human": true,
+    "needs_human_reason": "Auth method details and webhook/rate-limit specifics are not stated in the fetched API doc excerpt.",
+    "one_line": "Free self-serve platform with a broad REST API and OpenAPI reference; auth details truncated in fetched excerpt.",
+    "rate_limit_notes": "Rate limiting section listed in TOC, but details not included in fetched excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "bearer_token",
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "--header \"Authorization: Bearer <API_TOKEN>\"",
+        "source_type": "official_api_docs",
+        "url": "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/"
+      },
+      {
+        "quoted_snippet": "Webhooks Webhooks List webhooks Get a webhook Create a webhook Update a webhook Delete a webhook",
+        "source_type": "official_api_docs",
+        "url": "https://developers.cloudflare.com/api/"
+      },
+      {
+        "quoted_snippet": "GitHub - cloudflare/mcp-server-cloudflare: Product specific Cloudflare MCP servers",
+        "source_type": "public_github",
+        "url": "https://github.com/cloudflare/mcp-server-cloudflare"
+      }
+    ],
+    "existing_mcp": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "id": 64,
+    "main_blocker": "No pricing page was fetched to confirm free vs paid self-serve eligibility.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve pricing tier requirements and rate limits are not stated in the fetched pages.",
+    "one_line": "Broad REST API with Bearer API tokens (plus legacy API key), webhook endpoints, and official MCP servers.",
+    "rate_limit_notes": "No rate limit details present in the fetched excerpts.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "other"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "Start for Free Free projects are paused after 1 week of inactivity.",
+        "source_type": "official_pricing_auth",
+        "url": "https://supabase.com/pricing"
+      },
+      {
+        "quoted_snippet": "Enable database webhook Generate typescript types Get a migration Get database openapi",
+        "source_type": "official_api_docs",
+        "url": "https://supabase.com/docs/reference/api/introduction"
+      },
+      {
+        "quoted_snippet": "You don't need a personal access token (PAT).",
+        "source_type": "official_dev_portal",
+        "url": "https://supabase.com/docs/guides/getting-started/mcp"
+      }
+    ],
+    "existing_mcp": "https://mcp.supabase.com/mcp",
+    "id": 65,
+    "main_blocker": "Management API authentication header format is not explicitly shown in the truncated API reference excerpt.",
+    "needs_human": true,
+    "needs_human_reason": "Exact Management API authentication scheme is not explicitly detailed in the fetched reference excerpt.",
+    "one_line": "Free self-serve platform with broad Management API, database webhooks, and hosted MCP server.",
+    "rate_limit_notes": "Free plan lists 'Unlimited API requests'; Management API rate limits not stated in fetched excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.2,
+    "evidence": [
+      {
+        "quoted_snippet": "Cloud & self-hosted graph database platform pricing | Neo4j",
+        "source_type": "official_pricing_auth",
+        "url": "https://neo4j.com/pricing/"
+      },
+      {
+        "quoted_snippet": "Get started free Contact us",
+        "source_type": "official_pricing_auth",
+        "url": "https://neo4j.com/pricing/"
+      }
+    ],
+    "id": 66,
+    "main_blocker": "All API documentation URLs failed with 404 or DNS errors; only the pricing page navigation loaded.",
+    "needs_human": true,
+    "needs_human_reason": "All API doc fetches failed (404/ConnectError) and the pricing excerpt lacks API, auth, and plan details.",
+    "one_line": "API documentation fetches failed; only pricing page navigation with 'Get started free' was retrieved.",
+    "rate_limit_notes": "Not available; API documentation failed to fetch.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "quoted_snippet": "Snowflake REST APIs | Snowflake Documentation",
+        "source_type": "official_api_docs",
+        "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api"
+      },
+      {
+        "quoted_snippet": "Authenticating Snowflake REST APIs with Snowflake",
+        "source_type": "official_api_docs",
+        "url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication"
+      },
+      {
+        "quoted_snippet": "Getting a Trial Account",
+        "source_type": "official_dev_portal",
+        "url": "https://docs.snowflake.com"
+      }
+    ],
+    "id": 67,
+    "main_blocker": "Authentication body text was truncated from the fetched REST API authentication page.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication methods and paid pricing terms are not stated in the truncated fetched excerpts.",
+    "one_line": "Broad Snowflake REST APIs and Trial Account documented; authentication body truncated in fetched page.",
+    "rate_limit_notes": "Not mentioned in fetched documentation excerpts.",
+    "sandbox_available": "unknown",
+    "self_serve": "trial",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.25,
+    "evidence": [
+      {
+        "quoted_snippet": "Atlas Programmatic Access - Atlas - MongoDB Docs",
+        "source_type": "official_api_docs",
+        "url": "https://www.mongodb.com/docs/atlas/api/"
+      },
+      {
+        "quoted_snippet": "Build with MongoDB Atlas Get started for free in minutes Sign Up",
+        "source_type": "official_api_docs",
+        "url": "https://www.mongodb.com/docs/atlas/api/"
+      },
+      {
+        "quoted_snippet": "Get Started with the Atlas Administration API - Atlas - MongoDB Docs",
+        "source_type": "official_api_docs",
+        "url": "https://www.mongodb.com/docs/atlas/configure-api-access/"
+      }
+    ],
+    "id": 68,
+    "main_blocker": "Fetched pages only captured top site navigation; API endpoints, protocol, and auth body were truncated.",
+    "needs_human": true,
+    "needs_human_reason": "All three fetched docs pages contained only navigation chrome without auth, API type, or endpoint details.",
+    "one_line": "Free self-serve Atlas signup mentioned, but API docs body (auth, protocol, endpoints) was truncated.",
+    "rate_limit_notes": "Not available in fetched excerpts.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.2,
+    "evidence": [
+      {
+        "quoted_snippet": "Datadog API Reference For AI agents: A markdown version of this page is available",
+        "source_type": "official_api_docs",
+        "url": "https://docs.datadoghq.com/api/latest/"
+      },
+      {
+        "quoted_snippet": "Authentication - Datadog API",
+        "source_type": "official_api_docs",
+        "url": "https://docs.datadoghq.com/api/latest/authentication/"
+      },
+      {
+        "quoted_snippet": "Extensibility OpenTelemetry integrations IDE Plugins MCP Server Agent Directory Datadog Apps API Marketplace",
+        "source_type": "official_api_docs",
+        "url": "https://docs.datadoghq.com/api/latest/"
+      }
+    ],
+    "existing_mcp": "MCP Server listed in platform navigation",
+    "id": 69,
+    "main_blocker": "Fetched pages only captured top site navigation; API protocol, auth methods, endpoints, and pricing were truncated.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched API and authentication pages contained only navigation menus without auth, API, or self-serve details.",
+    "one_line": "API Reference and MCP Server listed in navigation, but all API, auth, and pricing details truncated.",
+    "rate_limit_notes": "Not available in fetched excerpts.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "bearer_token",
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "The Sentry web API is used to access the Sentry platform programmatically.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.sentry.io/api/"
+      },
+      {
+        "quoted_snippet": "Sentry supports OAuth2 with the authorization code grant type.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.sentry.io/api/auth/"
+      },
+      {
+        "quoted_snippet": "The base MCP server address is: https://mcp.sentry.dev/mcp",
+        "source_type": "official_dev_portal",
+        "url": "https://docs.sentry.io/product/sentry-mcp/"
+      }
+    ],
+    "existing_mcp": "https://mcp.sentry.dev/mcp",
+    "id": 70,
+    "main_blocker": "Pricing and free vs paid self-serve eligibility are not stated in the fetched documentation pages.",
+    "needs_human": true,
+    "needs_human_reason": "No pricing page was fetched, so self-serve tier eligibility cannot be confirmed from fetched text alone.",
+    "one_line": "Broad REST web API with Bearer auth tokens, OAuth2 (+PKCE), and official Sentry MCP server.",
+    "rate_limit_notes": "Rate Limits section listed in API Reference sidebar; numeric limits not in fetched excerpt.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "bearer_token"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "send an Authorization: Bearer header with your token and a Notion-Version header",
+        "source_type": "official_api_docs",
+        "url": "https://developers.notion.com/reference/intro"
+      },
+      {
+        "quoted_snippet": "OAuth integrations and public integrations use the OAuth 2.0 protocol.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.notion.com/docs/authorization"
+      },
+      {
+        "quoted_snippet": "Connect your AI assistant to Notion with MCP to manage projects and tasks",
+        "source_type": "official_dev_portal",
+        "url": "https://developers.notion.com/docs/mcp"
+      }
+    ],
+    "existing_mcp": "https://developers.notion.com/docs/mcp",
+    "id": 71,
+    "main_blocker": "Plan/pricing self-serve terms and exact request limits are not included in fetched text; workspace owner required for internal connections.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve plan/pricing terms, specific request limits, and sandbox availability are not explicitly stated in the fetched text.",
+    "one_line": "Notion offers a REST API and hosted MCP with OAuth 2.0, internal connection tokens, personal access tokens, and webhooks.",
+    "rate_limit_notes": "Request limits and Workspace block limits pages are listed in docs navigation, but specific numbers are not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.35,
+    "evidence": [
+      {
+        "quoted_snippet": "Airtable Web API Your browser version is not supported.",
+        "source_type": "official_api_docs",
+        "url": "https://airtable.com/developers/web/api/introduction"
+      },
+      {
+        "quoted_snippet": "Connects in one click via OAuth.",
+        "source_type": "official_dev_portal",
+        "url": "https://airtable.com/developers"
+      },
+      {
+        "quoted_snippet": "Create, edit, and delete records, fields, and tables through conversation.",
+        "source_type": "official_dev_portal",
+        "url": "https://airtable.com/developers"
+      }
+    ],
+    "existing_mcp": "https://airtable.com/developers",
+    "id": 72,
+    "main_blocker": "Web API introduction and OAuth reference pages returned unsupported browser error, hiding REST API specs and limits.",
+    "needs_human": true,
+    "needs_human_reason": "Web API docs failed to render due to browser check; API type, breadth, self-serve pricing, webhooks, sandbox, and rate limits are unknown.",
+    "one_line": "Airtable documents an MCP server and CLI with OAuth on its portal, while Web API docs returned a browser-unsupported block.",
+    "rate_limit_notes": "Not stated in fetched text; Web API pages were blocked by browser check.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "graphql",
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "bearer_token"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "Linear’s public API is built using GraphQL.",
+        "source_type": "official_api_docs",
+        "url": "https://linear.app/developers/graphql"
+      },
+      {
+        "quoted_snippet": "The Linear API supports personal API keys and OAuth2 authentication.",
+        "source_type": "official_api_docs",
+        "url": "https://linear.app/developers/graphql"
+      },
+      {
+        "quoted_snippet": "Read-write access is provided through https://mcp.linear.app/mcp by default.",
+        "source_type": "official_dev_portal",
+        "url": "https://linear.app/docs/mcp"
+      }
+    ],
+    "existing_mcp": "https://linear.app/docs/mcp",
+    "id": 73,
+    "main_blocker": "Specific rate limits, pricing/plan eligibility for API access, and sandbox availability are not detailed in fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve plan/pricing eligibility, specific rate limits, and sandbox availability are not explicitly stated in fetched text.",
+    "one_line": "Linear provides an introspectable GraphQL API, TypeScript SDK, webhooks, and remote MCP server with API key and OAuth2 auth.",
+    "rate_limit_notes": "Rate limiting page is listed in docs navigation, but specific limits are not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "basic",
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "The Jira REST API enables you to interact with Jira programmatically.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+      },
+      {
+        "quoted_snippet": "This page shows you how to configure OAuth 2.0 (3LO)",
+        "source_type": "official_api_docs",
+        "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/"
+      },
+      {
+        "quoted_snippet": "For simple scripts or to make REST API calls yourself, see Basic auth for REST APIs .",
+        "source_type": "official_api_docs",
+        "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/"
+      }
+    ],
+    "id": 74,
+    "main_blocker": "Policy prohibits collecting API tokens or customer-created 3LO apps; self-serve pricing and rate limits not in fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve plan/pricing requirements, rate limit quotas, and sandbox availability are not stated in fetched text.",
+    "one_line": "Jira Cloud provides a comprehensive REST API v3 with webhooks, supporting OAuth 2.0 (3LO) for distributable apps and Basic auth for scripts.",
+    "rate_limit_notes": "Rate limiting guide is listed in navigation, but specific limits are not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "Asana apps use features like our rest API, app components, and webhooks.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.asana.com/docs/overview"
+      },
+      {
+        "quoted_snippet": "Asana supports the authorization code grant flow",
+        "source_type": "official_api_docs",
+        "url": "https://developers.asana.com/docs/oauth"
+      },
+      {
+        "quoted_snippet": "Developer sandbox",
+        "source_type": "official_api_docs",
+        "url": "https://developers.asana.com/docs/overview"
+      }
+    ],
+    "existing_mcp": "https://developers.asana.com/docs/overview",
+    "id": 75,
+    "main_blocker": "Plan/pricing eligibility and specific rate limits are not included in fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve plan/pricing requirements and specific rate limits are not explicitly stated in fetched text.",
+    "one_line": "Asana offers a REST API, webhooks, developer sandbox, SDKs, CLI, and MCP server with OAuth 2.0 and bearer/personal access tokens.",
+    "rate_limit_notes": "Rate limits guide is listed in docs navigation, but specific limits are not in fetched text.",
+    "sandbox_available": "yes",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "graphql",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "quoted_snippet": "An expressive GraphQL API to interact with your workflows, automate processes, power integrations, and more!",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.monday.com"
+      },
+      {
+        "quoted_snippet": "Use our native integration, or manually connect with our hosted MCP url.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.monday.com"
+      },
+      {
+        "quoted_snippet": "Authenticate with an API token",
+        "source_type": "official_api_docs",
+        "url": "https://developer.monday.com/api-reference/docs/authentication"
+      }
+    ],
+    "existing_mcp": "https://developer.monday.com",
+    "id": 76,
+    "main_blocker": "Authentication and Rate limits page bodies were truncated to navigation only; plan/pricing not stated.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication page body and rate limits were truncated; full auth specs, self-serve pricing, and sandbox availability are not stated.",
+    "one_line": "Monday.com provides a GraphQL Platform API, webhooks, app framework, and hosted MCP server with API token and OAuth references in nav.",
+    "rate_limit_notes": "Rate limits page is listed in docs navigation, but body text was truncated.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "quoted_snippet": "Authenticate to the ClickUp API using a personal token or OAuth.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.clickup.com/docs/authentication"
+      },
+      {
+        "quoted_snippet": "Only Workspace owners or admins can create OAuth apps.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.clickup.com/docs/authentication"
+      },
+      {
+        "quoted_snippet": "Trigger workflows from ClickUp events.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.clickup.com/"
+      }
+    ],
+    "existing_mcp": "https://developer.clickup.com/",
+    "id": 77,
+    "main_blocker": "API availability by plan, Docs API limitations, and rate limits are referenced in navigation without body details.",
+    "needs_human": true,
+    "needs_human_reason": "API availability by plan, specific rate limits, and sandbox availability are not explicitly detailed in fetched text.",
+    "one_line": "ClickUp provides a Public API with OpenAPI spec, webhooks, and MCP server, authenticating via personal API tokens or OAuth 2.0.",
+    "rate_limit_notes": "Rate Limits page is listed in docs navigation, but specific limits are not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "quoted_snippet": "The Superhuman Docs API is a RESTful API",
+        "source_type": "official_api_docs",
+        "url": "https://coda.io/developers/apis/v1"
+      },
+      {
+        "quoted_snippet": "This API uses a base path of https://coda.io/apis/v1",
+        "source_type": "official_api_docs",
+        "url": "https://coda.io/developers/apis/v1"
+      },
+      {
+        "quoted_snippet": "you may also want to consider using the Superhuman Docs MCP server .",
+        "source_type": "official_api_docs",
+        "url": "https://coda.io/developers/apis/v1"
+      }
+    ],
+    "existing_mcp": "https://coda.io/developers/apis/v1",
+    "id": 78,
+    "main_blocker": "Authentication details were not in fetched text and pricing page returned empty/thin content.",
+    "needs_human": true,
+    "needs_human_reason": "Authentication methods, Free vs Paid Workspace API restrictions, rate limits, webhooks, and sandbox availability are not in fetched text.",
+    "one_line": "Coda (Superhuman Docs) exposes a RESTful v1 API with OpenAPI spec and MCP server, but auth and pricing details were not fetched.",
+    "rate_limit_notes": "Rate Limiting section is listed in navigation, but details are not in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "unknown"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "Required plan: Business, Enterprise, or Advanced Work Management",
+        "source_type": "official_api_docs",
+        "url": "https://developers.smartsheet.com/api/smartsheet/introduction"
+      },
+      {
+        "quoted_snippet": "You'll find SDK code examples alongside REST snippets throughout the API documentation.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.smartsheet.com/api/smartsheet/introduction"
+      },
+      {
+        "quoted_snippet": "Try Smartsheet for free",
+        "source_type": "official_pricing_auth",
+        "url": "https://www.smartsheet.com/pricing"
+      }
+    ],
+    "existing_mcp": "https://developers.smartsheet.com/api/smartsheet/introduction",
+    "id": 79,
+    "main_blocker": "Requires Business, Enterprise, or Advanced Work Management plan; exact auth mechanism details not in fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Exact authentication method details (beyond Tokens nav item and user authorization mention), rate limits, and sandbox availability are not stated.",
+    "one_line": "Smartsheet offers a REST API 2.0, SDKs, webhooks, and MCP server, requiring a Business, Enterprise, or Advanced Work Management plan.",
+    "rate_limit_notes": "Not stated in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "paid_required",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "The V2 API requires an access token to authenticate requests.",
+        "source_type": "official_api_docs",
+        "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/"
+      },
+      {
+        "quoted_snippet": "We use the Authorization Code flow for server-side authorization.",
+        "source_type": "official_api_docs",
+        "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/"
+      },
+      {
+        "quoted_snippet": "This is the current API V2 documentation.",
+        "source_type": "official_api_docs",
+        "url": "https://help.getharvest.com/api-v2/"
+      }
+    ],
+    "id": 80,
+    "main_blocker": "Plan/pricing requirements, rate limits, webhooks, and sandbox availability are not stated in fetched text.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve plan/pricing eligibility, rate limits, webhooks support, and sandbox availability are not stated in fetched text.",
+    "one_line": "Harvest provides a broad HTTP V2 API covering time tracking, projects, invoices, and Forecast, authenticated via Personal Access Tokens or OAuth2.",
+    "rate_limit_notes": "Not stated in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "quoted_snippet": "The Stripe API is organized around REST .",
+        "source_type": "official_api_docs",
+        "url": "https://docs.stripe.com/api"
+      },
+      {
+        "quoted_snippet": "The Stripe API uses API keys to authenticate requests.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.stripe.com/api/authentication"
+      },
+      {
+        "quoted_snippet": "You can use the Stripe API in sandboxes without affecting your live data or interacting with banking networks.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.stripe.com/api"
+      }
+    ],
+    "existing_mcp": "https://mcp.stripe.com",
+    "id": 81,
+    "main_blocker": "None",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "REST API with API key auth, sandbox support, webhooks, broad finance/commerce resources, and an official MCP server.",
+    "rate_limit_notes": "Not specified in provided docs.",
+    "sandbox_available": "yes",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "quoted_snippet": "The Plaid API is JSON over HTTP. Requests are POST requests, and responses are JSON",
+        "source_type": "official_api_docs",
+        "url": "https://plaid.com/docs/api/"
+      },
+      {
+        "quoted_snippet": "Almost all Plaid API endpoints require a client_id and secret .",
+        "source_type": "official_api_docs",
+        "url": "https://plaid.com/docs/api/"
+      },
+      {
+        "quoted_snippet": "Start testing in Sandbox for free",
+        "source_type": "official_pricing_auth",
+        "url": "https://plaid.com/pricing/"
+      }
+    ],
+    "existing_mcp": "Plaid MCP Server",
+    "id": 82,
+    "main_blocker": "None",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "JSON-over-HTTP API using client_id/secret auth, free Sandbox tier, pay-as-you-go signup, webhooks, and broad banking/identity endpoints.",
+    "rate_limit_notes": "Not specified in provided docs.",
+    "sandbox_available": "yes",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0,
+    "evidence": [],
+    "id": 83,
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (202, 404, and empty/thin page responses).",
+    "needs_human": true,
+    "needs_human_reason": "No HTTP 200 documentation content was retrieved for Binance.",
+    "one_line": "Binance API readiness is unknown because no readable HTTP 200 documentation pages were fetched.",
+    "rate_limit_notes": "Not available; no HTTP 200 pages fetched.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0,
+    "evidence": [],
+    "id": 84,
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (empty/thin page, DNS errors, and robots.txt 451).",
+    "needs_human": true,
+    "needs_human_reason": "No HTTP 200 documentation content was retrieved for Paygent Connect.",
+    "one_line": "Paygent Connect API readiness is unknown because no readable HTTP 200 documentation pages were fetched.",
+    "rate_limit_notes": "Not available; no HTTP 200 pages fetched.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0,
+    "evidence": [],
+    "id": 85,
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (empty/thin pages and DNS errors).",
+    "needs_human": true,
+    "needs_human_reason": "No HTTP 200 documentation content was retrieved for iPayX.",
+    "one_line": "iPayX API readiness is unknown because no readable HTTP 200 documentation pages were fetched.",
+    "rate_limit_notes": "Not available; no HTTP 200 pages fetched.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0,
+    "evidence": [],
+    "id": 86,
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (empty/thin pages, 404, and DNS error).",
+    "needs_human": true,
+    "needs_human_reason": "No HTTP 200 documentation content was retrieved for QuickBooks.",
+    "one_line": "QuickBooks API readiness is unknown because no readable HTTP 200 documentation pages were fetched.",
+    "rate_limit_notes": "Not available; no HTTP 200 pages fetched.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [
+      "oauth2"
+    ],
+    "buildability": "unknown",
+    "confidence": 0.45,
+    "evidence": [
+      {
+        "quoted_snippet": "Sign up for a free account to build on the Xero platform.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.xero.com"
+      },
+      {
+        "quoted_snippet": "It utilises the client credentials grant type to provide a simplified, efficient developer experience.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.xero.com"
+      },
+      {
+        "quoted_snippet": "Get Started with Xero's AI Toolkit including OpenAI Agents SDK, MCP Server, LangChain and prompt examples.",
+        "source_type": "official_dev_portal",
+        "url": "https://developer.xero.com"
+      }
+    ],
+    "existing_mcp": "Xero MCP Server (in Xero's AI Toolkit)",
+    "id": 87,
+    "main_blocker": "API overview and OAuth2 guide/limits pages failed as empty/thin pages, leaving API type, breadth, sandbox, and webhooks unconfirmed.",
+    "needs_human": true,
+    "needs_human_reason": "Only the developer portal landing page loaded; API specification, OAuth2 overview, and rate limit pages were empty/thin.",
+    "one_line": "Xero developer portal offers free account signup, client credentials grant, and an MCP server, but API docs failed to load.",
+    "rate_limit_notes": "OAuth2 limits page returned empty_or_thin_page; limits unknown.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "bearer_token"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "Brex APIs use the REST architecture, are defined using the OpenAPI specification and use standard HTTP response codes and verbs.",
+        "source_type": "official_api_docs",
+        "url": "https://developer.brex.com"
+      },
+      {
+        "quoted_snippet": "Sign in to dashboard.brex.com as an account admin or card admin .",
+        "source_type": "official_api_docs",
+        "url": "https://developer.brex.com/docs/authentication/"
+      },
+      {
+        "quoted_snippet": "Brex currently only offers a production API server at https://api.brex.com .",
+        "source_type": "official_api_docs",
+        "url": "https://developer.brex.com/docs/authentication/"
+      }
+    ],
+    "existing_mcp": "Brex MCP (listed in docs sidebar)",
+    "id": 88,
+    "main_blocker": "No sandbox environment (production API only) and requires Brex account admin or card admin approval/token generation.",
+    "needs_human": false,
+    "needs_human_reason": "",
+    "one_line": "OpenAPI-defined REST API with bearer user tokens, webhooks, and broad spend endpoints, but production-only and admin-gated.",
+    "rate_limit_notes": "Not specified in provided docs.",
+    "sandbox_available": "no",
+    "self_serve": "admin_approval",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.1,
+    "evidence": [
+      {
+        "quoted_snippet": "This page uses JavaScript rendering and the HTML response is a shell, not the documentation content.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.ramp.com/developer-api/v1/overview/introduction"
+      }
+    ],
+    "id": 89,
+    "main_blocker": "Fetched Ramp pages are JavaScript-rendered HTML shells pointing to unfetched /llms*.txt and /openapi/developer-api.json paths.",
+    "needs_human": true,
+    "needs_human_reason": "Only JS shell instructions were returned; actual Ramp API auth, self-serve, and endpoint docs were not fetched.",
+    "one_line": "Ramp API readiness is unknown because fetched HTTP 200 pages are JS shells without documentation content.",
+    "rate_limit_notes": "Not available; actual docs not fetched.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0,
+    "evidence": [],
+    "id": 90,
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (HTTP 403 and DNS errors).",
+    "needs_human": true,
+    "needs_human_reason": "No HTTP 200 documentation content was retrieved for PitchBook.",
+    "one_line": "PitchBook API readiness is unknown because no readable HTTP 200 documentation pages were fetched.",
+    "rate_limit_notes": "Not available; no HTTP 200 pages fetched.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "quoted_snippet": "Create and manage notebooks (API)",
+        "source_type": "official_api_docs",
+        "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
+      },
+      {
+        "quoted_snippet": "Generate podcasts (API method)",
+        "source_type": "official_api_docs",
+        "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
+      },
+      {
+        "quoted_snippet": "Get licenses for Gemini Notebook for business",
+        "source_type": "official_api_docs",
+        "url": "https://cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview"
+      }
+    ],
+    "id": 91,
+    "main_blocker": "Fetched NotebookLM Enterprise overview only shows sidebar API page titles without auth, protocol, or licensing details.",
+    "needs_human": true,
+    "needs_human_reason": "Auth methods, API protocol, endpoint breadth, and self-serve licensing for Gemini Notebook for business are not stated in the fetched HTTP 200 text.",
+    "one_line": "Gemini Notebook for business (NotebookLM Enterprise) lists notebook, source, audio overview, and podcast API docs in its nav, without auth or protocol details in fetched text.",
+    "rate_limit_notes": "Not stated in provided HTTP 200 text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "unknown",
+    "api_type": "unknown",
+    "auth_methods": [],
+    "buildability": "unknown",
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "quoted_snippet": "Otter MCP server",
+        "source_type": "official_pricing_auth",
+        "url": "https://otter.ai/pricing"
+      },
+      {
+        "quoted_snippet": "Otter API & Webhooks",
+        "source_type": "official_pricing_auth",
+        "url": "https://otter.ai/pricing"
+      },
+      {
+        "quoted_snippet": "Custom pricing",
+        "source_type": "official_pricing_auth",
+        "url": "https://otter.ai/pricing"
+      }
+    ],
+    "existing_mcp": "Otter MCP server (listed under Basic Free plan on otter.ai/pricing)",
+    "id": 92,
+    "main_blocker": "Help Center docs returned HTTP 403 and docs/developers domains failed DNS; pricing page gates Otter API & Webhooks to Enterprise without auth or endpoint specs.",
+    "needs_human": true,
+    "needs_human_reason": "API/MCP documentation failed to fetch (403/DNS errors), and pricing page does not state auth methods, API type, or endpoint breadth.",
+    "one_line": "Otter.ai lists an Otter MCP server on its free Basic plan and gates Otter API & Webhooks to Enterprise (Custom pricing), while API docs failed to fetch.",
+    "rate_limit_notes": "Not stated in provided HTTP 200 text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "Generate an API key and make your first call in minutes.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.fathom.ai/"
+      },
+      {
+        "quoted_snippet": "Set up a webhook for your meetings.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.fathom.ai/"
+      },
+      {
+        "quoted_snippet": "Build a Fathom integration that other users can install.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.fathom.ai/"
+      }
+    ],
+    "existing_mcp": "Fathom MCP (documented in MCP section on developers.fathom.ai and pricing page)",
+    "id": 93,
+    "main_blocker": "None for basic access; specific endpoint list and rate limits are on linked subpages not fetched here.",
+    "needs_human": false,
+    "needs_human_reason": "N/A - API key and OAuth auth, free self-serve plan, webhooks, SDKs, and MCP are documented.",
+    "one_line": "Fathom offers an API with API key and OAuth support, webhooks, TypeScript/Python SDKs, MCP support, and a free-forever plan.",
+    "rate_limit_notes": "Not stated in provided HTTP 200 text.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "narrow",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "quoted_snippet": "Peer-reviewed research, one API call away.",
+        "source_type": "official_dev_portal",
+        "url": "https://consensus.app/home/api/"
+      },
+      {
+        "quoted_snippet": "Create API key",
+        "source_type": "official_dev_portal",
+        "url": "https://consensus.app/home/api/"
+      },
+      {
+        "quoted_snippet": "GET /v1/search",
+        "source_type": "official_dev_portal",
+        "url": "https://consensus.app/home/api/"
+      }
+    ],
+    "id": 94,
+    "main_blocker": "API documentation (/docs/) returned HTTP 403 and pricing page lacks API plan or free-tier details.",
+    "needs_human": true,
+    "needs_human_reason": "Docs returned 403 and pricing page lacks API tier details; self-serve API availability, full endpoint list, and auth header format need verification.",
+    "one_line": "Consensus advertises a REST API (GET /v1/search) with API key creation on its API page, but its docs returned 403 and pricing details were missing.",
+    "rate_limit_notes": "Not stated in provided HTTP 200 text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "POST https://platform.reducto.ai /parse",
+        "source_type": "official_api_docs",
+        "url": "https://docs.reducto.ai/api-reference/parse"
+      },
+      {
+        "quoted_snippet": "Free $150 in free usage",
+        "source_type": "official_pricing_auth",
+        "url": "https://reducto.ai/pricing"
+      },
+      {
+        "quoted_snippet": "Each capability is available as a standalone API endpoint or composed into pipelines.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.reducto.ai/overview"
+      }
+    ],
+    "existing_mcp": "Reducto MCP server (listed under Developer tools on docs.reducto.ai/overview)",
+    "id": 95,
+    "main_blocker": "API authentication method (e.g., API key or bearer token) is not explicitly shown in the fetched pages.",
+    "needs_human": true,
+    "needs_human_reason": "Fetched HTTP 200 pages do not explicitly state the API authentication mechanism.",
+    "one_line": "Reducto provides a broad REST document API (Parse, Extract, Split, Classify, Edit, Pipelines, Webhooks), SDKs, CLI, and MCP server with $150 free self-serve usage; API auth details were not in fetched text.",
+    "rate_limit_notes": "Standard concurrency limits: 500 concurrent pages (r-1) and 50 (r-1 mini) in US, half in EU; dedicated Rate limits page exists.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "broad",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "other"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "quoted_snippet": "Learn how to programmatically interact with Devin using our REST APIs",
+        "source_type": "official_api_docs",
+        "url": "https://docs.devin.ai/api-reference/overview"
+      },
+      {
+        "quoted_snippet": "Create a service user and make your first API call in minutes.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.devin.ai/api-reference/overview"
+      },
+      {
+        "quoted_snippet": "Service User API Keys (Enterprise) [Beta]",
+        "source_type": "official_api_docs",
+        "url": "https://docs.devin.ai/api-reference/overview"
+      }
+    ],
+    "existing_mcp": "Devin MCP and DeepWiki MCP (listed in docs.devin.ai navigation)",
+    "id": 96,
+    "main_blocker": "Pricing and whether a paid plan is required for Teams/Enterprise API access are not stated in the fetched docs.",
+    "needs_human": true,
+    "needs_human_reason": "Self-serve pricing/plan requirements and webhook support are not stated in the fetched documentation.",
+    "one_line": "Devin offers broad REST APIs authenticated via service user API keys and personal access tokens plus MCP support, though pricing and self-serve plan requirements are not in fetched docs.",
+    "rate_limit_notes": "Not stated in provided HTTP 200 text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key"
+    ],
+    "buildability": "ready_with_caveats",
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "quoted_snippet": "Generate images and videos through one authenticated, asynchronous API.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.higgsfield.ai/"
+      },
+      {
+        "quoted_snippet": "Create and manage server-side credentials in Higgsfield Console.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.higgsfield.ai/"
+      },
+      {
+        "quoted_snippet": "Submit a request to a model endpoint, then poll for the result or receive a webhook when processing finishes.",
+        "source_type": "official_api_docs",
+        "url": "https://docs.higgsfield.ai/"
+      }
+    ],
+    "existing_mcp": "Higgsfield MCP (mentioned on higgsfield.ai and higgsfield.ai/cli)",
+    "id": 97,
+    "main_blocker": "Credit pricing and whether free API credits are available are not stated in the fetched pages.",
+    "needs_human": true,
+    "needs_human_reason": "Pricing and free vs. paid self-serve requirements for API credits are not explicitly stated in the fetched HTTP 200 text.",
+    "one_line": "Higgsfield provides an asynchronous REST API for image and video generation with API key credentials, webhooks, Python/TypeScript SDKs, CLI, and MCP.",
+    "rate_limit_notes": "Dedicated Rate limits doc page exists in sidebar; specific limits not shown in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "unknown",
+    "webhooks_supported": "yes"
+  },
+  {
+    "api_breadth": "narrow",
+    "api_type": "cli_only",
+    "auth_methods": [],
+    "buildability": "ready_now",
+    "confidence": 0.95,
+    "evidence": [
+      {
+        "quoted_snippet": "This is a command-line interface (CLI) for [mermaid](https://mermaid.js.org/).",
+        "source_type": "public_github",
+        "url": "https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md"
+      },
+      {
+        "quoted_snippet": "npm install -g @mermaid-js/mermaid-cli",
+        "source_type": "public_github",
+        "url": "https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md"
+      },
+      {
+        "quoted_snippet": "Command line tool for the Mermaid library",
+        "source_type": "public_github",
+        "url": "https://github.com/mermaid-js/mermaid-cli"
+      }
+    ],
+    "id": 98,
+    "main_blocker": "Local CLI tool only (mmdc); no hosted API or webhooks.",
+    "needs_human": false,
+    "needs_human_reason": "N/A - open-source MIT CLI tool clearly documented in README.",
+    "one_line": "Mermaid CLI (mmdc) is a free, MIT-licensed open-source command-line tool installed via npm or Docker to render Mermaid diagrams to SVG, PNG, or PDF.",
+    "rate_limit_notes": "None (local CLI execution).",
+    "sandbox_available": "no",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "no"
+  },
+  {
+    "api_breadth": "narrow",
+    "api_type": "rest",
+    "auth_methods": [
+      "api_key",
+      "bearer_token"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "Get transcripts, search videos, browse channels, and extract playlists via REST API or YouTube MCP — at scale.",
+        "source_type": "official_dev_portal",
+        "url": "https://transcriptapi.com/"
+      },
+      {
+        "quoted_snippet": "Authorization: Bearer API_KEY",
+        "source_type": "official_dev_portal",
+        "url": "https://transcriptapi.com/"
+      },
+      {
+        "quoted_snippet": "Get Started Free",
+        "source_type": "official_dev_portal",
+        "url": "https://transcriptapi.com/"
+      }
+    ],
+    "existing_mcp": "YouTube MCP (TranscriptAPI MCP integration)",
+    "id": 99,
+    "main_blocker": "None for integration; /pricing rendered homepage copy without detailed credit bundle prices.",
+    "needs_human": false,
+    "needs_human_reason": "N/A - REST endpoints, Bearer API key auth, free start, and MCP support are explicitly documented.",
+    "one_line": "TranscriptAPI offers a REST API and YouTube MCP server for YouTube transcripts, search, channels, and playlists using Bearer API key auth and free self-serve start.",
+    "rate_limit_notes": "Credit-based billing noted (1 credit per transcript/search request); rate limits not stated in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  },
+  {
+    "api_breadth": "moderate",
+    "api_type": "rest",
+    "auth_methods": [
+      "bearer_token"
+    ],
+    "buildability": "ready_now",
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "quoted_snippet": "The Grain API lets you read and manage recordings, highlights, uploads, and more.",
+        "source_type": "official_api_docs",
+        "url": "https://developers.grain.com/"
+      },
+      {
+        "quoted_snippet": "Authorization: Bearer grain_pat_example123",
+        "source_type": "official_api_docs",
+        "url": "https://developers.grain.com/"
+      },
+      {
+        "quoted_snippet": "Free forever for individuals.",
+        "source_type": "official_pricing_auth",
+        "url": "https://grain.com/pricing"
+      }
+    ],
+    "existing_mcp": "Grain MCP Docs (linked on developers.grain.com and MCP Server & API on grain.com)",
+    "id": 100,
+    "main_blocker": "None for initial PAT-based integration; rate limits and full hook/endpoint details are on linked doc pages.",
+    "needs_human": false,
+    "needs_human_reason": "N/A - free self-serve plan, Bearer PAT auth, REST endpoint format, and MCP support are explicitly documented.",
+    "one_line": "Grain offers a v2 REST API with Personal Access Token Bearer auth, Hooks/Uploads pages, and an MCP server alongside a free-forever individual plan.",
+    "rate_limit_notes": "Dedicated Rate Limits page listed in docs navigation; exact limits not shown in fetched text.",
+    "sandbox_available": "unknown",
+    "self_serve": "free_self_serve",
+    "webhooks_supported": "unknown"
+  }
+]

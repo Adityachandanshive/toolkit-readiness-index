@@ -1,0 +1,33 @@
+{
+  "url": "https://api.slack.com/robots.txt",
+  "final_url": "https://api.slack.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain;charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:34 GMT",
+    "server": "Apache",
+    "vary": "Accept-Encoding",
+    "content-type": "text/plain;charset=utf-8",
+    "last-modified": "Wed, 25 Nov 2026 22:22:13 GMT",
+    "x-slack-unique-id": "560b32aa-c091-487b-93b4-d35034e185d5",
+    "x-frame-options": "SAMEORIGIN",
+    "via": "1.1 slack-prod.tinyspeck.com, ingress-www-iad-external-prod-04bad5e08c400e391,ingress-edge-bom-prod-0526e03ccaa650e82",
+    "content-encoding": "gzip",
+    "content-length": "231",
+    "x-envoy-upstream-service-time": "203",
+    "x-backend": "main_normal",
+    "x-server": "slack-www-hhvm-main-iad-zejbv0a75ug4",
+    "x-slack-shared-secret-outcome": "no-match",
+    "x-edge-backend": "envoy-www",
+    "timing-allow-origin": "*",
+    "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, quic=\":443\"; ma=2592000",
+    "x-slack-edge-shared-secret-outcome": "no-match"
+  },
+  "fetched_at": "2026-11-26T13:21:34+00:00",
+  "content_hash": "928637fc6a9c55b198460c6f886b73f3911fd90e10cbb7ad2d931c042cbe4064",
+  "raw_len": 528,
+  "text_len": 528,
+  "text": "User-agent: *\nDisallow: /messages\nDisallow: /quickstart\nDisallow: /go/\nDisallow: /unsub/\nDisallow: /answers/\nDisallow: /help/requests/new?app_id=*\nDisallow: /what-is-slack\nDisallow: /lp/three\nDisallow: /documents/slack_pilot_dpa\nDisallow: /openid\nDisallow: /oauth\nDisallow: /careers/\nDisallow: /join/shared_invite\nDisallow: /files-pri/\n\nSitemap: https://slack.com/sitemap.xml\nSitemap: https://slack.com/sitemap_marketplace.xml\nSitemap: https://slack.com/sitemaps/blog/news/sitemap.xml\nSitemap: https://slack.com/sitemap_help.xml",
+  "error": null,
+  "robots_allowed": true
+}

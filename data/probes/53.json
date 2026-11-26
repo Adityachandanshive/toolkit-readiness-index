@@ -1,0 +1,58 @@
+{
+  "app_id": 53,
+  "app": "Ahrefs",
+  "probed_at": "2026-11-26T13:27:21+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.ahrefs.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": true
+    },
+    {
+      "url": "https://ahrefs.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://ahrefs.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://ahrefs.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.ahrefs.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.ahrefs.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://ahrefs.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://ahrefs.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.ahrefs.com/v3/subscription-info/limits-and-usage",
+    "final_url": "https://api.ahrefs.com/v3/subscription-info/limits-and-usage",
+    "http_status": 403,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:21+00:00"
+  },
+  "github_mcp_repos": []
+}

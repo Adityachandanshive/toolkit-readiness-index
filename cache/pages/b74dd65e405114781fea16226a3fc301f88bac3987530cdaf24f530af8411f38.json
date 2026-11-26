@@ -1,0 +1,32 @@
+{
+  "url": "https://developer.helpscout.com/.well-known/openid-configuration",
+  "final_url": "https://developer.helpscout.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "content-length": "2449",
+    "connection": "keep-alive",
+    "cache-control": "max-age=604800",
+    "content-encoding": "gzip",
+    "last-modified": "Thu, 19 Nov 2026 15:22:27 GMT",
+    "x-amz-version-id": "yKaw5IVarRfZePl1GyW6.hOulNAjgPTq",
+    "etag": "\"21b7aa7c5cee026863d562af46f62a9d\"",
+    "x-amz-error-code": "NoSuchKey",
+    "x-amz-error-message": "The specified key does not exist.",
+    "x-amz-error-detail-key": ".well-known/openid-configuration",
+    "date": "Thu, 26 Nov 2026 13:27:00 GMT",
+    "server": "AmazonS3",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 8c87976351380f413868ecd964942a70.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P2",
+    "x-amz-cf-id": "rsO56IlFF6BWu5nSbjKrTmHiNKjG7CxE9wTzsxKR2wM8NNurUCXbJA=="
+  },
+  "fetched_at": "2026-11-26T13:27:00+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

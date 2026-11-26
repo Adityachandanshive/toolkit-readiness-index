@@ -1,0 +1,33 @@
+{
+  "url": "https://plaid.com/.well-known/openid-configuration",
+  "final_url": "https://plaid.com/.well-known/openid-configuration/",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "AmazonS3",
+    "date": "Thu, 26 Nov 2026 13:27:38 GMT",
+    "last-modified": "Wed, 25 Nov 2026 19:33:28 GMT",
+    "x-amz-version-id": "rgD4iLDFCmHFUC7pUNSikIZ5bz0pgj6o",
+    "set-cookie": "locale=%7B%22localeCode%22%3A%22en-us%22%2C%22countryRegionName%22%3A%22Maharashtra%22%2C%22countryCode%22%3A%22IN%22%2C%22intrinsicLocale%22%3A%22na%22%2C%22acceptLanguageLocaleCode%22%3Anull%7D; Domain=plaid.com; Path=/",
+    "content-encoding": "gzip",
+    "etag": "W/\"338ec834f21a206eac31cd53842a5c2f\"",
+    "vary": "Accept-Encoding",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 b11602e4307304822af22e793da66796.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS53-P4",
+    "x-amz-cf-id": "su5Amf8sHoA4Ejwjov4DmDOEB-ciJ5gUOV7L99BavNL5uknXsp5lTg==",
+    "age": "2",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "cross-origin-opener-policy": "same-origin-allow-popups"
+  },
+  "fetched_at": "2026-11-26T13:27:38+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

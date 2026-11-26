@@ -1,0 +1,29 @@
+{
+  "url": "https://developers.intercom.com/v3/api-docs",
+  "final_url": "https://developers.intercom.com/v3/api-docs",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:26:55 GMT",
+    "vary": "Cookie, Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 2db45fca30e32290ada6a535979e28fa.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "OP6I-QsPWJDs5fgbcjPchFCadefun6KK--8Qp6tMQj73Uch5tsRB0w==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-amzn-requestid": "58308a04-0fef-45eb-a050-b76053917f4b",
+    "x-amzn-trace-id": "Root=1-6b08339f-191fea3c346258106c7a470b;Parent=03ab35257045353e;Sampled=0;Lineage=1:cc894ebc:0",
+    "x-cache": "Error from cloudfront",
+    "x-request-id": "cds-3072d8ae-8029-4fca-8083-07ddbb1b4e24",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:26:55+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

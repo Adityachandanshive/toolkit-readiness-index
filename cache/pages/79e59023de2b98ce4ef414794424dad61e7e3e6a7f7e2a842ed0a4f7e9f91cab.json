@@ -1,0 +1,27 @@
+{
+  "url": "https://docs.reducto.ai/llms.txt",
+  "final_url": "https://docs.reducto.ai/llms.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:28:48 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HISHw6r7fbfOHTFRCM7%2FDk%2FD9z84kvbpzBvbZqgCLMdGm1wPYHiZS9BjL9oeK2Lnm%2FD3Oqyrn7%2Fef1sxgO5XmuOvw3t28oXP03IqQHTwXOKQCDPa4t7tz5HjPl%2FhrBIgCw%3D%3D\"}]}",
+    "etag": "W/\"5bdccc52a4abf2a08e8cae630991dbb7\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093d059e5f77fc-BOM"
+  },
+  "fetched_at": "2026-11-26T13:28:47+00:00",
+  "content_hash": "9f59531193de179e8564bdeae31f36c5743d0ae20c5a3f43ece5213a7f9f6151",
+  "raw_len": 3339,
+  "text_len": 3339,
+  "text": "# Reducto Documentation\n\nReducto turns PDFs, spreadsheets, images, and office files into structured data.\n\nFull documentation (discoverable current pages, one document): https://docs.reducto.ai/llms-full.txt\n\n## Pages\n\n- [Reducto Documentation](https://docs.reducto.ai/index.md) — Reducto is the agentic document platform for AI teams who need production-grade document processing at enterprise scale.\n- [Reducto API Reference for Coding Agents](https://docs.reducto.ai/agent-guide/index.md) — Compact reference for AI coding agents integrating Reducto\n- [Api Reference](https://docs.reducto.ai/api-reference/llms.txt)\n- [Classify](https://docs.reducto.ai/classify/llms.txt)\n- [Reducto CLI](https://docs.reducto.ai/cli/index.md) — Access Reducto from your terminal.\n- [Configs](https://docs.reducto.ai/configs/llms.txt)\n- [Contextual Schema Optimization](https://docs.reducto.ai/contextual-schema-optimization/llms.txt)\n- [Cookbooks](https://docs.reducto.ai/cookbooks/llms.txt)\n- [Editing](https://docs.reducto.ai/editing/llms.txt)\n- [Enterprise](https://docs.reducto.ai/enterprise/llms.txt)\n- [Extract](https://docs.reducto.ai/extract/llms.txt)\n- [Extraction](https://docs.reducto.ai/extraction/llms.txt)\n- [Faq](https://docs.reducto.ai/faq/llms.txt)\n- [Reducto MCP Server](https://docs.reducto.ai/mcp-server/index.md) — Connect AI agents to Reducto via the Model Context Protocol.\n- [Reducto Office](https://docs.reducto.ai/office/llms.txt)\n- [Overview](https://docs.reducto.ai/overview/index.md) — The agentic document platform for leading AI teams\n- [Parse](https://docs.reducto.ai/parse/llms.txt)\n- [API Quickstart](https://docs.reducto.ai/quickstart/index.md) — Parse your first document with Reducto in 5 minutes.\n- [Recipes](https://docs.reducto.ai/recipes/llms.txt)\n- [Reference](https://docs.reducto.ai/reference/llms.txt)\n- [Sdk](https://docs.reducto.ai/sdk/llms.txt)\n- [Security](https://docs.reducto.ai/security/llms.txt)\n- [Split](https://docs.reducto.ai/split/index.md) — Divide documents into logical sections for targeted processing\n- [Account & Settings](https://docs.reducto.ai/studio-account/index.md) — Manage API keys, usage, billing, and organization settings in Reducto Studio\n- [Deploying to Production](https://docs.reducto.ai/studio-deploy-pipeline/index.md) — Publish pipelines, integrate with API, and monitor production usage\n- [Edit Pipeline](https://docs.reducto.ai/studio-edit/index.md) — Fill forms and modify documents with natural language instructions in Reducto Studio\n- [Extract Pipeline](https://docs.reducto.ai/studio-extract/index.md) — Pull specific fields from documents as structured JSON in Reducto Studio\n- [Parse Pipeline](https://docs.reducto.ai/studio-parse/index.md) — Turn documents into structured data in Studio\n- [Studio Quickstart](https://docs.reducto.ai/studio-quickstart/index.md) — Build and deploy your first document workflow in Reducto Studio.\n- [Roles & Permissions](https://docs.reducto.ai/studio-roles-permissions/index.md) — Organization roles in Reducto Studio and what each role can do\n- [Split Pipeline](https://docs.reducto.ai/studio-split/index.md) — Divide documents into sections for targeted workflows in Studio\n- [Upload](https://docs.reducto.ai/upload/llms.txt)\n- [V](https://docs.reducto.ai/v/llms.txt)\n- [Workflows](https://docs.reducto.ai/workflows/llms.txt)\n",
+  "error": null,
+  "robots_allowed": true
+}

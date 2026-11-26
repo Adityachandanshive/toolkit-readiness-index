@@ -1,0 +1,94 @@
+{
+  "id": 90,
+  "app": "PitchBook",
+  "hint": "pitchbook.com (research API)",
+  "category": "Finance and Fintech",
+  "one_line": "PitchBook has no accessible HTTP 200 API docs and returned 404 on api.pitchbook.com, leaving all API attributes unknown.",
+  "auth_methods": [],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "No HTTP 200 documentation pages exist and Stage 3 probe returned 404 on api.pitchbook.com.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Unknown (no docs available).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "pitchbook",
+    "source": "https://docs.composio.dev/toolkits/pitchbook",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.1,
+  "evidence": [],
+  "fetch_failures": [
+    {
+      "url": "https://pitchbook.com/products/direct-data/api",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:34+00:00"
+    },
+    {
+      "url": "https://developer.pitchbook.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:35+00:00"
+    },
+    {
+      "url": "https://pitchbook.com",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:39+00:00"
+    },
+    {
+      "url": "https://docs.pitchbook.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:40+00:00"
+    },
+    {
+      "url": "https://developers.pitchbook.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:41+00:00"
+    },
+    {
+      "url": "https://pitchbook.com/docs",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:43+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "No HTTP 200 documentation content or Stage 3 probe signals were retrieved for PitchBook.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 0,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 0
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "No readable HTTP 200 documentation pages fetched (HTTP 403 and DNS errors).",
+    "confidence": 0.1
+  },
+  "pass2_notes": "Confirmed Pass 1: no HTTP 200 docs in cache and Stage 3 probes gave no OpenAPI, OAuth, or WWW-Authenticate signals."
+}

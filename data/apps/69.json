@@ -1,0 +1,117 @@
+{
+  "id": 69,
+  "app": "Datadog",
+  "hint": "docs.datadoghq.com/api",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Datadog offers a broad REST API with DD-API-KEY/DD-APPLICATION-KEY and OAuth2 auth, webhooks, a Free Trial, and an official MCP Server.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Datadog MCP Server",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Only a Free Trial is confirmed in the fetched excerpts; paid plan requirements and numeric rate limits were not fetched.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limits page is linked in the API docs navigation; numeric limits are not in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "datadog",
+    "source": "https://docs.composio.dev/toolkits/datadog",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://docs.datadoghq.com/api/latest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:03+00:00",
+      "quoted_snippet": "Authenticate to the API with an API key using the header DD-API-KEY .",
+      "content_hash": "efe038010df2f2d4b21a57be8973b813963cda6d203b58ab65467654cc81257c"
+    },
+    {
+      "url": "https://docs.datadoghq.com/api/latest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:03+00:00",
+      "quoted_snippet": "Overview Authorization Scopes for OAuth Clients",
+      "content_hash": "efe038010df2f2d4b21a57be8973b813963cda6d203b58ab65467654cc81257c"
+    },
+    {
+      "url": "https://docs.datadoghq.com/api/latest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:03+00:00",
+      "quoted_snippet": "GET STARTED FREE Free Trial",
+      "content_hash": "efe038010df2f2d4b21a57be8973b813963cda6d203b58ab65467654cc81257c"
+    },
+    {
+      "url": "https://docs.datadoghq.com/api/latest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:03+00:00",
+      "quoted_snippet": "Datadog API Reference For AI agents: A markdown version of this page is available",
+      "content_hash": "efe038010df2f2d4b21a57be8973b813963cda6d203b58ab65467654cc81257c"
+    },
+    {
+      "url": "https://docs.datadoghq.com/api/latest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:03+00:00",
+      "quoted_snippet": "Extensibility OpenTelemetry integrations IDE Plugins MCP Server Agent Directory Datadog Apps API Marketplace",
+      "content_hash": "efe038010df2f2d4b21a57be8973b813963cda6d203b58ab65467654cc81257c"
+    },
+    {
+      "url": "https://docs.datadoghq.com/api/latest/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:05+00:00",
+      "quoted_snippet": "Authentication - Datadog API",
+      "content_hash": "47da32f9f5bbd4ea6f7256c8e018ee52d43ea36c714911ceebb5e6ba77929d01"
+    },
+    {
+      "url": "https://docs.datadoghq.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:45+00:00",
+      "quoted_snippet": "Instrument your applications with Datadog using the Pup CLI or the Datadog MCP Server.",
+      "content_hash": "8ff3b1c680181e2647b19c4cae6dde09285ddf813da5ebd2374c619d70939118"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Pricing page not fetched to determine whether permanent free API access exists beyond the Free Trial.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 72,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 72
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP Server listed in platform navigation",
+    "buildability": "unknown",
+    "main_blocker": "Fetched pages only captured top site navigation; API protocol, auth methods, endpoints, and pricing were truncated.",
+    "confidence": 0.2
+  },
+  "pass2_notes": "Refuted Pass 1 unknowns using targeted API docs and llms.txt confirming REST API, API/Application key + OAuth2 auth, Free Trial CTA, webhooks, and official MCP server.; Pass 1 marked self_serve, api_type, api_breadth, and buildability 'unknown' and auth_methods=[] due to nav-only truncation; targeted docs resolve them."
+}

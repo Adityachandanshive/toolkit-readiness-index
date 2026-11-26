@@ -1,0 +1,126 @@
+{
+  "id": 82,
+  "app": "Plaid",
+  "hint": "plaid.com/docs",
+  "category": "Finance and Fintech",
+  "one_line": "Plaid offers a broad, self-serve REST API with free Sandbox testing, webhooks, $0/mo Pay-as-you-go tier, and an official MCP server.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Plaid MCP Server",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Not detailed in provided excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "plaid",
+    "source": "https://docs.composio.dev/toolkits/plaid",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://plaid.com/docs/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:26+00:00",
+      "quoted_snippet": "To gain access to the Plaid API, create an account on the Plaid Dashboard .",
+      "content_hash": "8a8f52d19bad2ef244a906dbd8e3f191e8179e64bb0a26634834487ffafff9e5"
+    },
+    {
+      "url": "https://plaid.com/docs/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:26+00:00",
+      "quoted_snippet": "The Plaid API is specified in our Plaid OpenAPI GitHub repo .",
+      "content_hash": "8a8f52d19bad2ef244a906dbd8e3f191e8179e64bb0a26634834487ffafff9e5"
+    },
+    {
+      "url": "https://plaid.com/docs/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:26+00:00",
+      "quoted_snippet": "Plug me in via the Plaid MCP Server .",
+      "content_hash": "8a8f52d19bad2ef244a906dbd8e3f191e8179e64bb0a26634834487ffafff9e5"
+    },
+    {
+      "url": "https://plaid.com/docs/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:26+00:00",
+      "quoted_snippet": "The Plaid API is JSON over HTTP. Requests are POST requests, and responses are JSON",
+      "content_hash": "8a8f52d19bad2ef244a906dbd8e3f191e8179e64bb0a26634834487ffafff9e5"
+    },
+    {
+      "url": "https://plaid.com/docs/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:26+00:00",
+      "quoted_snippet": "Almost all Plaid API endpoints require a client_id and secret .",
+      "content_hash": "8a8f52d19bad2ef244a906dbd8e3f191e8179e64bb0a26634834487ffafff9e5"
+    },
+    {
+      "url": "https://plaid.com/docs/quickstart/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:29+00:00",
+      "quoted_snippet": "Today we'll start in the Sandbox environment.",
+      "content_hash": "2840ecaffdd0d549d675c193e87b9f2f6444041b12fc6a3733362f8757e962b3"
+    },
+    {
+      "url": "https://plaid.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:32+00:00",
+      "quoted_snippet": "Get started for free $0/month, pay-as-you-go.",
+      "content_hash": "526504eb395f19a8dfdefe2f7f9474d8f34071705f9e310daf3141c1eb307520"
+    },
+    {
+      "url": "https://plaid.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:32+00:00",
+      "quoted_snippet": "Start testing in Sandbox for free",
+      "content_hash": "526504eb395f19a8dfdefe2f7f9474d8f34071705f9e310daf3141c1eb307520"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Plaid MCP Server",
+    "buildability": "ready_now",
+    "main_blocker": "None",
+    "confidence": 0.95
+  },
+  "pass2_notes": "Confirmed self-serve Dashboard signup for client_id/secret, free Sandbox, Pay-as-you-go ($0/mo, no monthly minimum) for core products, webhooks, REST/OpenAPI architecture, and official Plaid MCP Server.; Pass 1 listed existing_mcp as 'Plaid MCP Server' without the 'official:' prefix."
+}

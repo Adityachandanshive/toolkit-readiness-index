@@ -1,0 +1,31 @@
+{
+  "url": "https://developer.larksuite.com/robots.txt",
+  "final_url": "https://developer.larksuite.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "content-type": "text/plain",
+    "cache-control": "no-store",
+    "x-tt-trace-host": "014e0293b65ae213a4d47895414c9d0f75c6b2f02f436c4a1f4aa20889d57ae01273ae9bef0aecc16bcbc5361988eb48872abcf51e4dcaf67c87e93b9bcfd38cfb",
+    "x-tt-trace-id": "00-26112621221768FE1025DB2EFBD18615-43D1890D632F4B92-00",
+    "server": "TLB",
+    "x-tt-logid": "2026112621221768FE1025DB2EFBD18615",
+    "content-encoding": "gzip",
+    "date": "Thu, 26 Nov 2026 13:22:17 GMT",
+    "content-length": "139",
+    "x-cache": "TCP_MISS from a23-55-244-4.deploy.akamaitechnologies.com (AkamaiGHost/22.7.1-d04eda59fc1d0839d0412c36284b9f37) (-)",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding",
+    "x-tt-trace-tag": "id=16;cdn-cache=miss;type=dyn",
+    "server-timing": "cdn-cache; desc=MISS, edge; dur=336, origin; dur=621",
+    "x-origin-response-time": "957,23.55.244.4",
+    "x-akamai-request-id": "ae90236"
+  },
+  "fetched_at": "2026-11-26T13:22:17+00:00",
+  "content_hash": "50dada90bc4ade06304b6e7c9fcc2fdaa30662831c4ea44f5a3a0650588dd14a",
+  "raw_len": 320,
+  "text_len": 320,
+  "text": "User-agent: *\nAllow: /share/*\nAllow: /docx/*\nAllow: /docs/*\nAllow: /sheets/*\nAllow: /sheet/*\nAllow: /file/*\nAllow: /wiki/*\nAllow: /mindnotes/*\nAllow: /mindnote/*\nAllow: /slides/*\nAllow: /slide/*\nAllow: /wiki_home/*\nAllow: /base/*\nAllow: /space/*\nAllow: /drive/*\nAllow: /doc/*\nDisallow: /api/*\nAllow: /bitable/*\nAllow: /\n",
+  "error": null,
+  "robots_allowed": true
+}

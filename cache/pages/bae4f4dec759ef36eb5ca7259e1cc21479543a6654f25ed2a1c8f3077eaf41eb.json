@@ -1,0 +1,30 @@
+{
+  "url": "https://www.squarespace.com/robots.txt",
+  "final_url": "https://www.squarespace.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain;charset=utf-8",
+  "headers": {
+    "accept-ranges": "bytes",
+    "age": "59243",
+    "content-encoding": "gzip",
+    "content-length": "734",
+    "content-type": "text/plain;charset=utf-8",
+    "date": "Wed, 25 Nov 2026 20:55:08 GMT",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "pragma": "cache",
+    "server": "Squarespace",
+    "set-cookie": "crumb=BbBx2FGKruAXZmQ2N2MzOTgyMzNmZmI1NjQ3MzBhNzE5NGMyODdm;Secure;Path=/, SS_MID=3d400bbd-bcaa-4f93-9ee3-64463e465f83;Path=/;Domain=.squarespace.com;Expires=Tue, 21 Dec 2027 13:22:32 GMT",
+    "strict-transport-security": "max-age=15552000",
+    "surrogate-key": "robots-txt website-5134cbefe4b0c6fb04df8065",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff, nosniff",
+    "x-contextid": "6XfSfNz9/7I3S6RKR"
+  },
+  "fetched_at": "2026-11-26T13:22:33+00:00",
+  "content_hash": "2280dba517d015842f2e97870bf9c17952ac25fec56b9685637501e839d8ca3b",
+  "raw_len": 2379,
+  "text_len": 2379,
+  "text": "# Squarespace Robots Txt\n\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: aiHitBot\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: DuckAssistBot\nUser-agent: FacebookBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: img2dataset\nUser-agent: Meta-ExternalAgent\nUser-agent: MyCentralAIScraperBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: Quora-Bot\nUser-agent: TikTokSpider\nUser-agent: YouBot\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nUser-agent: AdsBot-Google-Mobile-Apps\nUser-agent: *\nDisallow: /config\nDisallow: /search\nDisallow: /account$\nDisallow: /account/\nDisallow: /commerce/digital-download/\nDisallow: /api/\nAllow: /api/ui-extensions/\nDisallow: /static/\nDisallow:/*?author=*\nDisallow:/*&author=*\nDisallow:/*?tag=*\nDisallow:/*&tag=*\nDisallow:/*?month=*\nDisallow:/*&month=*\nDisallow:/*?view=*\nDisallow:/*&view=*\nDisallow:/*?format=json\nDisallow:/*&format=json\nDisallow:/*?format=page-context\nDisallow:/*&format=page-context\nDisallow:/*?format=main-content\nDisallow:/*&format=main-content\nDisallow:/*?format=json-pretty\nDisallow:/*&format=json-pretty\nDisallow:/*?format=ical\nDisallow:/*&format=ical\nDisallow:/*?reversePaginate=*\nDisallow:/*&reversePaginate=*\n\n# WWW Additions\n# WWW Additions\n\nAllow: /commerce$\nAllow: /commerce/\nAllow: /api/taxonomy$\nAllow: /api/taxonomy/\nAllow: /api/template-taxonomy-service$\nAllow: /api/template-taxonomy-service/\nAllow: /api/billing$\nAllow: /api/billing/\nAllow: /templates$\nAllow: /templates/\nAllow: /tour$\nAllow: /tour/\nAllow: /api/v1/marketplace/designers/?page=*\nAllow: /api/v1/marketplace/designers/*/$\nAllow: /api/extensions/1.0/extensions\nAllow: /api/extensions/1.0/extensions/\nDisallow: /offers$\nDisallow: /offers/*\nDisallow: /press-coverage/?offset=*\nDisallow: /beta-flag$\nDisallow: /beta-flag/\nDisallow: /typography$\nDisallow: /typography/\nDisallow: /archived$\nDisallow: /archived/\nDisallow: /noindex$\nDisallow: /noindex/\nDisallow: /api/1/performance/records\nDisallow: /api/1/performance/settings\nDisallow: /api/census/RecordHit\nDisallow: /api/census/button-render\nDisallow: /login\nSitemap: https://www.squarespace.com/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

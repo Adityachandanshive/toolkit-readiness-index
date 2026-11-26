@@ -1,0 +1,127 @@
+{
+  "id": 20,
+  "app": "Gladly",
+  "hint": "gladly.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Well-documented broad REST API (OpenAPI 3.0.1, Basic auth with API token, 35+ webhooks, QA sandbox) gated by contact_sales.",
+  "auth_methods": [
+    "api_key",
+    "basic"
+  ],
+  "self_serve": "contact_sales",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://developer.gladly.com/rest/openapi/openapi.yaml",
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "needs_outreach",
+  "main_blocker": "No self-serve signup or public pricing tiers (Get a Demo / Contact sales only) to provision a Gladly organization and API token.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Default: 10 requests/second per method (GET, POST, PUT, PATCH, DELETE); Reports API: 10 requests/minute, 2 concurrent requests per organization; headers Ratelimit-Limit-Second, Ratelimit-Remaining-Second.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://developer.gladly.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:33+00:00",
+      "quoted_snippet": "- [OpenAPI Specification](https://developer.gladly.com/rest/openapi/openapi.yaml): Machine-readable OpenAPI 3.0.1 spec (YAML, multi-file with $ref)",
+      "content_hash": "5bfd41fc6e8c85e62928f1c0a4de67db0dfeb03dd6944fd58d77fdb790a78fdd"
+    },
+    {
+      "url": "https://developer.gladly.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:33+00:00",
+      "quoted_snippet": "Subscribe to 35+ event types including agent status changes, conversation lifecycle, customer profile updates, task events, and payment requests.",
+      "content_hash": "5bfd41fc6e8c85e62928f1c0a4de67db0dfeb03dd6944fd58d77fdb790a78fdd"
+    },
+    {
+      "url": "https://developer.gladly.com/rest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:35+00:00",
+      "quoted_snippet": "HTTP Authorization Scheme basic",
+      "content_hash": "37a3378bab0dea633f50a0002582a0a87b9f960d11d658234c435c473bd69630"
+    },
+    {
+      "url": "https://developer.gladly.com/rest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:35+00:00",
+      "quoted_snippet": "Overview REST API",
+      "content_hash": "37a3378bab0dea633f50a0002582a0a87b9f960d11d658234c435c473bd69630"
+    },
+    {
+      "url": "https://developer.gladly.com/rest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:35+00:00",
+      "quoted_snippet": "Creating API Tokens",
+      "content_hash": "37a3378bab0dea633f50a0002582a0a87b9f960d11d658234c435c473bd69630"
+    },
+    {
+      "url": "https://www.gladly.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:42+00:00",
+      "quoted_snippet": "Commerce AI for every customer moment.",
+      "content_hash": "f4847325a4fc1864beaf2b41c5b8ac17d445a8c4f786ca3ae62c5b2216d2e96e"
+    },
+    {
+      "url": "https://www.gladly.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:42+00:00",
+      "quoted_snippet": "Contact sales",
+      "content_hash": "f4847325a4fc1864beaf2b41c5b8ac17d445a8c4f786ca3ae62c5b2216d2e96e"
+    },
+    {
+      "url": "https://www.gladly.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:42+00:00",
+      "quoted_snippet": "Get a Demo Try it yourself",
+      "content_hash": "f4847325a4fc1864beaf2b41c5b8ac17d445a8c4f786ca3ae62c5b2216d2e96e"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 60,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 2,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 0,
+    "absence_of_blockers": 3,
+    "total": 60
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "contact_sales",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "needs_outreach",
+    "main_blocker": "Pricing URL only shows marketing copy with Get a Demo (no self-serve signup or pricing tiers); token header format unverified.",
+    "confidence": 0.7
+  },
+  "pass2_notes": "Confirmed Pass 1 contact_sales and needs_outreach, while filling all technical fields missed by Pass 1 from developer.gladly.com/rest/ and llms.txt (OpenAPI YAML spec, HTTP Basic auth with agent email + API token, webhooks, QA sandbox, and rate limits).; Pass 1 had openapi_spec_url=null, omitted basic auth, and claimed token header format and rate limits were unverified, whereas developer.gladly.com/rest/ and llms.txt document the OpenAPI 3.0.1 YAML spec, HTTP Basic Auth (agent email + API token), 35+ webhook events, sandbox URL, and exact rate limits."
+}

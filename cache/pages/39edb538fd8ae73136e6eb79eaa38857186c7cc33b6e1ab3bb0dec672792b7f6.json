@@ -1,0 +1,33 @@
+{
+  "url": "https://www.freshworks.com/openapi.json",
+  "final_url": "https://www.freshworks.com/openapi.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:02 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, must-revalidate",
+    "set-cookie": "__cf_bm=_TSu0jxJIQGQ2.28to6EP1bl83TENdF4N_zTTWIJn7Y-1795699618.8960845-1.0.1.1-egpAl1QIRpb.e7ArYgfXjqMwi74R3PO0tyOOvCh.7fBiWWOiCW6qQ0ZVBLO_BPKnPbBcl_58XFVNHjqcHeMY6Jjo4KzouhqrUD0PaLcA3n9zDqvRpFG6vm6JYRbc5NdN; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.freshworks.com; Expires=Thu, 26 Nov 2026 13:57:02 GMT",
+    "vary": "Accept-Encoding",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 980bdcea0daaf6189fa49efdc3175f3a.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "PNQ50-P3",
+    "x-amz-cf-id": "GwSaLuGd7sRZMEMGF44ze6M6CAniRjLPBOA64n9jhjzJz6s0nRj4xw==",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "content-signal": "search=yes, ai-input=yes, ai-train=no, use=reference",
+    "cf-cache-status": "DYNAMIC",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093a5a185fe03c-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:02+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

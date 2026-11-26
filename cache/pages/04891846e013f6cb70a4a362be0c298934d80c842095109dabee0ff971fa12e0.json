@@ -1,0 +1,31 @@
+{
+  "url": "https://www.gladly.com/.well-known/openid-configuration",
+  "final_url": "https://www.gladly.ai/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "age": "19615",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 08:00:10 GMT",
+    "etag": "W/\"a7khujo8ib15wu\"",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-matched-path": "/[[...slug]]",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300",
+    "x-powered-by": "Next.js",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::iad1::5zszb-1795699626471-6868fa62e0f9",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:06+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

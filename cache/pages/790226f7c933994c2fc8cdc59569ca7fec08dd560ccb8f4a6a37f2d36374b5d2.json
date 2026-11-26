@@ -1,0 +1,29 @@
+{
+  "url": "https://consensus.app/.well-known/oauth-authorization-server",
+  "final_url": "https://consensus.app/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:39 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "referrer-policy": "origin-when-cross-origin",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "vary": "Accept-Encoding",
+    "via": "1.1 google",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zD7bLymAF%2Fddy%2FVGZgCbZnPFeVBPIz1f51YR%2B1HzND7%2FX1SkrnQCUOwOuEj89ieX2DcwutEGtsT62yGAJCy48VGv%2BIUP5WyN6768l6O%2BTL8Tu63Tw%2FbzaxBM9Ry1Zvo%3D\"}]}",
+    "etag": "W/\"scwjmwvj8ff3\"",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093b586ea899af-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:39+00:00",
+  "content_hash": "fb0250aa889a89baf013d45e35e4f09c0252247537edb183e51311f1644424a7",
+  "raw_len": 543,
+  "text_len": 543,
+  "text": "{\"issuer\":\"https://consensus.app\",\"authorization_endpoint\":\"https://consensus.app/oauth/authorize/\",\"token_endpoint\":\"https://consensus.app/oauth/token/\",\"revocation_endpoint\":\"https://consensus.app/oauth/revoke/\",\"registration_endpoint\":\"https://consensus.app/oauth/register/\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"scopes_supported\":[\"search\"],\"code_challenge_methods_supported\":[\"S256\"],\"token_endpoint_auth_methods_supported\":[\"none\",\"client_secret_basic\",\"client_secret_post\"]}",
+  "error": null,
+  "robots_allowed": true
+}

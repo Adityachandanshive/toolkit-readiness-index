@@ -1,0 +1,62 @@
+{
+  "app_id": 7,
+  "app": "Zoho CRM",
+  "probed_at": "2026-11-26T13:26:52+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://www.zoho.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.zoho.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.zoho.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://www.zoho.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.zoho.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.zoho.com/",
+    "final_url": "https://www.zoho.com/en-in/crm/",
+    "http_status": 200,
+    "www_authenticate": "",
+    "content_type": "text/html",
+    "probed_at": "2026-11-26T13:26:51+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "Officehub-Tech-LLC/MCP-Server",
+      "html_url": "https://github.com/Officehub-Tech-LLC/MCP-Server",
+      "stars": 14,
+      "description": "MCP Server Integration with Zoho CRM"
+    },
+    {
+      "full_name": "Mgabr90/zoho-mcp-server",
+      "html_url": "https://github.com/Mgabr90/zoho-mcp-server",
+      "stars": 4,
+      "description": "Unified Zoho CRM and Books MCP Server with AnythingLLM integration"
+    },
+    {
+      "full_name": "zavora-ai/mcp-crm",
+      "html_url": "https://github.com/zavora-ai/mcp-crm",
+      "stars": 4,
+      "description": "ADK-Rust Enterprise CRM MCP Server — Salesforce, HubSpot, Zoho CRM, Pipedrive with unified contacts, deals, pipelines"
+    }
+  ]
+}

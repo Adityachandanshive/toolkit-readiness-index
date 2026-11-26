@@ -1,0 +1,25 @@
+{
+  "url": "https://www.salesforce.com/.well-known/openid-configuration",
+  "final_url": "https://www.salesforce.com/.well-known/openid-configuration/?bc=HL",
+  "http_status": 404,
+  "content_type": "",
+  "headers": {
+    "server": "AkamaiGHost",
+    "content-length": "0",
+    "location": "https://www.salesforce.com/404/?bc=HL",
+    "cache-control": "max-age=0",
+    "expires": "Thu, 26 Nov 2026 13:27:00 GMT",
+    "date": "Thu, 26 Nov 2026 13:27:00 GMT",
+    "connection": "keep-alive",
+    "server-timing": "cdn-cache; desc=HIT, edge; dur=1, ak_p; desc=\"1795699620875_400226703_3176297087_43_16148_20_0_-\";dur=1",
+    "strict-transport-security": "max-age=86400",
+    "ak-uuid": "0.8ff9da17.1795699620.bd52727f"
+  },
+  "fetched_at": "2026-11-26T13:27:00+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

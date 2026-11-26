@@ -92,7 +92,7 @@ async def probe_app(
                             final_url=str(r.url),
                             http_status=r.status_code,
                             headers=dict(r.headers),
-                            text=r.text[:50_000] if r.status_code == 200 else "",
+                            text=r.text[:200_000] if r.status_code == 200 else "",
                             content_type=r.headers.get("content-type", ""),
                         )
                     except Exception as exc:

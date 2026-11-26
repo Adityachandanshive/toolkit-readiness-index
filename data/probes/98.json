@@ -1,0 +1,68 @@
+{
+  "app_id": 98,
+  "app": "Mermaid CLI",
+  "probed_at": "2026-11-26T13:27:39+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://github.com/openapi.json",
+      "http_status": 410,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://github.com/swagger.json",
+      "http_status": 410,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://github.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://github.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://github.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.github.com/",
+    "final_url": "https://api.github.com/",
+    "http_status": 200,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:27:39+00:00"
+  },
+  "github_mcp_repos": []
+}

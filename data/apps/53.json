@@ -1,0 +1,112 @@
+{
+  "id": 53,
+  "app": "Ahrefs",
+  "hint": "ahrefs.com/api",
+  "category": "Data, SEO and Scraping",
+  "one_line": "Ahrefs exposes a broad v3 REST API with API key and OAuth 2.0 auth, OpenAPI spec, 60 req/min default limit, and an official MCP.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "paid_required",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://docs.ahrefs.com/openapi.json",
+    "existing_mcp": "official:MCP",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Full API access requires eligible paid/Enterprise plans (only free test queries are available without Enterprise).",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "60 requests per minute default limit (HTTP 429 when exceeded); monthly API unit allowance with pay-as-you-go overages on supported plans.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "ahrefs",
+    "source": "https://docs.composio.dev/toolkits/ahrefs",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.92,
+  "evidence": [
+    {
+      "url": "https://docs.ahrefs.com/docs/api/reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "To send requests to Ahrefs API, you'll need an API key. Only workspace owners and admins can create",
+      "content_hash": "6feb9222d7469dc1c4b440a8e45b85dc598a2802eb036284f672f8ba683963fd"
+    },
+    {
+      "url": "https://docs.ahrefs.com/docs/api/reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "Ahrefs API is limited to 60 requests per minute by default.",
+      "content_hash": "6feb9222d7469dc1c4b440a8e45b85dc598a2802eb036284f672f8ba683963fd"
+    },
+    {
+      "url": "https://docs.ahrefs.com/docs/api/reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:28+00:00",
+      "quoted_snippet": "Ahrefs API is available on eligible paid plans .",
+      "content_hash": "6feb9222d7469dc1c4b440a8e45b85dc598a2802eb036284f672f8ba683963fd"
+    },
+    {
+      "url": "https://ahrefs.com/api",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:34+00:00",
+      "quoted_snippet": "OAuth guide Implement OAuth 2.0 authorization",
+      "content_hash": "afd59522ce9551e82e7c58db59187a9207ea1a4fdce3f3f02880d03928f4f31a"
+    },
+    {
+      "url": "https://ahrefs.com/api",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:34+00:00",
+      "quoted_snippet": "OpenAPI spec Full machine-readable spec for every endpoint",
+      "content_hash": "afd59522ce9551e82e7c58db59187a9207ea1a4fdce3f3f02880d03928f4f31a"
+    },
+    {
+      "url": "https://ahrefs.com/api",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:34+00:00",
+      "quoted_snippet": "API keys Create and manage your API keys",
+      "content_hash": "afd59522ce9551e82e7c58db59187a9207ea1a4fdce3f3f02880d03928f4f31a"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 10,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "paid_required",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Full API access requires eligible paid plans (though free test queries are available for testing).",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Confirmed Pass 1 core verdict and added Stage 3 OpenAPI spec URL (https://docs.ahrefs.com/openapi.json) plus official:MCP prefix. Unauthenticated probe returned 403 as expected.; Pass 1 had openapi_spec_url=null; Stage 3 probe discovered https://docs.ahrefs.com/openapi.json."
+}

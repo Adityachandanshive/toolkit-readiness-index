@@ -1,0 +1,100 @@
+{
+  "id": 50,
+  "app": "fanbasis",
+  "hint": "fanbasis.com",
+  "category": "Ecommerce",
+  "one_line": "FanBasis (now Commas) mentions Enterprise APIs and SDKs on its marketing homepage, while docs, pricing, and api.fanbasis.com all return or redirect to marketing HTML.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP beta (mentioned on fanbasis.com/docs.fanbasis.com homepage)",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "All probed paths (docs.fanbasis.com, /pricing, /llms.txt, and api.fanbasis.com/) return or redirect to the Commas marketing homepage without technical API docs, auth specs, or pricing.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.25,
+  "evidence": [
+    {
+      "url": "https://docs.fanbasis.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:50+00:00",
+      "quoted_snippet": "Embedded checkouts, multi-rail payouts, APIs and SDKs.",
+      "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174"
+    },
+    {
+      "url": "https://docs.fanbasis.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:50+00:00",
+      "quoted_snippet": "Run Commas from your AI assistant.",
+      "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174"
+    },
+    {
+      "url": "https://fanbasis.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:10+00:00",
+      "quoted_snippet": "FanBasis is now Commas!",
+      "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174"
+    },
+    {
+      "url": "https://www.fanbasis.com/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:31+00:00",
+      "quoted_snippet": "FanBasis is now Commas!",
+      "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174"
+    },
+    {
+      "url": "https://www.fanbasis.com/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:31+00:00",
+      "quoted_snippet": "Embedded checkouts, multi-rail payouts, APIs and SDKs.",
+      "content_hash": "39fcea48f06c3a00cbb71c6e20e96ab5606bc946243880b6cfa83fe77cbfa174"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "FanBasis rebranded to Commas and all fetched URLs serve marketing copy mentioning 'Enterprise & APIs' without actual API documentation, auth, or self-serve pricing.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 22,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 7,
+    "absence_of_blockers": 0,
+    "total": 22
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "MCP beta (mentioned on fanbasis.com/docs.fanbasis.com homepage)",
+    "buildability": "unknown",
+    "main_blocker": "Both docs.fanbasis.com and fanbasis.com/pricing returned the marketing homepage (rebranded to Commas) without technical API docs, auth, or pricing details.",
+    "confidence": 0.25
+  },
+  "pass2_notes": "Agree with Pass 1 unknown verdict; cleared unverified existing_mcp ('MCP beta' absent from current excerpts) and discounted Stage 3 .well-known OAuth hits because all paths/subdomains return marketing HTML.; Pass 1 noted 'MCP beta' on the homepage, which does not appear in the current Commas marketing page excerpts; Stage 3 .well-known OAuth hits appear to be catch-all marketing redirects like /llms.txt and api.fanbasis.com/.; Probe discovered OAuth/OIDC metadata at https://docs.fanbasis.com/.well-known/oauth-authorization-server"
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://api.waterfall.io/robots.txt",
+  "final_url": "https://api.waterfall.io/robots.txt",
+  "http_status": 404,
+  "content_type": "application/json",
+  "headers": {
+    "content-type": "application/json",
+    "content-length": "117",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:23:02 GMT",
+    "apigw-requestid": "HczcoiU2IAMEPcg=",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "x-xss-protection": "1; mode=block",
+    "content-security-policy": "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 7ba87569e48de4463762ac665c3e9452.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS53-P3",
+    "x-amz-cf-id": "atcoQeMIfqEclHpZv444OasxAFjpbXKtl9KbUQN5nybji_4tzON2jg=="
+  },
+  "fetched_at": "2026-11-26T13:23:04+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,114 @@
+{
+  "id": 5,
+  "app": "Twenty",
+  "hint": "twenty.com (open-source CRM)",
+  "category": "CRM and Sales",
+  "one_line": "Open-source CRM with 30-day Cloud trial (and free self-hosting), REST & GraphQL APIs, OAuth/API key auth, webhooks, and native MCP server.",
+  "auth_methods": [
+    "api_key",
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest_and_graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Twenty native MCP server (community: mhenry3164/twenty-crm-mcp-server)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Batch requests capped at 60 records per call; API calls limited to 50 or 100 per minute depending on plan; sandbox environment not stated.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "100 requests per minute (50 per minute on entry plan) and 60 records per batch call.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "twenty",
+    "source": "https://docs.composio.dev/toolkits/twenty",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.93,
+  "evidence": [
+    {
+      "url": "https://docs.twenty.com/developers/extend/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:10+00:00",
+      "quoted_snippet": "Core API — /rest/ and /graphql/ CRUD on records",
+      "content_hash": "69d3d9ae8a47b68a3414fc0b950ae3843e1c7ca36e56c1fdf67b27a5d5aba952"
+    },
+    {
+      "url": "https://docs.twenty.com/developers/extend/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:10+00:00",
+      "quoted_snippet": "Requests 100 per minute Batch size 60 records per call",
+      "content_hash": "69d3d9ae8a47b68a3414fc0b950ae3843e1c7ca36e56c1fdf67b27a5d5aba952"
+    },
+    {
+      "url": "https://docs.twenty.com/developers/extend/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:10+00:00",
+      "quoted_snippet": "REST and GraphQL APIs generated from your workspace schema.",
+      "content_hash": "69d3d9ae8a47b68a3414fc0b950ae3843e1c7ca36e56c1fdf67b27a5d5aba952"
+    },
+    {
+      "url": "https://docs.twenty.com/developers/extend/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:10+00:00",
+      "quoted_snippet": "Authorization: Bearer YOUR_API_KEY",
+      "content_hash": "69d3d9ae8a47b68a3414fc0b950ae3843e1c7ca36e56c1fdf67b27a5d5aba952"
+    },
+    {
+      "url": "https://twenty.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:16+00:00",
+      "quoted_snippet": "Every Cloud workspace ships with a native MCP server.",
+      "content_hash": "5770557c10783ae319b46a14368a44401f20073a2897c08c27697aad670dc1a6"
+    },
+    {
+      "url": "https://twenty.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:16+00:00",
+      "quoted_snippet": "Start your free trial today",
+      "content_hash": "5770557c10783ae319b46a14368a44401f20073a2897c08c27697aad670dc1a6"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 90,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 90
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "bearer_token",
+      "oauth2"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest_and_graphql",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Batch requests capped at 60 records per request; explicit rate limits and sandbox environment not stated.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Corrected two Pass 1 omissions: populated official native MCP server from twenty.com/pricing (plus Stage 3 community repo mhenry3164/twenty-crm-mcp-server) and documented explicit rate limits from docs and pricing. Note self-hosting open-source core is free while Cloud uses a 30-day free trial.; Pass 1 set existing_mcp=null, missing the native official MCP server explicitly listed on https://twenty.com/pricing.; Pass 1 claimed explicit rate limits were not stated, but docs.twenty.com states 100 req/min and 60 records/batch, and twenty.com/pricing states 50 or 100 API calls/min by plan."
+}

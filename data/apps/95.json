@@ -1,0 +1,118 @@
+{
+  "id": 95,
+  "app": "Reducto",
+  "hint": "reducto.ai (document parsing)",
+  "category": "AI, Research and Media-native",
+  "one_line": "Reducto is ready now with Bearer API key auth, OpenAPI spec, webhooks, official MCP server, and $150 free credits.",
+  "auth_methods": [
+    "api_key",
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://docs.reducto.ai/openapi.json",
+    "existing_mcp": "official: Reducto MCP server (https://docs.reducto.ai/mcp-server/index.md)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; authentication, OpenAPI spec, webhooks, MCP server, and $150 free self-serve credits are documented.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits page exists in docs nav; specific RPM/concurrency values not in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://docs.reducto.ai/api-reference/parse",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:46+00:00",
+      "quoted_snippet": "curl -X POST \"https://platform.reducto.ai/parse\" \\ -H \"Authorization: Bearer $REDUCTO_API_KEY",
+      "content_hash": "277754a6798508e580d1f461b7e3480391468a05b376a17f198cc9f90a497dac"
+    },
+    {
+      "url": "https://docs.reducto.ai/api-reference/parse",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:46+00:00",
+      "quoted_snippet": "Jobs Cancel Get job Jobs Delete job Webhooks Configure webhook",
+      "content_hash": "277754a6798508e580d1f461b7e3480391468a05b376a17f198cc9f90a497dac"
+    },
+    {
+      "url": "https://docs.reducto.ai/api-reference/parse",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:46+00:00",
+      "quoted_snippet": "POST https://platform.reducto.ai /parse",
+      "content_hash": "277754a6798508e580d1f461b7e3480391468a05b376a17f198cc9f90a497dac"
+    },
+    {
+      "url": "https://docs.reducto.ai/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:47+00:00",
+      "quoted_snippet": "- [Reducto MCP Server](https://docs.reducto.ai/mcp-server/index.md) — Connect AI agents to Reducto",
+      "content_hash": "9f59531193de179e8564bdeae31f36c5743d0ae20c5a3f43ece5213a7f9f6151"
+    },
+    {
+      "url": "https://docs.reducto.ai/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:42+00:00",
+      "quoted_snippet": "Each capability is available as a standalone API endpoint or composed into pipelines.",
+      "content_hash": "b96da23674024d041411e13f8d8fab71de9ac9a52d6dbbcde497a7305231f5c4"
+    },
+    {
+      "url": "https://reducto.ai/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:49+00:00",
+      "quoted_snippet": "Standard Pay-as-you-go for early-stage teams Free $150 in free usage",
+      "content_hash": "ed0032c9550cbdf5b765cfc76d3b1f3a5806054e5af37e82ebc1e7cffeb2e1cf"
+    },
+    {
+      "url": "https://reducto.ai/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:49+00:00",
+      "quoted_snippet": "Free $150 in free usage",
+      "content_hash": "ed0032c9550cbdf5b765cfc76d3b1f3a5806054e5af37e82ebc1e7cffeb2e1cf"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 100,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 100
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Reducto MCP server (listed under Developer tools on docs.reducto.ai/overview)",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "API authentication method (e.g., API key or bearer token) is not explicitly shown in the fetched pages.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Upgraded Pass 1 from ready_with_caveats to ready_now (needs_human=false): docs.reducto.ai/api-reference/parse shows Authorization: Bearer $REDUCTO_API_KEY and webhooks, and Stage 3 hit https://docs.reducto.ai/openapi.json.; Pass 1 marked auth_methods empty, openapi_spec_url null, buildability ready_with_caveats, and needs_human true, which are resolved by docs.reducto.ai/api-reference/parse and Stage 3 openapi.json hit.; Probe discovered OAuth/OIDC metadata at https://docs.reducto.ai/.well-known/openid-configuration"
+}

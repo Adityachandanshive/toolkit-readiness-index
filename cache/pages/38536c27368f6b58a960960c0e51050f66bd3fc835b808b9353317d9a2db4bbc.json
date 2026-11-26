@@ -1,0 +1,30 @@
+{
+  "url": "https://www.intapp.com/.well-known/openid-configuration",
+  "final_url": "https://www.intapp.com/.well-known/",
+  "http_status": 403,
+  "content_type": "text/html; charset=iso-8859-1",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:26:55 GMT",
+    "content-type": "text/html; charset=iso-8859-1",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "cf-cache-status": "BYPASS",
+    "vary": "Accept-Encoding",
+    "x-cacheable": "NO:403",
+    "cache-control": "max-age=0, must-revalidate, private",
+    "x-cache": "MISS",
+    "x-cache-group": "normal",
+    "content-security-policy": "frame-ancestors intapp.seismic.com intapp.com www.intapp.com seismic.com www.seismic.com intapp.wpengine.com intapp.gcs-web.com investors.intapp.com;",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093a43afc92445-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:26:55+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

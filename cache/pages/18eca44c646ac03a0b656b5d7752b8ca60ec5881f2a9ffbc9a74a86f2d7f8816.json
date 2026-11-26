@@ -1,0 +1,27 @@
+{
+  "url": "https://developer.adobe.com/swagger.json",
+  "final_url": "https://developer.adobe.com/swagger.json",
+  "http_status": 404,
+  "content_type": "",
+  "headers": {
+    "connection": "keep-alive",
+    "content-length": "2586",
+    "server": "Varnish",
+    "retry-after": "0",
+    "accept-ranges": "bytes",
+    "date": "Thu, 26 Nov 2026 13:27:15 GMT",
+    "via": "1.1 varnish",
+    "x-served-by": "cache-bom-vanm7210098-BOM",
+    "x-cache": "MISS",
+    "x-cache-hits": "0",
+    "x-timer": "S1795699635.155065,VS0,VE210",
+    "strict-transport-security": "max-age=31557600"
+  },
+  "fetched_at": "2026-11-26T13:27:14+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,29 @@
+{
+  "url": "https://developers.grain.com/swagger.json",
+  "final_url": "https://developers.grain.com/swagger.json",
+  "http_status": 403,
+  "content_type": "application/xml",
+  "headers": {
+    "content-type": "application/xml",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:27:42 GMT",
+    "server": "AmazonS3",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 5ebf576d12f6509b8dd71a69aebcb490.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS52-P5",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-amz-cf-id": "0GVu_-UGj1Kz3CJolA8R0N2M2C-GaUFwFnuwyfX7ribdiXhEaB2Eug==",
+    "x-frame-options": "SAMEORIGIN",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload"
+  },
+  "fetched_at": "2026-11-26T13:27:41+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

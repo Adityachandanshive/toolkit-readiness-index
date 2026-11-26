@@ -1,0 +1,32 @@
+{
+  "url": "https://developer.adobe.com/commerce/webapi/rest/",
+  "final_url": "https://developer.adobe.com/commerce/webapi/rest/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "connection": "keep-alive",
+    "content-length": "2532",
+    "content-type": "text/html; charset=utf-8",
+    "content-encoding": "gzip",
+    "last-modified": "Wed, 25 Nov 2026 16:25:35 GMT",
+    "via": "1.1 varnish, 1.1 varnish, 1.1 varnish, 1.1 varnish",
+    "cache-control": "max-age=7200, must-revalidate",
+    "iob": "h",
+    "accept-ranges": "bytes",
+    "age": "72772",
+    "date": "Thu, 26 Nov 2026 13:22:22 GMT",
+    "x-served-by": "cache-iad-kiad7000065-IAD, cache-iad-kiad7000065-IAD, cache-bom-vanm7210023-BOM, cache-bom-vanm7210075-BOM",
+    "x-cache": "MISS, HIT, MISS, HIT",
+    "x-cache-hits": "0, 6, 0, 0",
+    "x-timer": "S1795699342.090326,VS0,VE1",
+    "vary": "Accept-Encoding,X-Forwarded-Host",
+    "strict-transport-security": "max-age=31557600"
+  },
+  "fetched_at": "2026-11-26T13:22:21+00:00",
+  "content_hash": "6846450f40c368d3c716f84e2d6c95f58c7a09c94891b6f5239cb071324c0d8d",
+  "raw_len": 8381,
+  "text_len": 3817,
+  "text": "REST API Overview REST API Overview \nThe REST API documentation describes the REST APIs that are available in Adobe Commerce (PaaS) and Adobe Commerce as a Cloud Service (SaaS). \nThe APIs can be used to perform a wide array of tasks. For example: \nCreate a shopping app. This can be a traditional app that a user downloads on a mobile device. You could also create an app that an employee uses on a showroom floor to help customers make purchases. \nIntegrate with CRM (Customer Relationship Management) or ERP (Enterprise Resource Planning) backend systems, such as Salesforce or Xero. \nIntegrate with a CMS (Content Management System). Currently, content tagging is not supported. \nAdobe Commerce \ndata-src=/_includes/paas-only.md \nAdobe Commerce on Cloud , Adobe Commerce on-premises, and Magento Open Source all use the same REST API framework. The REST API documentation describes the REST APIs that are available in these versions of Adobe Commerce and Magento Open Source. \nEndpoints \nAdobe Commerce provides a wide range of REST API endpoints that allow you to perform actions on behalf of Commerce administrators, customers, and guest shoppers. Integrations are also supported. \nAuthentication \nAdobe Commerce REST APIs support multiple authentication methods , including: \nThird-party applications authenticate with OAuth 1.0a . \nMobile applications authenticate using tokens . \nAdministrators and customers are authenticated with login credentials . \nURL structure \nThe URL for Adobe Commerce REST endpoints is structured as follows: \nhttps://<host>/rest/<store-view-code>/<endpoint> \nAdobe Commerce as a Cloud Service \ndata-src=/_includes/saas-only.md \nThe Adobe Commerce as a Cloud Service REST API serves as a critical tool for extending and integrating commerce functionalities, but the endpoints available differ significantly from the REST APIs for Adobe Commerce on Cloud and on-premises deployments. \nThe following key differences are important to consider when planning your REST API integrations with Adobe Commerce as a Cloud Service: \nEndpoints \nPrimarily the Cloud Service REST API differs in that it includes a smaller subset of endpoints. Specifically, the customer and guest REST APIs that are available in Adobe Commerce on Cloud and on-premises deployments are not available in Adobe Commerce as a Cloud Service. However, access to similar functionality remains available with the GraphQL APIs . \nThe API reference lists the available endpoints. \nAuthentication \nIn previous versions of Adobe Commerce, you would use authentication tokens to authorize your requests to the REST API. In Adobe Commerce as a Cloud Service, you must use Adobe Identity Management Service (IMS) to authenticate your requests . \nThe authentication system supports both interactive user-based workflows and automated server-to-server integrations , ensuring secure and appropriate access for different use cases. Both of these authentication methods require every request to be signed with an IMS Access Token. \nURL structure \nIn Adobe Commerce as a Cloud Service, REST endpoint URLs do not include /rest or the store view code. The store scope is specified via the Store HTTP header. \nBase format: \nhttps://<server>.api.commerce.adobe.com/<tenant-id>/<endpoint> \nSet the scope with the Store header: \nPredefined values: \nStore: all — Execute in the global scope \nStore: default — Target the default store view (or use your specific store view code) \nYou can also pass any specific store view code: Store: <store_view_code> \nThe following curl command shows the request pattern: \ncurl --location 'https://<server>.api.commerce.adobe.com/<tenant-id>/<endpoint>' \\\n --header 'Authorization: Bearer <token>' \\\n --header 'Content-Type: application/json' \\\n --header 'Store: <all | default | <store_view_code>>'\n ....",
+  "error": null,
+  "robots_allowed": true
+}

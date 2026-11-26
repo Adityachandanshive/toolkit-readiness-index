@@ -1,0 +1,32 @@
+{
+  "url": "https://usepylon.com/robots.txt",
+  "final_url": "https://www.usepylon.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:37 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-ray": "a60932803be7ffa3-BOM",
+    "cf-cache-status": "HIT",
+    "age": "17419",
+    "content-encoding": "gzip",
+    "last-modified": "Thu, 26 Nov 2026 13:21:37 GMT",
+    "server": "cloudflare",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "surrogate-control": "max-age=43200",
+    "surrogate-key": "www.usepylon.com 6a2c6d7ab6674379553c0824 sp:4432ee41c1cbfb57fd0371cc464b3de6",
+    "x-robots-tag": "noindex",
+    "x-wf-region": "us-east-1",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:21:38+00:00",
+  "content_hash": "927b1a221cd62f7e20ba1dbd773d610c72b805766b7bce84873d1c475ffc31ca",
+  "raw_len": 69,
+  "text_len": 69,
+  "text": "User-agent: *\nAllow: /\n\nSitemap: https://www.usepylon.com/sitemap.xml",
+  "error": null,
+  "robots_allowed": true
+}

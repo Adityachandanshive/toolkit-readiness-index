@@ -1,0 +1,31 @@
+{
+  "url": "https://sendgrid.com/v3/api-docs",
+  "final_url": "https://sendgrid.com/v3/api-docs",
+  "http_status": 401,
+  "content_type": "application/json",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:13 GMT",
+    "content-type": "application/json",
+    "content-length": "62",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "access-control-allow-methods": "OPTIONS",
+    "access-control-max-age": "21600",
+    "access-control-expose-headers": "Link, Location",
+    "access-control-allow-origin": "*",
+    "access-control-allow-headers": "AUTHORIZATION, Content-Type, On-behalf-of, x-sg-elas-acl, X-Recaptcha, X-Request-Source, Browser-Fingerprint",
+    "content-security-policy": "default-src https://api.sendgrid.com; frame-src 'none'; object-src 'none'",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=31536000",
+    "x-robots-tag": "noindex, nofollow",
+    "twilio-request-id": "RQ3Me8Nb9cshK4uzNnCStK2Yfzeo8",
+    "x-envoy-upstream-service-time": "535"
+  },
+  "fetched_at": "2026-11-26T13:27:12+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,43 @@
+{
+  "app_id": 22,
+  "app": "Twilio",
+  "probed_at": "2026-11-26T13:27:05+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://www.twilio.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.twilio.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.twilio.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://www.twilio.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.twilio.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.twilio.com/2010-04-01/Accounts.json",
+    "final_url": "https://api.twilio.com/2010-04-01/Accounts.json",
+    "http_status": 401,
+    "www_authenticate": "Basic realm=\"Twilio API\"",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:04+00:00"
+  },
+  "github_mcp_repos": []
+}

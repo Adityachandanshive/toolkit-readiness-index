@@ -1,0 +1,24 @@
+{
+  "url": "https://docs.reducto.ai/.well-known/openid-configuration",
+  "final_url": "https://docs.reducto.ai/.well-known/openid-configuration",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nlmOXLJvZflWlHFUGANEKvqoXpHhJsW%2F79qhJWfZWO9C57MgAAIGHFb4tD%2FlPcKuZH%2FwEKPCMVnU6Mj4mthqE9X3msXWv5dgmCHZpluc9MxMq8vsjH8O1RXCZWKmo9OXIA%3D%3D\"}]}",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093b5f5e2f8a21-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:40+00:00",
+  "content_hash": "f12bafb5b756e2afde1e8de0cf015ece4196224c735bd0a66b15a4e850a1f3d5",
+  "raw_len": 232,
+  "text_len": 232,
+  "text": "{\"issuer\":\"https://docs-beta.reducto.ai\",\"jwks_uri\":\"https://docs-beta.reducto.ai/.well-known/jwks.json\",\"response_types_supported\":[\"id_token\"],\"subject_types_supported\":[\"public\"],\"id_token_signing_alg_values_supported\":[\"ES256\"]}",
+  "error": null,
+  "robots_allowed": true
+}

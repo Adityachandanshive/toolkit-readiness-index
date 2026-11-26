@@ -1,0 +1,31 @@
+{
+  "url": "https://pumble.com/robots.txt",
+  "final_url": "https://pumble.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "content-type": "text/plain",
+    "content-length": "270",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:21:37 GMT",
+    "server": "nginx",
+    "accept-ranges": "bytes",
+    "cache-control": "max-age=60",
+    "etag": "\"6b069340-10e\"",
+    "expires": "Thu, 26 Nov 2026 13:22:37 GMT",
+    "last-modified": "Wed, 25 Nov 2026 07:50:24 GMT",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 97a056e5864490946f8a4e70acc85786.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P9",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-amz-cf-id": "xVmhxmnKVQ1n6URFVW4hmJX6k9TLWDmHhlOj4k8ob6CMwcH3s3E5sg==",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+  },
+  "fetched_at": "2026-11-26T13:21:37+00:00",
+  "content_hash": "285ce9aae83134883d34d25b568b8ae56891d196ff831cf91221f1cf2ce0b1cb",
+  "raw_len": 270,
+  "text_len": 270,
+  "text": "User-agent: *\nAllow: /\nDisallow: /login?name=\n\nSitemap: https://pumble.com/sitemap.xml\nSitemap: https://pumble.com/blog/wp-sitemap.xml\nSitemap: https://pumble.com/help/wp-sitemap.xml\nSitemap: https://pumble.com/learn/wp-sitemap.xml\n\nUser-agent: AdsBot-Google\nAllow: /lp/",
+  "error": null,
+  "robots_allowed": true
+}

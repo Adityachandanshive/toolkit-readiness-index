@@ -1,0 +1,30 @@
+{
+  "url": "https://developer.copper.com/llms.txt",
+  "final_url": "https://developer.copper.com/llms.txt",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "server": "AmazonS3",
+    "last-modified": "Thu, 22 Oct 2026 19:19:52 GMT",
+    "x-amz-server-side-encryption": "AES256",
+    "date": "Thu, 26 Nov 2026 13:26:53 GMT",
+    "etag": "W/\"2cf1611e5b3165c321b71c5ad449fdfc\"",
+    "vary": "Accept-Encoding",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 38f1d1cdac35c3501e8000f0b7b87254.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P11",
+    "x-amz-cf-id": "9AqnWcW0dJ4Oc3QpYbgEcjGhL4SD4zPKqe0rZd41wY92L20dnwMHyw==",
+    "age": "99"
+  },
+  "fetched_at": "2026-11-26T13:28:31+00:00",
+  "content_hash": "b8e0dd9a74a2071eb3e6047ab6e1845101803f6ad448168ae1dcde5c34c11050",
+  "raw_len": 67292,
+  "text_len": 3583,
+  "text": "Copper Developer API \nCopper Developer API \nInitializing search \nCopper Developer API Introduction Introduction Getting started \nAuthentication Authentication Overview \nOAuth2.0 OAuth2.0 Overview \nQuickstart Guide \nDocumentation \nRequests \nResponses \nSearch \nPaginating search results \nBest practices \nEmbedded Apps \nAppendix \nGetting Support \nChange Policy \nChangelog \nAccount and Users Account and Users Overview \nFetch Account Details \nFetch User by ID \nFetch API User \nList Users \nLeads Leads Overview \nFetch a Lead by ID \nCreate a New Lead \nBulk Create Leads \nUpdate a Lead \nBulk Update Leads \nDelete a Lead \nUPSERT a Lead \nUPSERT a Lead (by custom field) \nConvert a Lead \nList Leads (Search) \nSee a Lead's Activities \nList Customer Sources \nList Lead Statuses \nPeople People Overview \nFetch a Person by ID \nFetch a Person by Email \nCreate a New Person \nBulk Create People \nUpdate a Person \nBulk Update People \nDelete a Person \nList People (Search) \nSee a Person's Activities \nList Contact Types \nCompanies Companies Overview \nFetch a Company by ID \nCreate a New Company \nBulk Create Companies \nUpdate a Company \nBulk Update Companies \nDelete a Company \nList Companies (Search) \nSee a Company's Activities \nList Contact Types \nOpportunities Opportunities Overview \nFetch an Opportunity by ID \nCreate a New Opportunity \nBulk Create Opportunities \nUpdate an Opportunity \nDelete an Opportunity \nList Opportunities (Search) \nList Customer Sources \nList Loss Reasons \nList Pipelines \nList Pipeline Stages \nList Stages in a Pipeline \nProjects Projects Overview \nFetch a Project by ID \nCreate a New Project \nUpdate a Project \nDelete a Project \nList Projects (Search) \nTags Tags Overview \nList All Tags \nTasks Tasks Overview \nFetch a Task by ID \nCreate a New Task \nUpdate a Task \nDelete a Task \nList Tasks (Search) \nActivities Activities Overview \nFetch an Activity By ID \nCreate a New Activity \nBulk Create Activities \nUpdate an Activity \nDelete an Activity \nList Activities (Search) \nList Activity Types \nCustom Fields Custom Fields Overview \nSearch Entity (Leads, People, etc) by Custom Field \nReceive Entity (Leads, People, etc) with Computed Custom Field Values \nCustom Activity Type Custom Activity Type Get Custom Activity Type \nList All Custom Activity Types \nUpdate an Existing Custom Activity Type \nCreate a New Custom Activity Type \nCustom Field Definition Custom Field Definition Delete a Custom Field Definition \nList Custom Field Definitions \nUpdate an existing custom field definition \nFetch a Custom Field Definition \nCreate a new custom field definition \nConnect fields Connect fields Overview \nUpdating records that have connect fields \nDelete a connection \nList the connections on specified entity \nList the connections on specified entity using custom field definition id \nCreate a connection \nField Layouts Field Layouts List Field Layout by Entity Type \nRelated Items Related Items Overview \nView all records related to an Entity \nView all records of a given Entity Type related to an Entity \nRelate an existing record to an Entity \nRemove relationship between record and Entity \nFile Upload File Upload Overview \nList attached files of an entity record \nGet metadata of a specific attached file \nStep 1: Get signed S3 URL \nStep 2: Upload your file to S3 \nStep 3: Relate the uploaded file to a specific entity \nDelete a file \nWebhooks Webhooks Overview \nCreate new subscription \nUpdate a subscription \nDelete subscription \nList all subscriptions \nView subscription by ID \nWebhook Notification Example \n404 - Not found \nCopyright © Copper, Inc. All rights reserved.",
+  "error": "http_404",
+  "robots_allowed": true
+}

@@ -1,0 +1,133 @@
+{
+  "id": 25,
+  "app": "Pumble",
+  "hint": "pumble.com",
+  "category": "Communications and Messaging",
+  "one_line": "Pumble has a free plan, official MCP server at mcp.pumble.com/mcp, incoming webhooks, and an API add-on using API keys.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "narrow",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://mcp.pumble.com/mcp",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Full API endpoint reference failed to load in Pass 1 and api_type (REST vs RPC) is not stated in llms.txt; requires enabling the API add-on.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Up to 1,000 requests per minute per user (via llms.txt).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "pumble",
+    "source": "https://docs.composio.dev/toolkits/pumble",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://pumble.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:35+00:00",
+      "quoted_snippet": "AI agents: Pumble has an MCP server at https://mcp.pumble.com/mcp.",
+      "content_hash": "c90841c5f9ae24994684f727cd3efaeaedcfd5916c4776928efefdc8a6571a02"
+    },
+    {
+      "url": "https://pumble.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:35+00:00",
+      "quoted_snippet": "API: available on all plans through the API add-on, which generates API keys for sending messages, replies, and reactions",
+      "content_hash": "c90841c5f9ae24994684f727cd3efaeaedcfd5916c4776928efefdc8a6571a02"
+    },
+    {
+      "url": "https://pumble.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:35+00:00",
+      "quoted_snippet": "The rate limit is up to 1,000 requests per minute per user. Incoming webhooks can post messages from other apps",
+      "content_hash": "c90841c5f9ae24994684f727cd3efaeaedcfd5916c4776928efefdc8a6571a02"
+    },
+    {
+      "url": "https://pumble.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:35+00:00",
+      "quoted_snippet": "Free plan: $0 for an unlimited number of users.",
+      "content_hash": "c90841c5f9ae24994684f727cd3efaeaedcfd5916c4776928efefdc8a6571a02"
+    },
+    {
+      "url": "https://pumble.com",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:47+00:00",
+      "quoted_snippet": "The all-in-one team communication app",
+      "content_hash": "53c85b2872bc5a727f4f1594eac77c22f4bc8a2c687152d5a56f337356665794"
+    },
+    {
+      "url": "https://pumble.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:43+00:00",
+      "quoted_snippet": "Start using Pumble for free, and upgrade when you need more features.",
+      "content_hash": "6597f34d5d68214b9cccb79eda3656fbd496c309b3d3032a4d1f972f162f3468"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://pumble.com/help/integrations/pumble-api/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:21:40+00:00"
+    },
+    {
+      "url": "https://docs.pumble.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:21:52+00:00"
+    },
+    {
+      "url": "https://developers.pumble.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:03+00:00"
+    },
+    {
+      "url": "https://developer.pumble.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:20+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "API endpoint reference/schema pages did not load in cache; llms.txt confirms capabilities, API keys, rate limits, webhooks, and MCP endpoint but not exact HTTP schema/protocol style.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 57,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 57
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "Homepage lists 'MCP Server' under Packed with Useful Features.",
+    "buildability": "unknown",
+    "main_blocker": "API documentation URLs returned 404 or empty_or_thin_page; fetched marketing/pricing pages lack API and auth details.",
+    "confidence": 0.3
+  },
+  "pass2_notes": "pumble.com/llms.txt resolves Pass 1's missing auth, rate limit, webhook, and MCP URL details; scope is limited to sending messages/replies/reactions and creating channels.; Pass 1 set auth_methods=[], api_breadth='unknown', buildability='unknown', and unprefixed existing_mcp, missing pumble.com/llms.txt which documents the API add-on, API keys, 1,000 req/min rate limit, webhooks, and official MCP URL."
+}

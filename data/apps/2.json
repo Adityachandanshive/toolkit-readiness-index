@@ -1,0 +1,109 @@
+{
+  "id": 2,
+  "app": "HubSpot",
+  "hint": "hubspot.com",
+  "category": "CRM and Sales",
+  "one_line": "Free self-serve CRM with broad REST APIs, OAuth 2.0 Authorization Code flow, webhooks, and developer test accounts.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Super Admin role is required to install an app in a HubSpot account; numeric rate limits not in fetched text.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Numeric rate limits not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "hubspot",
+    "source": "https://docs.composio.dev/toolkits/hubspot",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.87,
+  "evidence": [
+    {
+      "url": "https://developers.hubspot.com/docs/api/oauth-quickstart-guide",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:15+00:00",
+      "quoted_snippet": "HubSpot supports the OAuth 2.0 Authorization Code grant type",
+      "content_hash": "93e13cdb77c9b5d492db4515e179ae8e5a87015988910d2122ae8bc8d1e42674"
+    },
+    {
+      "url": "https://developers.hubspot.com/docs/api/oauth-quickstart-guide",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:15+00:00",
+      "quoted_snippet": "use an existing account or create a test account",
+      "content_hash": "93e13cdb77c9b5d492db4515e179ae8e5a87015988910d2122ae8bc8d1e42674"
+    },
+    {
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:09+00:00",
+      "quoted_snippet": "Reference documentation for HubSpot’s 2026-09 APIs",
+      "content_hash": "0fc0e9b884a23a2f810fb29614efe8214d4921744dad8107194fc27bee0324df"
+    },
+    {
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:09+00:00",
+      "quoted_snippet": "GET /crm/objects/2026-09/contacts",
+      "content_hash": "0fc0e9b884a23a2f810fb29614efe8214d4921744dad8107194fc27bee0324df"
+    },
+    {
+      "url": "https://hubspot.com",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:30+00:00",
+      "quoted_snippet": "Get started free with HubSpot's free tools",
+      "content_hash": "58c4f157e8387630b77d42dfa9dbcc95194fcbd6a1956bbc349b77d90788d7ca"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.hubspot.com/pricing/marketing",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:21:25+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 70,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 15,
+    "total": 70
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Super Admin role is required to install an app in a HubSpot account; numeric rate limits not in fetched text.",
+    "confidence": 0.87
+  },
+  "pass2_notes": "Pass 1 verdict confirmed. OAuth quickstart documents OAuth 2.0 (Bearer header) and test account creation; API overview lists Webhooks and CRM/Marketing/Revenue/Automation endpoints; Stage 3 probe to /crm/v3/objects/contacts returned 401 JSON."
+}

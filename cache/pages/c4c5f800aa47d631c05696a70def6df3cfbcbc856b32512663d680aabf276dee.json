@@ -1,0 +1,27 @@
+{
+  "url": "https://docs.systeme.io/",
+  "final_url": "https://docs.systeme.io/",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:22:17 GMT",
+    "cache-control": "max-age=30, must-revalidate, public",
+    "content-encoding": "gzip",
+    "server": "nginx",
+    "vary": "Accept-Encoding,Origin",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 33c6e91bdc193e34e8dcc80edc466018.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS52-P2",
+    "x-amz-cf-id": "eF_82c30plZ3g2DpOw4a--uP5AKTGtacsFmcnYDFiWTm5tg_iMOOkA=="
+  },
+  "fetched_at": "2026-11-26T13:22:17+00:00",
+  "content_hash": "e95e7a9c8e9cfbe9e60a5f98f53cd6f961a6d6e749252b4b8a0c45715fc6e101",
+  "raw_len": 20370,
+  "text_len": 165,
+  "text": "404 Error page Hey there! We can't find the page you're looking for \nLooks like you’ve landed on a page that no longer exists! Let us help get you to the right place",
+  "error": "http_404",
+  "robots_allowed": true
+}

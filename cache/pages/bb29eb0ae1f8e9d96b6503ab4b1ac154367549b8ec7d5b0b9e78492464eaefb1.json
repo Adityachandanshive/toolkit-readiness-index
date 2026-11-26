@@ -1,0 +1,29 @@
+{
+  "url": "https://docs.netlify.com/swagger.json",
+  "final_url": "https://docs.netlify.com/swagger.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "age": "0",
+    "cache-control": "no-cache",
+    "cache-status": "\"Netlify Durable\"; fwd=bypass, \"Netlify Edge\"; fwd=miss; fwd-status=404, \"Netlify Edge\"; fwd=miss; fwd-status=404",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:27:25 GMT",
+    "netlify-vary": "query",
+    "server": "Netlify",
+    "server-timing": "cr;desc=\"miss\", ds;dur=316, pt;desc=\"nimble\", ft;desc=\"request\", dc;desc=\"aws-bom\", cg;desc=\"global-production\", dist;dur=0, tls;desc=\"reused\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-nf-request-id": "01M8C0M76GVB61T0JFTDWF1KA5",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:25+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

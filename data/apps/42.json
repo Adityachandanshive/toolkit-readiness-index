@@ -1,0 +1,120 @@
+{
+  "id": 42,
+  "app": "WooCommerce",
+  "hint": "woocommerce.com/document/woocommerce-rest-api",
+  "category": "Ecommerce",
+  "one_line": "WooCommerce is a free open-source WordPress plugin offering a broad v3 REST API with Consumer Key/Secret (Basic/query-string over HTTPS or OAuth 1.0a over HTTP) and webhooks.",
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "other"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Requires a self-hosted or hosted WordPress/WooCommerce store with per-store Consumer Key/Secret generation; legacy REST API requires a separate plugin.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched WooCommerce docs; depends on the host WordPress environment.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:16+00:00",
+      "quoted_snippet": "This documentation is about the free, core WooCommerce plugin",
+      "content_hash": "55c01e4e563a73796e22ada7c5639ed7bada881c4122c1c33df6ee8746d4093c"
+    },
+    {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:16+00:00",
+      "quoted_snippet": "Webhooks configured to use the legacy REST API also stop working unless you install this plugin.",
+      "content_hash": "55c01e4e563a73796e22ada7c5639ed7bada881c4122c1c33df6ee8746d4093c"
+    },
+    {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:16+00:00",
+      "quoted_snippet": "The WooCommerce REST API uses a key system to control access.",
+      "content_hash": "55c01e4e563a73796e22ada7c5639ed7bada881c4122c1c33df6ee8746d4093c"
+    },
+    {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:16+00:00",
+      "quoted_snippet": "Most integrations require you to generate API keys in WooCommerce and enter them in the external service",
+      "content_hash": "55c01e4e563a73796e22ada7c5639ed7bada881c4122c1c33df6ee8746d4093c"
+    },
+    {
+      "url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:13+00:00",
+      "quoted_snippet": "Force Basic Authentication as query string true and using under HTTPS",
+      "content_hash": "8b15b69658a198fa3028f2b85c9432d540035ee29b40d507ef85333b221ea35b"
+    },
+    {
+      "url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:13+00:00",
+      "quoted_snippet": "You must use OAuth 1.0a \"one-legged\" authentication to ensure REST API credentials cannot be intercepted by an attacker.",
+      "content_hash": "8b15b69658a198fa3028f2b85c9432d540035ee29b40d507ef85333b221ea35b"
+    },
+    {
+      "url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:13+00:00",
+      "quoted_snippet": "WooCommerce REST API Documentation - WP REST API v3",
+      "content_hash": "8b15b69658a198fa3028f2b85c9432d540035ee29b40d507ef85333b221ea35b"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 70,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 70
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Requires an existing WordPress/WooCommerce store with human-readable permalinks and per-store Consumer Key/Secret generation; legacy REST API requires a separate plugin.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Refuted Pass 1 self_serve='unknown' using /llms.txt and core plugin docs; expanded auth_methods to include basic and OAuth 1.0a ('other') and confirmed webhooks_supported='yes'.; Pass 1 set self_serve='unknown' and auth_methods=['api_key'], but HTTP 200 woocommerce.com/llms.txt and woocommerce.com/document/woocommerce-rest-api/ confirm WooCommerce is a free open-source plugin and docs show Basic Auth over HTTPS plus OAuth 1.0a one-legged over HTTP."
+}

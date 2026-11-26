@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blind Ground-Truth Labeling Tool (25 Stratified Apps)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 24px auto; max-width: 1120px; padding: 0 16px; background: #0f172a; color: #e2e8f0; }
+    h1 { margin-bottom: 6px; }
+    .note { color: #94a3b8; margin-bottom: 18px; font-size: 14px; }
+    .bar { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+    button { background: #3b82f6; color: white; border: none; padding: 9px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    button.secondary { background: #334155; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin-top: 10px; }
+    label { display: flex; flex-direction: column; font-size: 12px; color: #94a3b8; gap: 4px; }
+    select, input { background: #0f172a; color: #f8fafc; border: 1px solid #475569; border-radius: 6px; padding: 6px 8px; font-size: 13px; }
+    a { color: #60a5fa; font-size: 12px; margin-right: 10px; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <h1>Blind Ground-Truth Labeling Tool (n=25, seed=42)</h1>
+  <p class="note">Agent verdicts are intentionally hidden so labeling is blind. Inspect the official docs links, label each field, then click <strong>Export ground_truth_template.csv</strong> and replace <code>data/ground_truth_template.csv</code> before running <code>python eval.py</code>.</p>
+  <div class="bar">
+    <button onclick="exportCSV()">Export ground_truth_template.csv</button>
+    <button class="secondary" onclick="clearAll()">Clear Saved Draft</button>
+    <span id="progress">0 / 25 labeled</span>
+  </div>
+  <div id="list"></div>
+  <script>
+    const APPS = [{"id": 3, "category": "CRM and Sales", "app": "Pipedrive", "hint": "pipedrive.com", "docs_links": ["https://developers.pipedrive.com/docs/api/v1", "https://pipedrive.readme.io/docs/core-api-concepts-authentication", "https://pipedrive.com", "https://www.pipedrive.com/en/pricing"]}, {"id": 4, "category": "CRM and Sales", "app": "Attio", "hint": "attio.com", "docs_links": ["https://docs.attio.com/rest-api/guides/authentication", "https://docs.attio.com/rest-api/overview", "https://attio.com/pricing"]}, {"id": 6, "category": "CRM and Sales", "app": "Podio", "hint": "podio.com", "docs_links": ["https://developers.podio.com/", "https://developers.podio.com/authentication"]}, {"id": 15, "category": "Support and Helpdesk", "app": "Pylon", "hint": "usepylon.com", "docs_links": ["https://docs.usepylon.com/llms.txt", "https://docs.usepylon.com/pylon-docs/developer/api", "https://usepylon.com/pricing"]}, {"id": 20, "category": "Support and Helpdesk", "app": "Gladly", "hint": "gladly.com", "docs_links": ["https://developer.gladly.com/llms.txt", "https://developer.gladly.com/rest/", "https://www.gladly.com/pricing/"]}, {"id": 21, "category": "Communications and Messaging", "app": "Slack", "hint": "slack.com", "docs_links": ["https://api.slack.com/authentication/oauth-v2", "https://api.slack.com/llms.txt", "https://api.slack.com/web", "https://slack.com/pricing"]}, {"id": 26, "category": "Communications and Messaging", "app": "Discord", "hint": "discord.com", "docs_links": ["https://discord.com/developers/docs/intro", "https://discord.com/developers/docs/topics/oauth2"]}, {"id": 28, "category": "Communications and Messaging", "app": "WhatsApp Business", "hint": "developers.facebook.com/docs/whatsapp", "docs_links": ["https://developers.facebook.com/docs/whatsapp", "https://developers.facebook.com/docs/whatsapp/cloud-api", "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"]}, {"id": 31, "category": "Marketing, Ads, Email and Social", "app": "Google Ads", "hint": "developers.google.com/google-ads", "docs_links": ["https://developers.google.com/google-ads/api/docs/oauth/overview", "https://developers.google.com/google-ads/api/docs/start", "https://developers.google.com/google-ads"]}, {"id": 34, "category": "Marketing, Ads, Email and Social", "app": "GoHighLevel", "hint": "highlevel.stoplight.io", "docs_links": ["https://marketplace.gohighlevel.com/docs/", "https://www.gohighlevel.com/pricing", "https://highlevel.stoplight.io/docs/integrations", "https://highlevel.stoplight.io"]}, {"id": 41, "category": "Ecommerce", "app": "Shopify", "hint": "shopify.dev", "docs_links": ["https://shopify.dev/docs/api", "https://shopify.dev/docs/apps/build/authentication-authorization", "https://www.shopify.com/pricing"]}, {"id": 49, "category": "Ecommerce", "app": "Amazon Selling Partner", "hint": "developer-docs.amazon.com/sp-api", "docs_links": ["https://developer-docs.amazon.com/sp-api", "https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api", "https://developer-docs.amazon.com/llms.txt"]}, {"id": 58, "category": "Data, SEO and Scraping", "app": "Sherlock", "hint": "github.com/sherlock-project/sherlock", "docs_links": ["https://sherlockproject.xyz/", "https://github.com/sherlock-project/sherlock", "https://raw.githubusercontent.com/sherlock-project/sherlock/master/README.md", "https://developers.github.com/"]}, {"id": 59, "category": "Data, SEO and Scraping", "app": "Waterfall.io", "hint": "waterfall.io (contact/company intel)", "docs_links": ["https://docs.waterfall.io/", "https://docs.waterfall.io/llms.txt", "https://waterfall.io/", "https://api.waterfall.io/"]}, {"id": 67, "category": "Developer, Infra and Data platforms", "app": "Snowflake", "hint": "docs.snowflake.com", "docs_links": ["https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication", "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/snowflake-rest-api", "https://docs.snowflake.com"]}, {"id": 68, "category": "Developer, Infra and Data platforms", "app": "MongoDB Atlas", "hint": "mongodb.com/docs/atlas/api", "docs_links": ["https://www.mongodb.com/docs/atlas/api/", "https://www.mongodb.com/docs/atlas/configure-api-access/"]}, {"id": 70, "category": "Developer, Infra and Data platforms", "app": "Sentry", "hint": "docs.sentry.io/api", "docs_links": ["https://docs.sentry.io/api/", "https://docs.sentry.io/api/auth/", "https://docs.sentry.io/llms.txt", "https://docs.sentry.io/product/sentry-mcp/"]}, {"id": 71, "category": "Productivity and Project Management", "app": "Notion", "hint": "developers.notion.com", "docs_links": ["https://developers.notion.com/docs/authorization", "https://developers.notion.com/llms.txt", "https://developers.notion.com/reference/intro", "https://developers.notion.com/docs/mcp"]}, {"id": 77, "category": "Productivity and Project Management", "app": "ClickUp", "hint": "clickup.com/api", "docs_links": ["https://developer.clickup.com/docs/authentication", "https://developer.clickup.com/llms.txt", "https://developer.clickup.com/", "https://developer.clickup.com/docs/index", "https://docs.clickup.com/"]}, {"id": 85, "category": "Finance and Fintech", "app": "iPayX", "hint": "ipayx.ai/docs", "docs_links": ["https://ipayx.ai/docs", "https://ipayx.ai/"]}, {"id": 86, "category": "Finance and Fintech", "app": "QuickBooks", "hint": "developer.intuit.com", "docs_links": ["https://quickbooks.intuit.com/pricing/", "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities/account", "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0"]}, {"id": 88, "category": "Finance and Fintech", "app": "Brex", "hint": "developer.brex.com", "docs_links": ["https://developer.brex.com/docs/authentication/", "https://developer.brex.com", "https://developer.brex.com/docs/readme/", "https://docs.brex.com/"]}, {"id": 93, "category": "AI, Research and Media-native", "app": "Fathom", "hint": "fathom.video", "docs_links": ["https://developers.fathom.ai/", "https://fathom.video/pricing"]}, {"id": 94, "category": "AI, Research and Media-native", "app": "Consensus", "hint": "consensus.app (OAuth requested)", "docs_links": ["https://consensus.app/home/api/", "https://consensus.app/llms.txt", "https://consensus.app/docs/", "https://consensus.app"]}, {"id": 98, "category": "AI, Research and Media-native", "app": "Mermaid CLI", "hint": "github.com/mermaid-js/mermaid-cli", "docs_links": ["https://github.com/mermaid-js/mermaid-cli", "https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md"]}];
+    const STORAGE_KEY = "tri_ground_truth_v1";
+    const state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+
+    function save() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      const done = APPS.filter(a => {
+        const s = state[a.id] || {};
+        return s.human_auth_methods && s.human_self_serve && s.human_api_surface_type && s.human_buildability;
+      }).length;
+      document.getElementById("progress").textContent = `${done} / ${APPS.length} labeled`;
+    }
+
+    function updateField(id, field, val) {
+      state[id] = state[id] || {};
+      state[id][field] = val;
+      save();
+    }
+
+    function clearAll() {
+      if (confirm("Clear local labeling draft?")) {
+        localStorage.removeItem(STORAGE_KEY);
+        location.reload();
+      }
+    }
+
+    function csvEscape(v) {
+      const s = String(v ?? "");
+      return '"' + s.replace(/"/g, '""') + '"';
+    }
+
+    function exportCSV() {
+      const cols = ["id","category","app","docs_links","human_auth_methods","human_self_serve","human_api_surface_type","human_buildability","human_error_type","human_notes"];
+      const lines = [cols.join(",")];
+      for (const a of APPS) {
+        const s = state[a.id] || {};
+        lines.push([
+          a.id,
+          a.category,
+          a.app,
+          a.docs_links.join(" | "),
+          s.human_auth_methods || "",
+          s.human_self_serve || "",
+          s.human_api_surface_type || "",
+          s.human_buildability || "",
+          s.human_error_type || "",
+          s.human_notes || ""
+        ].map(csvEscape).join(","));
+      }
+      const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "ground_truth_template.csv";
+      link.click();
+    }
+
+    function sel(id, field, opts) {
+      const cur = (state[id] && state[id][field]) || "";
+      return `<select onchange="updateField(${id}, '${field}', this.value)">
+        <option value="">-- select --</option>
+        ${opts.map(o => `<option value="${o}" ${cur === o ? "selected" : ""}>${o}</option>`).join("")}
+      </select>`;
+    }
+
+    document.getElementById("list").innerHTML = APPS.map(a => {
+      const s = state[a.id] || {};
+      const links = a.docs_links.map(u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`).join("");
+      return `<div class="card">
+        <div><strong>#${a.id} ${a.app}</strong> &middot; <span>${a.category}</span> &middot; <code>${a.hint}</code></div>
+        <div style="margin-top:6px;">${links || "No cached HTTP 200 docs links — search manually"}</div>
+        <div class="grid">
+          <label>Auth (comma-sep e.g. oauth2,api_key)
+            <input type="text" placeholder="oauth2 / api_key / basic / bearer_token / other" value="${s.human_auth_methods || ""}" oninput="updateField(${a.id}, 'human_auth_methods', this.value)" />
+          </label>
+          <label>Self-serve status
+            ${sel(a.id, "human_self_serve", ["free_self_serve","trial","paid_required","admin_approval","partner_gated","contact_sales","unknown"])}
+          </label>
+          <label>API surface type
+            ${sel(a.id, "human_api_surface_type", ["rest","graphql","rest_and_graphql","rpc_or_sdk","cli_only","none","unknown"])}
+          </label>
+          <label>Buildability
+            ${sel(a.id, "human_buildability", ["ready_now","ready_with_caveats","needs_outreach","not_feasible","unknown"])}
+          </label>
+          <label>Error taxonomy (if agent missed)
+            ${sel(a.id, "human_error_type", ["none","stale_docs","ambiguous_docs","js_rendered","paywalled_docs","wrong_app","hallucination","wrong_auth_inference"])}
+          </label>
+          <label>Notes
+            <input type="text" value="${s.human_notes || ""}" oninput="updateField(${a.id}, 'human_notes', this.value)" />
+          </label>
+        </div>
+      </div>`;
+    }).join("");
+    save();
+  </script>
+</body>
+</html>

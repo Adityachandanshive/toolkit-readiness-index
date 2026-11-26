@@ -1,0 +1,31 @@
+{
+  "url": "https://gladly.com/robots.txt",
+  "final_url": "https://www.gladly.ai/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-origin": "*",
+    "age": "122583",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline; filename=\"robots.txt\"",
+    "content-length": "589",
+    "content-type": "text/plain; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:21:43 GMT",
+    "etag": "\"efc34c47e441c947cbe2d06a454a2286\"",
+    "last-modified": "Wed, 25 Nov 2026 03:18:40 GMT",
+    "server": "Vercel",
+    "set-cookie": "cookie_user_country=IN; Path=/; Expires=Fri, 26 Nov 2027 13:21:43 GMT; Max-Age=31536000; SameSite=lax",
+    "strict-transport-security": "max-age=63072000",
+    "x-matched-path": "/robots.txt",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::wrt69-1795699303756-f92f8c519539"
+  },
+  "fetched_at": "2026-11-26T13:21:43+00:00",
+  "content_hash": "a8b0063785e0f3bb955ce68fbc7bf72d9b06f8349862d4b7f0cac0581e89c66f",
+  "raw_len": 589,
+  "text_len": 589,
+  "text": "User-Agent: *\nAllow: /\nDisallow: /private/\n\nUser-Agent: Googlebot\nAllow: /\n\nUser-Agent: Bingbot\nAllow: /\n\nUser-Agent: Applebot\nAllow: /\n\nUser-Agent: DuckDuckBot\nAllow: /\n\nUser-Agent: GPTBot\nAllow: /\n\nUser-Agent: ChatGPT-User\nAllow: /\n\nUser-Agent: ClaudeBot\nAllow: /\n\nUser-Agent: Claude-User\nAllow: /\n\nUser-Agent: Google-Extended\nAllow: /\n\nUser-Agent: CCBot\nAllow: /\n\nUser-Agent: Meta-ExternalAgent\nAllow: /\n\nUser-Agent: Applebot-Extended\nAllow: /\n\nUser-Agent: PerplexityBot\nAllow: /\n\nUser-Agent: YouBot\nAllow: /\n\nUser-Agent: Twitterbot\nAllow: /\n\nSitemap: https://www.gladly.ai/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,103 @@
+{
+  "id": 100,
+  "app": "Grain",
+  "hint": "grain.com (meeting notes)",
+  "category": "AI, Research and Media-native",
+  "one_line": "Grain is ready now with free-forever individual tier, Bearer PAT and OAuth2 discovery, REST API, hooks, and official MCP.",
+  "auth_methods": [
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Grain MCP Docs (linked on developers.grain.com)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None for PAT-based REST integration; Public-Api-Version header is required on requests.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate Limits page exists in developers.grain.com navigation; numeric limits not shown in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "grain",
+    "source": "https://docs.composio.dev/toolkits/grain",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://developers.grain.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:48+00:00",
+      "quoted_snippet": "Overview Authentication Versions Rate Limits Endpoints Uploads Hooks",
+      "content_hash": "b975a47839d602ff517e95fee08269110a5295b9436d48d98ca7797abefe6759"
+    },
+    {
+      "url": "https://developers.grain.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:48+00:00",
+      "quoted_snippet": "-H \"Authorization: Bearer grain_pat_example123\" \\ -H \"Public-Api-Version: 2026-10-01\" \\ https://api.grain.com/_/public-api/v2/token-info",
+      "content_hash": "b975a47839d602ff517e95fee08269110a5295b9436d48d98ca7797abefe6759"
+    },
+    {
+      "url": "https://developers.grain.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:48+00:00",
+      "quoted_snippet": "The Grain API lets you read and manage recordings, highlights, uploads, and more.",
+      "content_hash": "b975a47839d602ff517e95fee08269110a5295b9436d48d98ca7797abefe6759"
+    },
+    {
+      "url": "https://developers.grain.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:48+00:00",
+      "quoted_snippet": "Authorization: Bearer grain_pat_example123",
+      "content_hash": "b975a47839d602ff517e95fee08269110a5295b9436d48d98ca7797abefe6759"
+    },
+    {
+      "url": "https://grain.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:49+00:00",
+      "quoted_snippet": "Free forever for individuals.",
+      "content_hash": "0aacb1abc2f62f828797d1cd8a5dc32ec05a8448930a107786f3986529c431a3"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 79,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 79
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "Grain MCP Docs (linked on developers.grain.com and MCP Server & API on grain.com)",
+    "buildability": "ready_now",
+    "main_blocker": "None for initial PAT-based integration; rate limits and full hook/endpoint details are on linked doc pages.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Updated Pass 1 auth_methods to include oauth2 based on Stage 3 hit at https://grain.com/.well-known/oauth-authorization-server and developers.grain.com referencing 'other ways to authenticate'; also confirmed Hooks (webhooks_supported=yes) and free-forever individual tier.; Pass 1 listed only bearer_token, whereas Stage 3 .well-known/oauth-authorization-server hit and docs ('other ways to authenticate') indicate OAuth2 support."
+}

@@ -1,0 +1,68 @@
+{
+  "app_id": 90,
+  "app": "PitchBook",
+  "probed_at": "2026-11-26T13:27:36+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://pitchbook.com/openapi.json",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://pitchbook.com/swagger.json",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://pitchbook.com/v3/api-docs",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.pitchbook.com/openapi.json",
+      "http_status": null,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.pitchbook.com/swagger.json",
+      "http_status": null,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.pitchbook.com/v3/api-docs",
+      "http_status": null,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://pitchbook.com/.well-known/oauth-authorization-server",
+      "http_status": 403,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://pitchbook.com/.well-known/openid-configuration",
+      "http_status": 403,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.pitchbook.com/.well-known/oauth-authorization-server",
+      "http_status": null,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.pitchbook.com/.well-known/openid-configuration",
+      "http_status": null,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.pitchbook.com/",
+    "final_url": "https://api.pitchbook.com/",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "",
+    "probed_at": "2026-11-26T13:27:36+00:00"
+  },
+  "github_mcp_repos": []
+}

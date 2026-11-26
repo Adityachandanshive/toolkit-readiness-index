@@ -1,0 +1,30 @@
+{
+  "url": "https://ahrefs.com/.well-known/oauth-authorization-server",
+  "final_url": "https://ahrefs.com/.well-known/oauth-authorization-server",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:21 GMT",
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "cf-apo-via": "origin,resnok",
+    "vary": "Accept-Encoding, Accept-Language, Content-Language, X-Client-Version",
+    "cache-control": "no-store, must-revalidate",
+    "content-language": "en",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "x-trace-id": "8089722e1a9341bededfe7eddaf06a7f",
+    "cf-cache-status": "BYPASS",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093ae5c8c84158-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:21+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,29 @@
+{
+  "url": "https://smartsheet.com/developers",
+  "final_url": "https://developers.smartsheet.com/",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "age": "53792",
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Wed, 25 Nov 2026 22:27:01 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 8c1a9dfa61284dda7b526c5fbe6c11b6.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "fvn9tp2TCxLuUe7jIp3Slm3dpnENZIAQKgde0qrsoAkOAKas3QVtBg==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Hit from cloudfront",
+    "x-frame-options": "SAMEORIGIN",
+    "x-request-id": "cds-5c018006-47e7-4fbe-98ad-f8a70a2f203c, cds-e8b1d87a-0766-4556-ae37-60963832179b",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:23:33+00:00",
+  "content_hash": "d7a134726c76a674bbb0d2cbbb600718bbb4370685804c1c117fe72318e76ffd",
+  "raw_len": 254795,
+  "text_len": 1704,
+  "text": "Smartsheet Developers & API Skip to content Help Center \nCommunity \nUniversity \nGo to Smartsheet.com \nSmartsheet Developers & API \nExplore API docs, connect to our MCP server, develop faster on SDKs, and join a thriving community building on Smartsheet. \nSmartsheet \nAI & Smartsheet MCP Server \nSmartsheet MCP Server Tools \nSmartsheet API Guides \nSmartsheet API Reference \nSmartsheet SDKs \nResources C# (smartsheet-csharp-sdk) \nJava (smartsheet-java-sdk) \nNode.js (smartsheet-javascript-sdk) \nPython (smartsheet-python-sdk) \nSmartsheet API Samples \nResources Java (java-read-write-sheet) \nNode.js (node-read-write-sheet) \nPython (python-read-write-sheet) \nMore Smartsheet samples repositories \nBrandfolder \nBrandfolder API Guides \nBrandfolder API Reference \nBrandfolder SDKs: Python \nBrandfolder SDKs: Panel UI SDK \nResource Management \nResource Management API Guides \nResource Management API Reference \nOther Resources \nAPI & Developers Community \nConnect, collaborate, and innovate with fellow developers building on Smartsheet product APIs. \nLow-code options \nExplore our low-code solutions like Bridge by Smartsheet and other automation tools. \nDeveloper tools registration \nDevelop applications that request user authorization to access Smartsheet data. \nNeed more help? \nReach out to our Support team, we'll be happy to help you. \nContact Support \nHelp Center \nArticles \nFunctions List \nOther Resources \nCommunity \nSmartsheet University \nContent Center \nProduct updates & insights \nSupport Packages \nCompany \nAbout us \nNewsroom \nPrivacy \nLegal \nContact Support \nSmartsheet Status \nUnlock the power of Smartsheet with AI \nLearn more about ENGAGE \n© 2026 . All Rights Reserved Smartsheet Inc. \nAsk AI",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,29 @@
+{
+  "url": "https://discord.com/robots.txt",
+  "final_url": "https://discord.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:42 GMT",
+    "content-type": "text/plain",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "x-frame-options": "DENY",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "x-content-type-options": "nosniff",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lf1BmK%2BTx4wdhTqwNsH%2BP78txs5dXaNgchEnXWrsPybGfz2yUOmVRpde7UjighWQL6i%2FAVA%2FiT7STU8Ml30ux8EzCkjd21kh2lwzpihGboC0XD4koB7Iew075WZX\"}]}",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "reporting-endpoints": "csp-sentry=\"https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a609329f6c53a2ad-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:21:41+00:00",
+  "content_hash": "9315ec48cea07939c04a45d947856ff25b7aba7086cba201c11220ca2897ee60",
+  "raw_len": 1910,
+  "text_len": 1910,
+  "text": "User-agent: *\nAllow: /api/v*/store\nAllow: /api/v*/applications\nAllow: /api/v*/application-directory-static\nAllow: /api/v*/invite\nAllow: /api/v*/discovery\nAllow: /api/discovery\nAllow: /invite\nAllow: /invite/\nAllow: /terms\nAllow: /privacy\nDisallow: /channels\nDisallow: /channels/\nDisallow: /verify\nDisallow: /verify/\nDisallow: /reset\nDisallow: /reset/\nDisallow: /authorize-ip\nDisallow: /authorize-ip/\nDisallow: /reject-ip\nDisallow: /reject-ip/\nDisallow: /reject-mfa\nDisallow: /reject-mfa/\nDisallow: /oauth2\nDisallow: /oauth2/\nDisallow: /api\nDisallow: /api/\nDisallow: /widget\nDisallow: /widget/\nDisallow: /profile/\nDisallow: /report-review\nDisallow: /report-review/\nDisallow: /store/skus/\nDisallow: /wasntme\nDisallow: /wasntme/\n\nUser-agent: Twitterbot\nDisallow: /channels\nDisallow: /channels/\nDisallow: /verify\nDisallow: /verify/\nDisallow: /reset\nDisallow: /reset/\nDisallow: /authorize-ip\nDisallow: /authorize-ip/\nDisallow: /reject-ip\nDisallow: /reject-ip/\nDisallow: /reject-mfa\nDisallow: /reject-mfa/\nDisallow: /report-review\nDisallow: /report-review/\nDisallow: /oauth2\nDisallow: /oauth2/\nDisallow: /api\nDisallow: /api/\nDisallow: /widget\nDisallow: /widget/\nDisallow: /profile/\nAllow: /api/v*/application-directory-static\nAllow: /invite\nAllow: /invite/\nAllow: /terms\nAllow: /privacy\n\nUser-agent: nsa\nDisallow: /\n\nSitemap: https://discord.com/servers/servers-sitemap-index.xml\nSitemap: https://discord.com/servers/servers-parent-search-sitemap-index.xml\nSitemap: https://discord.com/application-directory-seo/sitemap-index.xml\nSitemap: https://discord.com/announcements/announcements-sitemap-index.xml\nSitemap: https://discord.com/trending-games/trending-games-sitemap-index.xml\nSitemap: https://discord.com/game/game-sitemap-index.xml\nSitemap: https://discord.com/popular-games/popular-games-sitemap-index.xml\nSitemap: https://discord.com/topics/topics-sitemap-index.xml\nSitemap: https://discord.com/blog/rss.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

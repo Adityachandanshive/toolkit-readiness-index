@@ -1,0 +1,120 @@
+{
+  "id": 76,
+  "app": "Monday.com",
+  "hint": "developer.monday.com",
+  "category": "Productivity and Project Management",
+  "one_line": "Monday.com offers a free-developer-account GraphQL API with API token/OAuth2 auth, webhooks, and an official hosted MCP server.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://developer.monday.com",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Exact GraphQL rate limit thresholds are not included in fetched excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits page is listed in navigation, but specific limits are not in the fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "monday",
+    "source": "https://docs.composio.dev/toolkits/monday",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.88,
+  "evidence": [
+    {
+      "url": "https://developer.monday.com/api-reference/docs/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:23+00:00",
+      "quoted_snippet": "If you don't have a monday.com account yet, create a free developer account to get an API token and start testing.",
+      "content_hash": "0a9b06fa6ee84cbe016371e5adaa6a5f79902edb7ec06ab75731d2c28db90439"
+    },
+    {
+      "url": "https://developer.monday.com/api-reference/docs/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:23+00:00",
+      "quoted_snippet": "Authenticate with an API token",
+      "content_hash": "0a9b06fa6ee84cbe016371e5adaa6a5f79902edb7ec06ab75731d2c28db90439"
+    },
+    {
+      "url": "https://developer.monday.com/api-reference/docs/introduction-to-graphql",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:16+00:00",
+      "quoted_snippet": "GraphQL always exposes one endpoint and allows you to determine the structure of the returned data.",
+      "content_hash": "b7978c171edaab93601a6526d5e3b40fb3c5375b90a55584d88fef535f820074"
+    },
+    {
+      "url": "https://developer.monday.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:47+00:00",
+      "quoted_snippet": "Connect your MCP client to the monday.com hosted MCP server — choose API token, OAuth, or dynamic client registration",
+      "content_hash": "753dd5607c937e0cebd33715a56663492caa1ae65cef0b1015ef30bae3154d04"
+    },
+    {
+      "url": "https://developer.monday.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:28+00:00",
+      "quoted_snippet": "Access OAuth2 scopes built in",
+      "content_hash": "5e28edf57c9111e9fc9359852eb23340213573e86409c77bde4fe0c096a2888c"
+    },
+    {
+      "url": "https://developer.monday.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:28+00:00",
+      "quoted_snippet": "An expressive GraphQL API to interact with your workflows, automate processes, power integrations, and more!",
+      "content_hash": "5e28edf57c9111e9fc9359852eb23340213573e86409c77bde4fe0c096a2888c"
+    },
+    {
+      "url": "https://developer.monday.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:28+00:00",
+      "quoted_snippet": "Use our native integration, or manually connect with our hosted MCP url.",
+      "content_hash": "5e28edf57c9111e9fc9359852eb23340213573e86409c77bde4fe0c096a2888c"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Exact GraphQL rate limit quotas are not present in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 92,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 10,
+    "absence_of_blockers": 12,
+    "total": 92
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "graphql",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://developer.monday.com",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Authentication and Rate limits page bodies were truncated to navigation only; plan/pricing not stated.",
+    "confidence": 0.65
+  },
+  "pass2_notes": "Upgraded self_serve to free_self_serve and buildability to ready_now based on the full authentication excerpt; also confirmed webhooks and official hosted MCP.; Pass 1 marked self_serve as unknown and downgraded buildability due to truncated authentication body, whereas the targeted excerpt confirms a free developer account for API testing.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+}

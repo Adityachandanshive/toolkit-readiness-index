@@ -1,0 +1,25 @@
+{
+  "url": "https://docs.dataforseo.com/v3/api-docs",
+  "final_url": "https://docs.dataforseo.com/v3/api-docs",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:27:19 GMT",
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding",
+    "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+    "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "link": "<https://docs.dataforseo.com/v3/wp-json/>; rel=\"https://api.w.org/\"",
+    "content-encoding": "gzip"
+  },
+  "fetched_at": "2026-11-26T13:27:19+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

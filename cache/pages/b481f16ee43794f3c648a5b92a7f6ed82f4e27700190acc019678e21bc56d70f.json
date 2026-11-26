@@ -1,0 +1,30 @@
+{
+  "url": "https://www.podio.com/pricing",
+  "final_url": "https://podio.com/login?provider=podio&return_to=https%3A%2F%2Fpodio.com%2Fpricing",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:29 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "content-security-policy": "frame-ancestors 'none'",
+    "x-podio-request-id": "c47db552",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "cache-control": "no-cache, no-store",
+    "etag": "W/\"c15cd77fa92e3aca93fe42aa58731aef\"",
+    "set-cookie": "_podio_session=US9CVmlQUmtHeFFSclNkc2RCRVowd2ZIUVJNbHlzYXYxUVhQQ1FNbUd0dzZuMEEyK1JmL1haMFdPbmNDRTFUcUVrK2pQQVc2WllxdnMzY0hMeDlNVXN3NUVFU2tISnFNc3FPYU1nMUdrdE8rK2VrejZPWkQvT0RTMlAyTXVxSTFwOTFZL3dNZEpMVEZXWjdxUmptTU5JNGtSSXFvMGh4ZG1FdWV6UmhISU9xcS9jenFicktzR051K2dyUFp3amkzK2lkS2YvbzYyMjRJdzFaOVJKbmFwVWdEU0ozMWlQVUt1TVpOQ0Z5dC9WNmpWbWJMdXg1a29TUms3bmlDM3UvbkJTUjR4aHc4VTNlaEFCcW9rdjQrVkxLOHpBaENtSlJwNnlDOHdPMnhCMDA9LS1IWE5pWG5LZ3l3clJIbTBxZkc1TlhBPT0%3D--30024e3a5f9635a3f62964d8c30110f88d87c535; domain=.podio.com; path=/; secure; HttpOnly",
+    "x-runtime": "0.020709",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-served-by": "ip-10-40-6-107.eu-west-1.compute.internal"
+  },
+  "fetched_at": "2026-11-26T13:21:29+00:00",
+  "content_hash": "87f2049c1e2178cc9e62774c2a03cbfc692a137a205462cc13bcd4d16468f529",
+  "raw_len": 23627,
+  "text_len": 2137,
+  "text": "Login | Podio Podio \nQuestions? Ask Podio Support \nEnglish \nDansk \nDeutsch \nFrançais \nEspañol \nItaliano \nPortuguês brasileiro \nNederlands \n日本語 \nSvenska \nEnglish \nDansk \nDeutsch \nFrançais \nEspañol \nItaliano \nPortuguês brasileiro \nNederlands \n日本語 \nSvenska \nAbout Podio \nTerms of Service \nPrivacy Policy \nCookie preferences \n{\"environment\":\"production\",\"use_bundled_assets\":true,\"serverTime\":1795699289,\"base_domain\":\"podio.com\",\"uploadURL\":\"https://files.podio.com/upload\",\"asset_host\":\"https://d3apguah0u98pa.cloudfront.net\",\"decimalSeparator\":\".\",\"endpoints\":{\"api\":\"https://api.podio.com\",\"apiProxy\":\"https://podio.com/_proxy\",\"workflowAutomation\":\"https://workflow-automation.podio.com\"},\"gtm\":{\"account\":\"GTM-WGNRBW\",\"dimensions\":{}},\"smrtPhone\":\"o58MJ3pKDphv3wGT2Sft2PG1IIHBi0sI\",\"activeFeatures\":[\"new_flat_modal_theme\",\"uncheck_calender_by_default\",\"tooltip_remove_escaping\",\"limit_to_500_items\",\"hide_completedtasks_enabled\",\"use_braintree_dropin\",\"show_mfa_tab\",\"new_ui\",\"new_app_view_sidebar\",\"clear_browser_cache\",\"conversation_message_delete\",\"new_table_layout\",\"app_share_with_users\",\"stream_activity_group_limit\"],\"podioRequestId\":\"c47db552\",\"on_employee_network\":false,\"isBrowserDeprecated\":true,\"conversions\":{},\"podio_text_editor_stylesheet_url\":\"https://d3apguah0u98pa.cloudfront.net/stylesheets-visual-refresh/_61ffb477/compressed/text_editor_inner.css\",\"jammit_asset_suffix\":\"/_61ffb477\"} \n{} \n{\"locale\":\"en_GB\",\"moment\":{\"longDateFormat\":{\"LT\":\"HH:mm\",\"L\":\"DD/MM/YYYY\",\"LL\":\"D MMMM YYYY\",\"LLL\":\"D MMMM YYYY LT\",\"LLLL\":\"dddd, D MMMM YYYY LT\"},\"week\":{\"dow\":\"1\",\"doy\":\"4\"}},\"fullCalendar\":{\"timeFormat\":\"HH:mm\",\"slotLabelFormat\":\"HH:mm\",\"columnHeaderFormat\":{\"month\":\"ddd\",\"week\":\"ddd D/M\",\"day\":\"dddd D/M\"}},\"datePicker\":{\"dateFormat\":\"dd/mm/yy\",\"firstDay\":\"1\"},\"timeEntry\":{\"show24Hours\":true},\"validations\":{\"date_regexp\":\"^(0[1-9]|[12][0-9]|3[01])\\\\/(0[1-9]|1[012])\\\\/(1|2)\\\\d\\\\d\\\\d$\",\"number_regexp\":\"^-?(?:[\\\\d,]*)(?:\\\\.\\\\d+)?$\"},\"number\":{\"format\":{\"separator\":\".\",\"delimiter\":\",\",\"precision\":3},\"currencySymbol\":\"£\"},\"placeholders\":{\"date\":\"DD/MM/YYYY\"},\"customDateTimeFormats\":{\"longDateWithoutYear\":\"D MMMM\"}}",
+  "error": null,
+  "robots_allowed": true
+}

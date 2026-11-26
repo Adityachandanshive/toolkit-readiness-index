@@ -1,0 +1,68 @@
+{
+  "app_id": 57,
+  "app": "Bright Data",
+  "probed_at": "2026-11-26T13:27:26+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.brightdata.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.brightdata.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.brightdata.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://brightdata.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://brightdata.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://brightdata.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.brightdata.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.brightdata.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://brightdata.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://brightdata.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.brightdata.com/status",
+    "final_url": "https://api.brightdata.com/status",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "text/html; charset=utf-8",
+    "probed_at": "2026-11-26T13:27:26+00:00"
+  },
+  "github_mcp_repos": []
+}

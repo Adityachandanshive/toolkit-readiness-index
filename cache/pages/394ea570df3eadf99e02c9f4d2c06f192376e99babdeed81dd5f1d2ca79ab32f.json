@@ -1,0 +1,30 @@
+{
+  "url": "https://plain.com/robots.txt",
+  "final_url": "https://www.plain.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain;charset=utf-8",
+  "headers": {
+    "age": "15802624",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline",
+    "content-length": "511",
+    "content-type": "text/plain;charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:21:40 GMT",
+    "etag": "\"3e3d11a9c980653be85375add8f29063\"",
+    "last-modified": "Mon, 16 Feb 2026 23:03:28 GMT",
+    "server": "Vercel",
+    "server-timing": "rewrite;desc=\"static\", region;desc=\"ap-south-1\", version;desc=\"0a675d1\"",
+    "strict-transport-security": "max-age=31536000;",
+    "vary": "Accept",
+    "x-content-type-options": "nosniff",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1::xrxlf-1795699301414-28c11611765c"
+  },
+  "fetched_at": "2026-11-26T13:21:41+00:00",
+  "content_hash": "08b152e494610a9d6474b994fe535a698d8d2906f4382282ab681d8f2577743d",
+  "raw_len": 507,
+  "text_len": 507,
+  "text": "# Plain — robots.txt\n# Updated: February 2026\n\n# Default: allow all crawlers\nUser-agent: *\nAllow: /\n\n# AI Search Crawlers — explicitly welcomed\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\nUser-agent: cohere-ai\nAllow: /\n\nUser-agent: Bytespider\nAllow: /\n\n# Sitemap\nSitemap: https://www.plain.com/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

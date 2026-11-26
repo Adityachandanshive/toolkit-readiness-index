@@ -1,0 +1,147 @@
+{
+  "id": 92,
+  "app": "Otter AI",
+  "hint": "help.otter.ai (MCP server)",
+  "category": "AI, Research and Media-native",
+  "one_line": "Otter API & Webhooks require Enterprise contact-sales, while the official Otter MCP server is available on Basic Free with OAuth discovery.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "contact_sales",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Otter MCP server (https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server)",
+    "notes": ""
+  },
+  "buildability": "needs_outreach",
+  "main_blocker": "Otter API & Webhooks are gated to the Enterprise contact-sales plan, and Help Center API/MCP articles returned HTTP 403.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not documented in fetched excerpts; Basic Free plan includes 300 monthly transcription minutes.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "otter_ai_mcp",
+    "source": "https://docs.composio.dev/toolkits/otter_ai_mcp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.63,
+  "evidence": [
+    {
+      "url": "https://otter.ai/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:48+00:00",
+      "quoted_snippet": "Business $30/user/month or $19.99/user/month billed annually (up to 25 users), Enterprise contact sales.",
+      "content_hash": "0d88c2b2ba69d472c1a1c4f167610fb7e29f713995f81f2303a8c4db108048db"
+    },
+    {
+      "url": "https://otter.ai/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:48+00:00",
+      "quoted_snippet": "- MCP Server: https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server",
+      "content_hash": "0d88c2b2ba69d472c1a1c4f167610fb7e29f713995f81f2303a8c4db108048db"
+    },
+    {
+      "url": "https://otter.ai/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:45+00:00",
+      "quoted_snippet": "HIPAA compliance (add-on) Otter API & Webhooks",
+      "content_hash": "e02d5c041f7ea455a646eb140c73f6bccfcaae1fdec6cdd15a32a7d67823f802"
+    },
+    {
+      "url": "https://otter.ai/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:45+00:00",
+      "quoted_snippet": "300 monthly transcription minutes New Otter MCP server",
+      "content_hash": "e02d5c041f7ea455a646eb140c73f6bccfcaae1fdec6cdd15a32a7d67823f802"
+    },
+    {
+      "url": "https://otter.ai/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:45+00:00",
+      "quoted_snippet": "Otter MCP server",
+      "content_hash": "e02d5c041f7ea455a646eb140c73f6bccfcaae1fdec6cdd15a32a7d67823f802"
+    },
+    {
+      "url": "https://otter.ai/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:45+00:00",
+      "quoted_snippet": "Otter API & Webhooks",
+      "content_hash": "e02d5c041f7ea455a646eb140c73f6bccfcaae1fdec6cdd15a32a7d67823f802"
+    },
+    {
+      "url": "https://otter.ai/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:45+00:00",
+      "quoted_snippet": "Custom pricing",
+      "content_hash": "e02d5c041f7ea455a646eb140c73f6bccfcaae1fdec6cdd15a32a7d67823f802"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://help.otter.ai/hc/en-us",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:38+00:00"
+    },
+    {
+      "url": "https://help.otter.ai/hc/en-us/articles/40489056718103-Otter-MCP-Server",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:40+00:00"
+    },
+    {
+      "url": "https://help.otter.ai",
+      "http_status": 403,
+      "reason": "http_403",
+      "fetched_at": "2026-11-26T13:23:48+00:00"
+    },
+    {
+      "url": "https://docs.otter.ai/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:49+00:00"
+    },
+    {
+      "url": "https://developers.otter.ai/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:49+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Help Center articles for Public API beta and MCP server returned HTTP 403, so endpoint specs and API key/token details require human inspection or sales outreach.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 27,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 2,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 27
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "Otter MCP server (listed under Basic Free plan on otter.ai/pricing)",
+    "buildability": "unknown",
+    "main_blocker": "Help Center docs returned HTTP 403 and docs/developers domains failed DNS; pricing page gates Otter API & Webhooks to Enterprise without auth or endpoint specs.",
+    "confidence": 0.5
+  },
+  "pass2_notes": "Refuted Pass 1's 'unknown' self_serve/buildability: otter.ai/pricing explicitly puts 'Otter API & Webhooks' in Enterprise and otter.ai/llms.txt states 'Enterprise contact sales.' Stage 3 also found .well-known/oauth-authorization-server and openid-configuration on otter.ai/help.otter.ai, supporting oauth2, and Otter MCP server is listed under Basic Free.; Pass 1 marked self_serve and buildability 'unknown', whereas otter.ai/pricing gates 'Otter API & Webhooks' to Enterprise and otter.ai/llms.txt states 'Enterprise contact sales.'; Otter MCP server is included on the Basic Free plan while Otter API & Webhooks is Enterprise-only."
+}

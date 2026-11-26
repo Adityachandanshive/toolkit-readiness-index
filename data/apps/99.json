@@ -1,0 +1,121 @@
+{
+  "id": 99,
+  "app": "YouTube Transcript",
+  "hint": "transcriptapi.com",
+  "category": "AI, Research and Media-native",
+  "one_line": "TranscriptAPI is ready now with free API key signup, Bearer/OAuth2 auth, OpenAPI JSON, pricing, and an official MCP server.",
+  "auth_methods": [
+    "api_key",
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "narrow",
+    "openapi_spec_url": "https://transcriptapi.com/openapi.json",
+    "existing_mcp": "official: TranscriptAPI MCP server (https://transcriptapi.com/mcp)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "200 RPM Rate Limit on Monthly $5.00/month plan (1,000 credits/month; top-ups $2.50 per 1K).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "youtube_transcript",
+    "source": "https://docs.composio.dev/toolkits/youtube_transcript",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://transcriptapi.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "You sign in with your own TranscriptAPI credentials: an API key, or OAuth for some MCP clients.",
+      "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4"
+    },
+    {
+      "url": "https://transcriptapi.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "1 Get a free API key at transcriptapi.com/signup",
+      "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4"
+    },
+    {
+      "url": "https://transcriptapi.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "Yes. TranscriptAPI runs an MCP server at https://transcriptapi.com/mcp.",
+      "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4"
+    },
+    {
+      "url": "https://transcriptapi.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "Get transcripts, search videos, browse channels, and extract playlists via REST API or YouTube MCP — at scale.",
+      "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4"
+    },
+    {
+      "url": "https://transcriptapi.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "Authorization: Bearer API_KEY",
+      "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4"
+    },
+    {
+      "url": "https://transcriptapi.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:44+00:00",
+      "quoted_snippet": "Get Started Free",
+      "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4"
+    },
+    {
+      "url": "https://transcriptapi.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:47+00:00",
+      "quoted_snippet": "Monthly $5.00 /month Includes: 1,000 credits per month Top-ups at $2.50 per 1K",
+      "content_hash": "b3c3d97b1dc415e483e83b1358159bbfd848f2a212f0971732801d2e921f21c4"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 88,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 8,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 88
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "bearer_token"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "narrow",
+    "openapi_spec_url": null,
+    "existing_mcp": "YouTube MCP (TranscriptAPI MCP integration)",
+    "buildability": "ready_now",
+    "main_blocker": "None for integration; /pricing rendered homepage copy without detailed credit bundle prices.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Updated Pass 1: Stage 3 found https://transcriptapi.com/openapi.json, .well-known/oauth-authorization-server, and HTTP 401 WWW-Authenticate: Bearer; docs confirm OAuth for some MCP clients and /pricing shows $5/mo and $4.50/mo annual plans alongside free signup.; Pass 1 missed openapi_spec_url, oauth2 auth for MCP clients, and credit pricing shown on /pricing."
+}

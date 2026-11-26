@@ -1,0 +1,31 @@
+{
+  "url": "https://www.plain.com/v3/api-docs",
+  "final_url": "https://www.plain.com/v3/api-docs",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "cache-control": "private, max-age=0, must-revalidate",
+    "content-encoding": "gzip",
+    "content-length": "49892",
+    "content-type": "text/html",
+    "date": "Thu, 26 Nov 2026 13:27:03 GMT",
+    "etag": "\"54d811d3238684cdafc5dfa76c22b52d\"",
+    "framer-site-id": "d958bf179ded793d9c061fba56a9450ac8e5c499f77d5680382fc6a29b051a94",
+    "last-modified": "Wed, 25 Nov 2026 06:00:58 GMT",
+    "link": "<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\"",
+    "server": "Vercel",
+    "server-timing": "region;desc=\"ap-south-1\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"0a675d1\", instance;desc=\"a79f50b\", route;desc=\"id=UwpZZ_qcN&locale=default\", abtests;desc=\"pX3UPyAsM=opUHhEpiG\", country;desc=\"IN\", ss-only-routes",
+    "strict-transport-security": "max-age=31536000;",
+    "vary": "Accept-Encoding, Accept",
+    "x-content-type-options": "nosniff",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1::tnknp-1795699624795-6af6815d553d"
+  },
+  "fetched_at": "2026-11-26T13:27:04+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

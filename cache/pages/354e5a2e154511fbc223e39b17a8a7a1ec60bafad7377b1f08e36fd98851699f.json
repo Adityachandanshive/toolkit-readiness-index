@@ -1,0 +1,31 @@
+{
+  "url": "https://docs.fanbasis.com/.well-known/oauth-authorization-server",
+  "final_url": "https://www.fanbasis.com/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:27:22 GMT",
+    "set-cookie": "XSRF-TOKEN=eyJpdiI6IkRTTkEweXVueUpyekllSHltelVHb0E9PSIsInZhbHVlIjoiTGJEQUFhSmZac0prTlpqSHJIRmZyUUJ2NjR6L0hES0R1K2VTWEZOU1ZRbXhvQXRjMGt4aEpoQzVBSzI4UFlBSFkrUkhWMjhGOXhlSXRyR283S0JGRndVUkFlU3BXSmFNVU5IU2lNRUdhMmFpVzVVZG42aVk0NVJKUnFlR3Y5SWIiLCJtYWMiOiIxZDg5MWIyMjJlOGNhNDc4NWExMjg3NjQ3ZDJlZjZlYzJmMzBiMmI4NWM4ZGEyYTcwOGQ1ZWIzZWE1NzcyNmYwIiwidGFnIjoiIn0%3D; expires=Fri, 27-Nov-2026 13:27:22 GMT; Max-Age=86400; path=/; domain=.fanbasis.com, commas_session=eyJpdiI6IjBaa01xNnlTTUVaRDVMakE1T2JxbVE9PSIsInZhbHVlIjoiMkF0VHFUSjQxSlVZbUxKZzc4OHlXbW9qcVdPT3J3bHk0clR5YUxVcmVXdkRvRDlrTExxc3pGanJjZU1XWlBZMnhMUThIQTJtbkpYb0d2S25laTlsM0tHbTBSWnhWZmtrMElxTmFSWGZwbmdpYVdZRHB5MWhKeXgvV1U1dVhHK2UiLCJtYWMiOiI3MTJlYjNjZjVjOGQ2ZWNlMjc2ZmQ2M2UyZjQ4MjRiNGJhNDczY2I0ZmJhMzA5MWNlYjIyNmI5ZDI1NWI2OTk2IiwidGFnIjoiIn0%3D; expires=Fri, 27-Nov-2026 13:27:22 GMT; Max-Age=86400; path=/; domain=.fanbasis.com; httponly",
+    "content-encoding": "gzip",
+    "server": "nginx",
+    "vary": "Accept-Encoding",
+    "cache-control": "max-age=3600, public",
+    "access-control-allow-origin": "*",
+    "content-security-policy": "frame-ancestors 'self' https://www.playerprofit.com https://www.fundedpiks.com https://app-pp.devop.dev https://app.playerprofit.com https://app-dev.playerprofit.com https://player-profit.webflow.io https://watchtrader.io https://app.gohighlevel.com https://link.fastpaydirect.com https://fastpaydirect.com https://*.nomadiccloser.com https://*.manus.space https://weightrx.com https://*.weightrx.com https://embeddables.com https://*.teambull.ai https://*.ap3x.pro https://besoconnect.com https://joinap3x.com https://leveraged-creator.com https://leveragedcreator.ai https://klosa.io https://*.klosa.io https://*.saleslinq.io https://autocrm.ai https://link.capstoneconnectors.com https://link.mediabloom.us https://al.activatedlaw.com https://sash-consulting.com https://link.homexpertsusa.com https://livetraining.fouramacademy.com https://hi.fefisanchez.com https://sites.leadconnectorhq.com https://commas.com https://www.8amapp.com",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 3505699752db3db5290dcd91cc69f20e.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS53-P4",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-amz-cf-id": "_Ut_omVNLwvXFscjbd62T0uMKZH4KSdx70SL4Nx1ts_e8ff9WlnQ8w=="
+  },
+  "fetched_at": "2026-11-26T13:27:22+00:00",
+  "content_hash": "adfb23c9a982f839dab8a6cd6a5d25be9071f8b60384a233d71b739ae1ec5cd8",
+  "raw_len": 818,
+  "text_len": 818,
+  "text": "{\"issuer\":\"https:\\/\\/www.fanbasis.com\",\"authorization_endpoint\":\"https:\\/\\/www.fanbasis.com\\/oauth\\/authorize\",\"token_endpoint\":\"https:\\/\\/www.fanbasis.com\\/oauth\\/token\",\"revocation_endpoint\":\"https:\\/\\/www.fanbasis.com\\/api\\/oauth\\/revoke\",\"introspection_endpoint\":\"https:\\/\\/www.fanbasis.com\\/api\\/oauth\\/introspect\",\"jwks_uri\":\"https:\\/\\/www.fanbasis.com\\/.well-known\\/jwks.json\",\"scopes_supported\":[\"creator:api\",\"creator:api:all\",\"partner:api\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"client_credentials\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"revocation_endpoint_auth_methods_supported\":[\"none\"],\"introspection_endpoint_auth_methods_supported\":[\"none\"],\"code_challenge_methods_supported\":[\"S256\"]}",
+  "error": null,
+  "robots_allowed": true
+}

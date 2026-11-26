@@ -1,0 +1,26 @@
+{
+  "url": "https://docs.reducto.ai/.well-known/oauth-authorization-server",
+  "final_url": "https://docs.reducto.ai/.well-known/oauth-authorization-server",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:40 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-cache-status": "HIT",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=C0MhewB5s4bJVvLk7hMLX%2FXj1MrzQlNOKryO8m3kyNcm%2BPd%2BqVooVIdRqpgIToceTvTDFTEq%2BsDWyoZpPafwjLb0oaItPl0biIIgeP6OaQoRIMTI4HP48bO9GFLwgw4WWA%3D%3D\"}]}",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093b5d48c08a21-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:40+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

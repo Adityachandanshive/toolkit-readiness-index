@@ -1,0 +1,31 @@
+{
+  "url": "https://www.gohighlevel.com/robots.txt",
+  "final_url": "https://www.gohighlevel.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:00 GMT",
+    "content-type": "text/plain",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-ray": "a609330c0b5a128b-BOM",
+    "cf-cache-status": "EXPIRED",
+    "content-encoding": "gzip",
+    "last-modified": "Thu, 26 Nov 2026 13:22:00 GMT",
+    "server": "cloudflare",
+    "vary": "Accept-Encoding",
+    "via": "1.1 google",
+    "x-cloud-trace-context": "855b21b9004b4326ed3ff8d0dc160262",
+    "x-ghl-cache": "BYPASS",
+    "x-ghl-serve-region": "us",
+    "set-cookie": "__cf_bm=VAT2OnqdDg7r9rgc_ylP9MCmf4Fx4Zl6rSGq74z84PM-1795699319.690589-1.0.1.1-7NhkCtxoSxzoZfngcgFywPD.56qiddw4xKJRnCaVQbPx95SCgJW01lX4L_hRJF_kuiVN.zvqA4emqUBECbRM99AAw7b4KGYjNlm7KyS6L53NnRWPtpywxqrhIYgMLs4x; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.gohighlevel.com; Expires=Thu, 26 Nov 2026 13:52:00 GMT",
+    "server-timing": "cfCacheStatus;desc=\"EXPIRED\", cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=470"
+  },
+  "fetched_at": "2026-11-26T13:22:00+00:00",
+  "content_hash": "0206240ed5fdc8c7e932914dd321785f7d6b191b4a98e1cfe6c7f96b42edaa04",
+  "raw_len": 82,
+  "text_len": 82,
+  "text": "User-agent: *\nDisallow:\nSitemap: https://www.gohighlevel.com/templates/sitemap.xml",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.dataforseo.com/llms.txt",
+  "final_url": "https://docs.dataforseo.com/llms.txt",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:28:40 GMT",
+    "content-type": "text/html",
+    "content-length": "146",
+    "connection": "keep-alive"
+  },
+  "fetched_at": "2026-11-26T13:28:40+00:00",
+  "content_hash": "3dae4381615282c6e12663111ec05f3cd74b4501e57f45e00c1b27afc9a58bfe",
+  "raw_len": 146,
+  "text_len": 34,
+  "text": "404 Not Found 404 Not Found \nnginx",
+  "error": "http_404",
+  "robots_allowed": true
+}

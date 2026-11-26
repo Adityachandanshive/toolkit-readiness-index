@@ -1,0 +1,25 @@
+{
+  "url": "https://help.fathom.video/robots.txt",
+  "final_url": "https://help.fathom.video/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "connection": "keep-alive",
+    "content-length": "22",
+    "content-type": "text/plain",
+    "etag": "\"f77c87f977e0fcce05a6df46c885a129\"",
+    "cache-control": "no-cache, must-revalidate",
+    "accept-ranges": "bytes",
+    "date": "Thu, 26 Nov 2026 03:28:00 GMT",
+    "age": "35748",
+    "last-modified": "Wed, 25 Nov 2026 21:24:22 GMT",
+    "x-served-by": "cache-bom-vanm7210048-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:46+00:00",
+  "content_hash": "44f3f8eafdf064cf69acb05f23ee4dfc9ab5b3d67d81c64246bc29f7e438789a",
+  "raw_len": 22,
+  "text_len": 22,
+  "text": "User-agent: *\nAllow: /",
+  "error": null,
+  "robots_allowed": true
+}

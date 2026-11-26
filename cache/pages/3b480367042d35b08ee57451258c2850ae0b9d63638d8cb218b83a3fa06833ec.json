@@ -1,0 +1,29 @@
+{
+  "url": "https://www.netlify.com/robots.txt",
+  "final_url": "https://www.netlify.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=UTF-8",
+  "headers": {
+    "accept-ranges": "bytes",
+    "age": "35726",
+    "cache-control": "public,max-age=0,must-revalidate",
+    "cache-status": "\"Netlify Edge\"; hit; ttl=31500275",
+    "content-length": "937",
+    "content-type": "text/plain; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:22:53 GMT",
+    "etag": "\"16c9e664e1426d18d02763bb7a7dbd24-ssl\"",
+    "link": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/ard.json>; rel=\"ard\"; type=\"application/ai-catalog+json\"",
+    "permissions-policy": "browsing-topics=()",
+    "server": "Netlify",
+    "server-timing": "cr;desc=\"hit-fresh\", ds;dur=1, dc;desc=\"aws-bom\", cg;desc=\"global-production\", cl;dur=937, dist;dur=0, tls;desc=\"new\";dur=2655",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "x-nf-request-id": "01M8C0BXNT92NX9HK3MANHDP6Q"
+  },
+  "fetched_at": "2026-11-26T13:22:53+00:00",
+  "content_hash": "a6cfa57fa518334c7f5796bf05835428fb6ee5e3cf0d56eb63ef3d3472c5f9fb",
+  "raw_len": 933,
+  "text_len": 933,
+  "text": "# robots.txt for www.netlify.com\n#\n# Netlify welcomes AI agents and crawlers. Both traditional search engines and\n# AI crawlers are allowed full access. See /llms.txt for an agent-oriented index.\n\nUser-agent: *\nAllow: /\n# Content signals — usage Netlify permits for crawled content.\n# https://github.com/ai-robots-txt/content-signals\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\n\n# AI crawlers — explicitly welcomed as part of Netlify's agent-experience work.\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nSitemap: https://www.netlify.com/sitemap-index.xml\n\n# NLWeb Schema Map: the site's structured-data feeds (RSS).\n# https://github.com/nlweb-ai/website/blob/main/SCHEMA_SPEC.md\nschemamap: https://www.netlify.com/schemamap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

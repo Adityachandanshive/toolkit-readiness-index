@@ -1,0 +1,116 @@
+{
+  "id": 17,
+  "app": "Plain",
+  "hint": "plain.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Broad GraphQL API with API key/Bearer auth, webhooks, 7-day trial, and official MCP support.",
+  "auth_methods": [
+    "api_key",
+    "bearer_token"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Plain MCP",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "7-day free trial only; rate limits and sandbox availability are not shown in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not specified in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "plain",
+    "source": "https://docs.composio.dev/toolkits/plain",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://docs.plain.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "Plain is a support platform for B2B teams, built API-first",
+      "content_hash": "2c580fd3d25aafee6935cd28731c172fe156927e604de50caafda3ac40857c1b"
+    },
+    {
+      "url": "https://docs.plain.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "Everything the app can do, the GraphQL API can do",
+      "content_hash": "2c580fd3d25aafee6935cd28731c172fe156927e604de50caafda3ac40857c1b"
+    },
+    {
+      "url": "https://www.plain.com/docs/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:27+00:00",
+      "quoted_snippet": "GraphQL API, Building Agents, Agent integrations, Webhooks, Channels, Customer Cards, UI Components, Security, Changelog.",
+      "content_hash": "2369b6564530e34c4f0b2c2ecf9c6b0494f733ef419becac33008bd0df76a02d"
+    },
+    {
+      "url": "https://docs.plain.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "create a connected agent in Plain, then send the person to the Plain app for its API key and webhook.",
+      "content_hash": "2c580fd3d25aafee6935cd28731c172fe156927e604de50caafda3ac40857c1b"
+    },
+    {
+      "url": "https://www.plain.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:36+00:00",
+      "quoted_snippet": "Plain Pricing — Plans from $45/user/month | 7-Day Free Trial",
+      "content_hash": "1e2fe3019a45edd8d103f4e459f6b85f1823e77da528cc4ac46a592ec74952f7"
+    },
+    {
+      "url": "https://www.plain.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:36+00:00",
+      "quoted_snippet": "Support for teams that ship. Start today, no credit card required.",
+      "content_hash": "1e2fe3019a45edd8d103f4e459f6b85f1823e77da528cc4ac46a592ec74952f7"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://www.plain.com/docs/api-reference/introduction",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:21:31+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "graphql",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "API auth method, webhooks, and rate limits not in fetched text (api-reference introduction returned HTTP 404).",
+    "confidence": 0.7
+  },
+  "pass2_notes": "Refuted Pass 1 gaps: Stage 3 unauth_api_probe to core-api.uk.plain.com/graphql/v1 returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://core-api.uk.plain.com/.well-known/oauth-protected-resource\"; docs.plain.com confirms API key and webhooks; pricing lists API, Webhooks, Events, and MCP under Developer platform.; Pass 1 left auth_methods empty, existing_mcp null, and needs_human=true because /docs/api-reference/introduction returned 404; Stage 3 probe, docs.plain.com, pricing, and llms.txt confirm API key + Bearer auth, Webhooks, and MCP."
+}

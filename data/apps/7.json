@@ -1,0 +1,94 @@
+{
+  "id": 7,
+  "app": "Zoho CRM",
+  "hint": "zoho.com/crm",
+  "category": "CRM and Sales",
+  "one_line": "Free for 3 users and free trial available, with broad RESTful v6 API, OAuth 2.0 auth, Notification APIs, and community MCPs.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "community: Officehub-Tech-LLC/MCP-Server",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Sandbox access is restricted to fully licensed users; rate limits not in excerpt and Free-tier API inclusion is not explicitly shown in pricing excerpt.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "zoho",
+    "source": "https://docs.composio.dev/toolkits/zoho",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.84,
+  "evidence": [
+    {
+      "url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:08+00:00",
+      "quoted_snippet": "Perform CRUD operations on CRM module entities and integrate with any third party application through flexible RESTful endpoints.",
+      "content_hash": "15a3d3a4b238fb4edb2e04e494b2d35256e337d29816dd832c1a926c96ab32f7"
+    },
+    {
+      "url": "https://www.zoho.com/crm/developer/docs/api/v6/oauth-overview.html",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:09+00:00",
+      "quoted_snippet": "The Zoho CRM API uses the OAuth2.0 protocol for authentication.",
+      "content_hash": "3dadee61a1ce77c7f32038b89c7d0ee2d722bf37f68c24a4db6de93da1f244a5"
+    },
+    {
+      "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:15+00:00",
+      "quoted_snippet": "Zoho CRM Pricing and Editions - Free for 3 users",
+      "content_hash": "53e9b0f1b1fd75aa757187a7685cda5fc484fc515187389c5386fd6ccf9de004"
+    },
+    {
+      "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:15+00:00",
+      "quoted_snippet": "access Sandbox Note: These features are available within team modules, but can only be accessed by fully licensed users",
+      "content_hash": "53e9b0f1b1fd75aa757187a7685cda5fc484fc515187389c5386fd6ccf9de004"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 77,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 7,
+    "absence_of_blockers": 15,
+    "total": 77
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Sandbox access is restricted to fully licensed users; rate limits and webhooks not explicitly detailed in excerpts.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Confirmed Pass 1 core verdict; populated existing_mcp from Stage 3 GitHub search. V6 docs list Notification APIs for change notifications; pricing page confirms Sandbox exists (restricted to fully licensed users). Note pricing excerpt does not confirm whether API access is enabled on the 3-user Free tier vs trial/paid tiers.; Pass 1 left existing_mcp=null, whereas Stage 3 found community GitHub MCP repos (e.g., Officehub-Tech-LLC/MCP-Server)."
+}

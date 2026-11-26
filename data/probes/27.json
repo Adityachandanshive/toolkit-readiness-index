@@ -1,0 +1,43 @@
+{
+  "app_id": 27,
+  "app": "Telegram",
+  "probed_at": "2026-11-26T13:27:06+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://core.telegram.org/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://core.telegram.org/swagger.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://core.telegram.org/v3/api-docs",
+      "http_status": 200,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://core.telegram.org/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://core.telegram.org/.well-known/openid-configuration",
+      "http_status": 200,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.telegram.org/botinvalid/getMe",
+    "final_url": "https://api.telegram.org/botinvalid/getMe",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:06+00:00"
+  },
+  "github_mcp_repos": []
+}

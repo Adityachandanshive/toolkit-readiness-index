@@ -1,0 +1,31 @@
+{
+  "url": "https://developers.google.com/google-ads",
+  "final_url": "https://developers.google.com/google-ads",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "last-modified": "Wed, 20 Aug 2025 18:49:35 GMT",
+    "vary": "Accept, Cookie, Accept-Encoding",
+    "content-type": "text/html; charset=utf-8",
+    "content-security-policy": "base-uri 'self'; object-src 'none'; script-src 'strict-dynamic' 'unsafe-inline' https: http: 'nonce-/a3fh1+d4qh6C4Ld5c+Hr288aupwjw' 'unsafe-eval'; frame-ancestors 'self' https://codeassist.google.com https://code-assist-free-tier.corp.google.com https://pay.google.com https://pay-merchant-console-autopush-qual.corp.google.com https://pay-merchant-console-dev.corp.google.com https://pay-merchant-console-preprod-qual.corp.google.com; report-uri https://csp.withgoogle.com/csp/devsite/v2",
+    "strict-transport-security": "max-age=63072000; includeSubdomains; preload",
+    "x-xss-protection": "0",
+    "x-content-type-options": "nosniff",
+    "cache-control": "no-cache, must-revalidate",
+    "expires": "0",
+    "pragma": "no-cache",
+    "content-encoding": "gzip",
+    "x-cloud-trace-context": "d16044ccda6a921fb32b920f8c9889b7",
+    "date": "Thu, 26 Nov 2026 13:21:59 GMT",
+    "server": "Google Frontend",
+    "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:22:00+00:00",
+  "content_hash": "38cfbab48cc96f3c407ea455b3a5487ec2d6e7873dc7739f0fd1396322e01167",
+  "raw_len": 67569,
+  "text_len": 2363,
+  "text": "Google Ads  |  Google for Developers Skip to main content \nAds \n/ \nEnglish \nDeutsch \nEspañol \nEspañol – América Latina \nFrançais \nIndonesia \nItaliano \nPolski \nPortuguês – Brasil \nTiếng Việt \nTürkçe \nРусский \nעברית \nالعربيّة \nفارسی \nहिंदी \nবাংলা \nภาษาไทย \n中文 – 简体 \n中文 – 繁體 \n日本語 \n한국어 \nSign in \nPromote your website, products, and app to the right users with Google Ads. \nAds \nHome \nProducts \nAds \nGoogle Ads \nStay organized with collections Save and categorize content based on your preferences. \nGoogle Ads \nCreate and manage ads that reach users looking for your products or services on Google Search, Display, YouTube and more. \nGet started on Google Ads \nGoogle Ads App Promotion \nUse Google Ads to drive installs, re-engagement, and lifetime value for your app. \nLearn about app promotion \nGoogle Shopping \nList your products and make them available for online and local shoppers to find and buy. \nLearn about Google Shopping Content API for Shopping \nGoogle Ads API and Google Ads scripts \nSave time by automating your Google Ads campaign management. Build an application to interact directly with the Google Ads platform or write programmatic scripts. \nGoogle Ads API Google Ads Scripts \nWebhook \nUse webhook to send data from Google Ads to your CRM system. \nLead form Webhook \n[[[\"Easy to understand\",\"easyToUnderstand\",\"thumb-up\"],[\"Solved my problem\",\"solvedMyProblem\",\"thumb-up\"],[\"Other\",\"otherUp\",\"thumb-up\"]],[[\"Missing the information I need\",\"missingTheInformationINeed\",\"thumb-down\"],[\"Too complicated / too many steps\",\"tooComplicatedTooManySteps\",\"thumb-down\"],[\"Out of date\",\"outOfDate\",\"thumb-down\"],[\"Samples / code issue\",\"samplesCodeIssue\",\"thumb-down\"],[\"Other\",\"otherDown\",\"thumb-down\"]],[],[],[]] \nEngage \nGoogle AI Forum \nGoogle Developer Program \nGoogle Developer Groups \nGoogle Developer Experts \nAccelerators \nGoogle Cloud & NVIDIA \nConnect \nBlog \nBluesky \nInstagram \nLinkedIn \nX (Twitter) \nYouTube \nBuild \nAndroid \nChrome \nFirebase \nGoogle AI Studio \nGoogle Antigravity \nGoogle Cloud \nGoogle Play \nView all \nAndroid \nChrome \nFirebase \nGoogle Cloud Platform \nGoogle AI \nAll products \nTerms \nPrivacy \nManage cookies \nEnglish \nDeutsch \nEspañol \nEspañol – América Latina \nFrançais \nIndonesia \nItaliano \nPolski \nPortuguês – Brasil \nTiếng Việt \nTürkçe \nРусский \nעברית \nالعربيّة \nفارسی \nहिंदी \nবাংলা \nภาษาไทย \n中文 – 简体 \n中文 – 繁體 \n日本語 \n한국어",
+  "error": null,
+  "robots_allowed": true
+}

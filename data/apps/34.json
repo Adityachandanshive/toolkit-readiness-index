@@ -1,0 +1,115 @@
+{
+  "id": 34,
+  "app": "GoHighLevel",
+  "hint": "highlevel.stoplight.io",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "GoHighLevel provides a broad REST API with OAuth 2.0, bearer private tokens, and 50+ webhooks, accessible via a 14-day free trial before paid plans.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "No permanent free tier; paid subscription ($97-$297/mo) is required after the 14-day free trial, and higher API limits require Enterprise request.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Enterprise plan notes 'Increase API Limit by request'; exact per-tier limits are not specified in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "highlevel_mcp",
+    "source": "https://docs.composio.dev/toolkits/highlevel_mcp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.71,
+  "evidence": [
+    {
+      "url": "https://marketplace.gohighlevel.com/docs/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:56+00:00",
+      "quoted_snippet": "Complete REST API documentation for the HighLevel CRM platform.",
+      "content_hash": "749f99b7b1d10ea33d11002c77f422d0ea6a6c08d99bccc1043302325a842dc1"
+    },
+    {
+      "url": "https://marketplace.gohighlevel.com/docs/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:56+00:00",
+      "quoted_snippet": "Set Up Authentication - OAuth 2.0 or Private Integration Token",
+      "content_hash": "749f99b7b1d10ea33d11002c77f422d0ea6a6c08d99bccc1043302325a842dc1"
+    },
+    {
+      "url": "https://marketplace.gohighlevel.com/docs/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:56+00:00",
+      "quoted_snippet": "Real-time notifications for 50+ events. Stay updated with instant webhook callbacks.",
+      "content_hash": "749f99b7b1d10ea33d11002c77f422d0ea6a6c08d99bccc1043302325a842dc1"
+    },
+    {
+      "url": "https://www.gohighlevel.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "Start with a FREE 14-day trial on any plan below!",
+      "content_hash": "7e70db6c0b43843226bc5dfe5f09764d288138222e1ffea24ac5c13c97c95a6b"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://highlevel.stoplight.io/docs/integrations",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:21:53+00:00"
+    },
+    {
+      "url": "https://highlevel.stoplight.io",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:07+00:00"
+    },
+    {
+      "url": "https://docs.stoplight.io/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:22:10+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 65,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 65
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Paid plan required after the 14-day free trial (Basic API access listed on $297/mo Unlimited plan).",
+    "confidence": 0.71
+  },
+  "pass2_notes": "Confirmed REST API, OAuth 2.0 + Bearer Private Integration Token, 50+ webhooks, and 14-day free trial on paid plans ($97/mo Starter, $297/mo Unlimited). Downgraded buildability from ready_now to ready_with_caveats due to lack of free tier after 14 days.; Pass 1 rated buildability as 'ready_now' despite noting that a paid plan ($97-$297/mo) is required after the 14-day free trial; downgraded to 'ready_with_caveats'."
+}

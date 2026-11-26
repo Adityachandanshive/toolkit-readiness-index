@@ -1,0 +1,102 @@
+{
+  "id": 31,
+  "app": "Google Ads",
+  "hint": "developers.google.com/google-ads",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "Google Ads API uses OAuth 2.0, offers an official MCP server and lead form webhooks, but access-level approval and protocol details remain unverified in excerpts.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Google Ads MCP server",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Self-serve/developer token approval details, API protocol type (REST vs gRPC), sandbox availability, and exact rate limits are not present in the fetched excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits page is listed in documentation navigation, but numeric limits are not in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "googleads",
+    "source": "https://docs.composio.dev/toolkits/googleads",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.65,
+  "evidence": [
+    {
+      "url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:55+00:00",
+      "quoted_snippet": "Google Ads API utilizes the OAuth 2.0 protocol for authentication",
+      "content_hash": "f9f1dbdc0fb4f0821f98753310d17f3046b3e0d1b8237a20e83d0b43403aa99a"
+    },
+    {
+      "url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:55+00:00",
+      "quoted_snippet": "Use OAuth 2.0 to access Google Ads API",
+      "content_hash": "f9f1dbdc0fb4f0821f98753310d17f3046b3e0d1b8237a20e83d0b43403aa99a"
+    },
+    {
+      "url": "https://developers.google.com/google-ads/api/docs/start",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:52+00:00",
+      "quoted_snippet": "The Google Ads API is a programmatic interface for managing Google Ads accounts",
+      "content_hash": "e96cb07aa821a7141b76665799ad9cfa682a0676d91433d732025992e1831126"
+    },
+    {
+      "url": "https://developers.google.com/google-ads/api/docs/start",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:52+00:00",
+      "quoted_snippet": "Google Ads MCP server",
+      "content_hash": "e96cb07aa821a7141b76665799ad9cfa682a0676d91433d732025992e1831126"
+    },
+    {
+      "url": "https://developers.google.com/google-ads",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:00+00:00",
+      "quoted_snippet": "Use webhook to send data from Google Ads to your CRM system.",
+      "content_hash": "38cfbab48cc96f3c407ea455b3a5487ec2d6e7873dc7739f0fd1396322e01167"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Access level approval rules, REST vs gRPC protocol details, sandbox availability, and rate limits require reading the linked docs beyond navigation headers.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 25,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 25
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Google Ads MCP server",
+    "buildability": "unknown",
+    "main_blocker": "Self-serve/developer token approval requirements, API protocol type, sandbox availability, and rate limits are not stated in the fetched text.",
+    "confidence": 0.65
+  },
+  "pass2_notes": "Confirmed OAuth 2.0, official Google Ads MCP server in Developer toolkit navigation, and Lead form Webhook support. Self-serve vs developer token approval, API protocol, and sandbox remain unknown from excerpts.; Pass 1 did not identify webhook support ('Lead form Webhook') shown on developers.google.com/google-ads and did not prefix existing_mcp with 'official:'."
+}

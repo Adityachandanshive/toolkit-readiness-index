@@ -1,0 +1,68 @@
+{
+  "app_id": 40,
+  "app": "SendGrid",
+  "probed_at": "2026-11-26T13:27:14+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://www.twilio.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.twilio.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://www.twilio.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://sendgrid.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://sendgrid.com/swagger.json",
+      "http_status": 200,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://sendgrid.com/v3/api-docs",
+      "http_status": 401,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://www.twilio.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://www.twilio.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://sendgrid.com/.well-known/oauth-authorization-server",
+      "http_status": 403,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://sendgrid.com/.well-known/openid-configuration",
+      "http_status": 403,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.sendgrid.com/v3/user/profile",
+    "final_url": "https://api.sendgrid.com/v3/user/profile",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:14+00:00"
+  },
+  "github_mcp_repos": []
+}

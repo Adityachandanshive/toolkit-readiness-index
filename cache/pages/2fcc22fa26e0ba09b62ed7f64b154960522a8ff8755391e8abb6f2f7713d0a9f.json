@@ -1,0 +1,28 @@
+{
+  "url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+  "final_url": "https://developers.smartsheet.com/api/smartsheet/introduction",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:23:17 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 e378f7d9572d7f46c15741156467e0a8.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "tigVIcXhJuqXU-FGYGT8U8RbkRXHtsR3hDBdG0l28P7cETi62OYkDA==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Miss from cloudfront",
+    "x-frame-options": "SAMEORIGIN",
+    "x-request-id": "cds-59b5519e-372c-472f-bf66-bfc9f174d922, cds-59b5519e-372c-472f-bf66-bfc9f174d922",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:23:17+00:00",
+  "content_hash": "22fb16e6b709306e0af41bc1768985da82bc6f8d4b8f5f49ea570c215e759b26",
+  "raw_len": 396911,
+  "text_len": 3795,
+  "text": "Smartsheet API introduction Skip to content \nAPIs \nSmartsheet API Brandfolder API Resource Management API \nAI & MCP \nSearch Ctrl+K \nSmartsheet API \nIntroduction \nGet started \nGuides \nEvent types \nWebhook event types \nError codes \nChangelog \nOpenAPI Reference \nAlternate Email addresses \nAttachments \nAutomation Rules \nCell Images \nCells \nColumns \nComments \nContacts \nCross-sheet References \nDashboards \nDiscussions \nEvents \nFavorites \nFolders \nGovernance \nGroup Members \nGroups \nHome \nImports \nProofs \nReports \nRows \nSearch \nSend via Email \nServer Info \nSharing \nSheet Summary \nSheets \nTokens \nUpdate Requests \nUsers \nWebhooks \nWorkspaces \nSchemas \nLast updated 3 months ago \nSmartsheet API introduction \nCopy \nCopy for LLM \nCopy page as Markdown for LLMs \nView as Markdown \nOpen this page as Markdown \nOpen in ChatGPT \nGet insights from ChatGPT \nOpen in Claude \nGet insights from Claude \nConnect to Cursor \nInstall MCP server on Cursor \nConnect to VS Code \nInstall MCP server on VS Code \nThe Smartsheet API enables you to programmatically access and manage your organization's Smartsheet resources. The API Reference includes object schemas, operation specifications, and code snippets for Sheets , Folders , Users , and more. \nRequired plan: Business, Enterprise, or Advanced Work Management \nDeveloper Agreement: The Developer Agreement governs the use of the Smartsheet API and Smartsheet software development kits (SDKs) \n🚀 What's new! \nSmartsheet MCP server: Connect Smartsheet to AI clients like Claude, Cursor, and Codex, and use 30+ tools to manage your sheets, rows, columns, and more through natural-language prompts. Get the details here . \nReport CRUD endpoints: Manage the entire lifecycle of a report with the new endpoints . Explore creating a row report here . \nAsset path endpoints: Get locations of sheets, reports, dashboards, and folders, for context and to explore related assets. Learn more here . \nTry the API \nYou can call operations from within the site via our Try it request editor. \nIt's just that easy to start using the API! \nGo to the Get started article (next) for a quickstart video and guidance on making your first API call. \nBase URL \nSmartsheet: https://api.smartsheet.com/2.0 \nImportant: Smartsheet Gov and Smartsheet Regions Europe use the respective base URLs: \nSmartsheet Gov: https://api.smartsheetgov.com/2.0 \nSmartsheet Regions Europe: https://api.smartsheet.eu/2.0 \nSmartsheet Regions Australia: https://api.smartsheet.au/2.0 \nClient SDKs \nSmartsheet provides client libraries that make it easy to call the API from your preferred language. The SDKs handle authentication, request formatting, and response parsing so you can focus on building your integration. You'll find SDK code examples alongside REST snippets throughout the API documentation. \nLanguage Reference Docs Project Repository \nJavaScript / Node.js - smartsheet-javascript-sdk \nPython docs smartsheet-python-sdk \nJava docs smartsheet-java-sdk \nC# docs smartsheet-csharp-sdk \nReady to start using the API? \nWhat's next? \nGet started calling operations via our Try it request editor. \nBasics explains the fundamentals of using the Smartsheet API \nOpenAPI Reference : skip ahead to learn about resource endpoints and objects, including Sheets , Cells , Folders , and more \nClient SDKs : use our JavaScript, Python, Java, or C# libraries for a streamlined integration experience \nWas this helpful? \nGet started \nNext page \nOn this page \n🚀 What's new! Try the API Base URL Client SDKs What's next? \nLogo \nHelp Center \nArticles \nFunctions List \nOther Resources \nCommunity \nSmartsheet University \nContent Center \nProduct updates & insights \nSupport Packages \nCompany \nAbout us \nNewsroom \nPrivacy \nLegal \nContact Support \nSmartsheet Status \n©2025. All Rights Reserved Smartsheet Inc. \nAsk AI",
+  "error": null,
+  "robots_allowed": true
+}

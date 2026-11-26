@@ -1,0 +1,33 @@
+{
+  "url": "https://grain.com/.well-known/openid-configuration",
+  "final_url": "https://grain.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "application/json; charset=utf-8",
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "21",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:27:46 GMT",
+    "x-request-id": "GOubVSetxz5rM3MnA2Zj",
+    "vary": "accept-encoding",
+    "set-cookie": "token=; path=/; domain=grain.com; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; secure; HttpOnly, logged_in=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; secure; HttpOnly, grain_logged_in=false; path=/; domain=grain.com; expires=Fri, 26 Nov 2027 13:27:46 GMT; max-age=31536000; secure; SameSite=Lax, ajs_anonymous_id=75480ce7-a7fc-4b22-9ec0-8495f97c6dd3; path=/; expires=Fri, 26 Nov 2027 13:27:46 GMT; max-age=31536000; secure; HttpOnly; SameSite=Lax, access_code=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; secure; HttpOnly",
+    "x-permitted-cross-domain-policies": "none",
+    "x-content-type-options": "nosniff",
+    "content-security-policy": "base-uri 'none'; object-src 'none'; script-src 'nonce-zD2tocqh9RZco9YY6k8qtw==' https://static.grain.com/js/ https://static.grain.com/live/; worker-src blob:; frame-src https://static.grain.com/widgets/ https://calendly.com https://player.vimeo.com grain:; frame-ancestors 'self'",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "strict-transport-security": "max-age=31536000; preload; includeSubDomains",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 35be2d26ef266faa3ec6ea6c4a7aa15c.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM54-P1",
+    "x-amz-cf-id": "DWI0Tdikrvhid_a2V9AZgDqEOkNHgNSSAYyJju3vJEFfMY5zVlSdFA==",
+    "x-robots-tag": "noindex, nofollow"
+  },
+  "fetched_at": "2026-11-26T13:27:46+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

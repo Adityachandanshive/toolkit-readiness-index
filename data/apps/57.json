@@ -1,0 +1,115 @@
+{
+  "id": 57,
+  "app": "Bright Data",
+  "hint": "brightdata.com",
+  "category": "Data, SEO and Scraping",
+  "one_line": "Bright Data offers a broad REST scraping/proxy API with Bearer API key, proxy user/pass, OAuth metadata, webhooks, free tiers, and an official MCP.",
+  "auth_methods": [
+    "bearer_token",
+    "api_key",
+    "basic",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Bright Data MCP",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not specified in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "brightdata",
+    "source": "https://docs.composio.dev/toolkits/brightdata",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://docs.brightdata.com/api-reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:43+00:00",
+      "quoted_snippet": "Authenticate with Bright Data using 1 of 2 methods: API Access with an API key or Native Access",
+      "content_hash": "90fe6531003d1e482d5bcbcafadcaadb0da98aae6359e708e6c892e1fa7ddf1f"
+    },
+    {
+      "url": "https://docs.brightdata.com/api-reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:43+00:00",
+      "quoted_snippet": "Native Access with proxy username and password.",
+      "content_hash": "90fe6531003d1e482d5bcbcafadcaadb0da98aae6359e708e6c892e1fa7ddf1f"
+    },
+    {
+      "url": "https://docs.brightdata.com/api-reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:43+00:00",
+      "quoted_snippet": "This <token> is your API key , which is required for every API request.",
+      "content_hash": "90fe6531003d1e482d5bcbcafadcaadb0da98aae6359e708e6c892e1fa7ddf1f"
+    },
+    {
+      "url": "https://brightdata.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:55+00:00",
+      "quoted_snippet": "Seamless API and webhook integration",
+      "content_hash": "e8e9c574ae3e3e11bc70b5c24e623765c62aedb6c94135bb29771c5107a84bf0"
+    },
+    {
+      "url": "https://brightdata.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:47+00:00",
+      "quoted_snippet": "Bright Data MCP Free Fastest way to start",
+      "content_hash": "7b4885204605810fa3b825df932d70b0b85f4cae3c27f27f704beec8f8bb89c6"
+    },
+    {
+      "url": "https://brightdata.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:47+00:00",
+      "quoted_snippet": "Free tier pricing available",
+      "content_hash": "7b4885204605810fa3b825df932d70b0b85f4cae3c27f27f704beec8f8bb89c6"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token",
+      "api_key",
+      "basic"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Bright Data MCP",
+    "buildability": "ready_now",
+    "main_blocker": "None",
+    "confidence": 0.95
+  },
+  "pass2_notes": "Confirmed Pass 1 verdict; added oauth2 from Stage 3 hit (https://brightdata.com/.well-known/oauth-authorization-server), webhook support from homepage/API reference, and official: prefix on Bright Data MCP."
+}

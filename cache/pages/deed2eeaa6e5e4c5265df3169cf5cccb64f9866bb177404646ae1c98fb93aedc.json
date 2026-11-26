@@ -1,0 +1,25 @@
+{
+  "url": "https://api.docs.dealcloud.com/llms.txt",
+  "final_url": "https://api.docs.dealcloud.com/llms.txt",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:28:33 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "x-powered-by": "Next.js",
+    "etag": "\"w67k0xe1lb1nk\"",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "strict-transport-security": "max-age=31536000; includeSubDomains"
+  },
+  "fetched_at": "2026-11-26T13:28:32+00:00",
+  "content_hash": "68bd18448bd172765e7e3ebdbc6426315e799391cce48421b013b92d62d8128c",
+  "raw_len": 2144,
+  "text_len": 69,
+  "text": "404: This page could not be found 404 \nThis page could not be found .",
+  "error": "http_404",
+  "robots_allowed": true
+}

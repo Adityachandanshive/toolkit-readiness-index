@@ -1,0 +1,114 @@
+{
+  "id": 71,
+  "app": "Notion",
+  "hint": "developers.notion.com",
+  "category": "Productivity and Project Management",
+  "one_line": "Notion offers a broad REST API with OpenAPI spec, OAuth2/PAT/Bearer auth, webhooks, and an official MCP server.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://developers.notion.com/openapi.json",
+    "existing_mcp": "official:https://developers.notion.com/docs/mcp",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Plan/pricing self-serve terms and exact request limits are not included in fetched text.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Request limits and Workspace block limits pages exist in navigation, but specific quotas are not in the fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "notion",
+    "source": "https://docs.composio.dev/toolkits/notion",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.88,
+  "evidence": [
+    {
+      "url": "https://developers.notion.com/docs/authorization",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:08+00:00",
+      "quoted_snippet": "include the API token in the Authorization header with every API request.",
+      "content_hash": "604e2ddf42a573e3b3529d5197b99b523d1b28f40b40bd667cbd6aad7c5b4157"
+    },
+    {
+      "url": "https://developers.notion.com/docs/authorization",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:08+00:00",
+      "quoted_snippet": "OAuth integrations and public integrations use the OAuth 2.0 protocol.",
+      "content_hash": "604e2ddf42a573e3b3529d5197b99b523d1b28f40b40bd667cbd6aad7c5b4157"
+    },
+    {
+      "url": "https://developers.notion.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:44+00:00",
+      "quoted_snippet": "Create a page in your Notion workspace with a personal access token and a single API request.",
+      "content_hash": "e889f5919249cf65ba1137d5765ba47119303b3a2b58bbe4023bb211542c3454"
+    },
+    {
+      "url": "https://developers.notion.com/reference/intro",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:03+00:00",
+      "quoted_snippet": "send an Authorization: Bearer header with your token and a Notion-Version header",
+      "content_hash": "376efa186f0b62bdaad7a7ad54eb379080faf8df87cfea51d2a4f94223a18b8d"
+    },
+    {
+      "url": "https://developers.notion.com/docs/mcp",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:13+00:00",
+      "quoted_snippet": "Connect AI assistants to Notion with MCP",
+      "content_hash": "32779c62c890b453f1d3c0509671ae3cc4390a7797351fc60832e70c1bc69989"
+    },
+    {
+      "url": "https://developers.notion.com/docs/mcp",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:13+00:00",
+      "quoted_snippet": "Connect your AI assistant to Notion with MCP to manage projects and tasks",
+      "content_hash": "32779c62c890b453f1d3c0509671ae3cc4390a7797351fc60832e70c1bc69989"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Self-serve plan/pricing eligibility, exact request limits, and sandbox availability are not stated in the fetched excerpts.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 72,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 72
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "bearer_token"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://developers.notion.com/docs/mcp",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Plan/pricing self-serve terms and exact request limits are not included in fetched text; workspace owner required for internal connections.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Stage 3 probe confirmed OpenAPI JSON at https://developers.notion.com/openapi.json and 401 JSON at https://api.notion.com/v1/users/me; docs confirm webhooks (32 events) and official MCP.; Pass 1 set openapi_spec_url to null, whereas Stage 3 probe found https://developers.notion.com/openapi.json.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+}

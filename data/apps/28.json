@@ -1,0 +1,110 @@
+{
+  "id": 28,
+  "app": "WhatsApp Business",
+  "hint": "developers.facebook.com/docs/whatsapp",
+  "category": "Communications and Messaging",
+  "one_line": "WhatsApp Business Cloud API is a broad REST JSON API using Bearer OAuth (non-2.0) tokens, webhooks, and test/sandbox support, with App Review and billing caveats.",
+  "auth_methods": [
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Pricing/prepaid billing and App Review guidelines are referenced in navigation without full policy details in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Requests count against the app's Messaging account request count; numeric limits not stated in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "whatsapp",
+    "source": "https://docs.composio.dev/toolkits/whatsapp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.8,
+  "evidence": [
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:14+00:00",
+      "quoted_snippet": "Calling sandbox account",
+      "content_hash": "35a5bbc4a406f7126c18bb06d583f35a1eccc8fe6b7693d6538f855847b7e770"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "Authentication uses OAuth (not 2.0) access tokens, while permissions restrict access to specific resources.",
+      "content_hash": "1d6d8b7bd55206c3f18c7fe6bb52484286dbdbb7447495efbea9798c2cd9463c"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/cloud-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:48+00:00",
+      "quoted_snippet": "The WhatsApp Business Platform Cloud API enables you to programmatically message and call on WhatsApp.",
+      "content_hash": "1d6d8b7bd55206c3f18c7fe6bb52484286dbdbb7447495efbea9798c2cd9463c"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:01+00:00",
+      "quoted_snippet": "It covers the basic setup steps, including registering as a developer, creating a Meta app, sending your first message",
+      "content_hash": "2356f9467efdd0d7e8400066334b113fd3ba9d0a9622ede6ba288aaf67e8456f"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:01+00:00",
+      "quoted_snippet": "View WhatsApp API OpenAPI Specification",
+      "content_hash": "2356f9467efdd0d7e8400066334b113fd3ba9d0a9622ede6ba288aaf67e8456f"
+    },
+    {
+      "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:01+00:00",
+      "quoted_snippet": "registering as a developer, creating a Meta app, sending your first message, and setting up a test webhook endpoint.",
+      "content_hash": "2356f9467efdd0d7e8400066334b113fd3ba9d0a9622ede6ba288aaf67e8456f"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Pricing/prepaid billing terms and Meta App Review gating requirements are linked in navigation but not detailed in fetched excerpts.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 47,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 47
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token"
+    ],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "API protocol style (REST vs GraphQL) and pricing/App Review gating details are not explicitly stated in excerpts.",
+    "confidence": 0.7
+  },
+  "pass2_notes": "Docs explicitly note 'OAuth (not 2.0) access tokens', test webhook setup, Calling sandbox account, and link github.com/meta/openapi (repo landing page, not raw OpenAPI JSON); developers.facebook.com/llms.txt also lists general Meta MCP docs.; Pass 1 marked api_type='unknown', whereas targeted excerpts show JSON HTTP POST endpoints on graph.facebook.com and link the WhatsApp API OpenAPI Specification."
+}

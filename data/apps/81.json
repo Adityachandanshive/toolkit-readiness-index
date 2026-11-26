@@ -1,0 +1,98 @@
+{
+  "id": 81,
+  "app": "Stripe",
+  "hint": "stripe.com/docs/api",
+  "category": "Finance and Fintech",
+  "one_line": "Stripe provides a broad, self-serve REST API with sandboxes, webhooks, API key/Basic/Bearer/OAuth2 auth, and an official MCP server.",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "basic",
+    "bearer_token"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://mcp.stripe.com",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Not detailed in provided excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "stripe",
+    "source": "https://docs.composio.dev/toolkits/stripe",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.98,
+  "evidence": [
+    {
+      "url": "https://docs.stripe.com/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:21+00:00",
+      "quoted_snippet": "The Stripe API is organized around REST .",
+      "content_hash": "943423d7e187f00f3585cd996849a525422b5e9608af6b7404f2becd837f5e0f"
+    },
+    {
+      "url": "https://docs.stripe.com/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:21+00:00",
+      "quoted_snippet": "You can use the Stripe API in sandboxes without affecting your live data or interacting with banking networks.",
+      "content_hash": "943423d7e187f00f3585cd996849a525422b5e9608af6b7404f2becd837f5e0f"
+    },
+    {
+      "url": "https://docs.stripe.com/api/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:27+00:00",
+      "quoted_snippet": "The Stripe API uses API keys to authenticate requests.",
+      "content_hash": "068cbb6c4a0b0c52ebe089d5ad4d26e8baf10ab99a37ac34f365deaa8217ff3a"
+    },
+    {
+      "url": "https://docs.stripe.com/mcp",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:30+00:00",
+      "quoted_snippet": "Stripe’s MCP server supports two authentication methods:",
+      "content_hash": "39875d8c5757186d1ed0e9f7766d57d1069588e1291b8c35c13b8e19a2508c40"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 85,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 85
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://mcp.stripe.com",
+    "buildability": "ready_now",
+    "main_blocker": "None",
+    "confidence": 0.95
+  },
+  "pass2_notes": "Confirmed REST API, broad resource coverage, webhooks, sandboxes, and official MCP server at https://mcp.stripe.com. Stage 3 probe returned 401 with WWW-Authenticate: Basic realm=\"Stripe\", and docs also show Bearer auth and OAuth for MCP.; Pass 1 listed existing_mcp without 'official:' prefix and omitted 'basic'/'bearer_token' auth transports documented in Stripe API reference and WWW-Authenticate: Basic header."
+}

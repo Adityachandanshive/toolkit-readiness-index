@@ -1,0 +1,27 @@
+{
+  "url": "https://ipayx.ai/robots.txt",
+  "final_url": "https://www.ipayx.ai/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:29 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "x-deployment-id": "psr2.918c0187-9e3a-4339-9bd0-1988c5c1a699.1796304209.k1ryQFOGY0CO9x1BB4BdI-n7P8Fx-nsQDd23E433PjE",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-content-type-options": "nosniff",
+    "etag": "W/\"91619cb03fa1f2b03000483616f62ea1\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093536c9df0aaa-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:29+00:00",
+  "content_hash": "4ae3f7a3682942979dd03ed200681734c34fb01a01b6f406b64c87b162c3fdb8",
+  "raw_len": 277,
+  "text_len": 277,
+  "text": "User-agent: Googlebot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: facebookexternalhit\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Perplexity-User\nAllow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: https://www.ipayx.ai/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

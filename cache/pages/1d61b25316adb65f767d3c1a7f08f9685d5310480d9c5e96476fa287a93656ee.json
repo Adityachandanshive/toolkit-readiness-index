@@ -1,0 +1,30 @@
+{
+  "url": "https://plaid.com/robots.txt",
+  "final_url": "https://plaid.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "419",
+    "connection": "keep-alive",
+    "server": "AmazonS3",
+    "date": "Thu, 26 Nov 2026 13:19:10 GMT",
+    "last-modified": "Wed, 25 Nov 2026 19:34:29 GMT",
+    "x-amz-version-id": "FQKUlMCeWb.IcHvQqLQZiIWQlz0Jo_3B",
+    "etag": "\"d15b65b8212af7244ba0d96bb0271597\"",
+    "x-cache": "Hit from cloudfront",
+    "via": "1.1 3a5088f7cc1d07237b5be6d9d266c404.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS53-P4",
+    "x-amz-cf-id": "8qb7WXgZlsv8j7rfVsrDeRWNdiPoAaLZyk6j4PQi-vH19TwIMW3JjQ==",
+    "age": "254",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "cross-origin-opener-policy": "same-origin-allow-popups"
+  },
+  "fetched_at": "2026-11-26T13:23:23+00:00",
+  "content_hash": "deea86f2420f1a2bb7a381c2dd58b4926963c08266eefcec8f9a05c4e9cf1a6e",
+  "raw_len": 419,
+  "text_len": 419,
+  "text": "# LLM-friendly summaries: https://plaid.com/llms.txt and https://plaid.com/docs/llms.txt\n\nUser-agent: *\nDisallow: /api/\nDisallow: /link/\nDisallow: /sandbox/\nDisallow: /errors/\nDisallow: /contact/sales/\nDisallow: /unsubscribed/\nDisallow: /data/*.schema.json$\nDisallow: /documents/*-customer-story.pdf$\nDisallow: /documents/*-case-study.pdf$\nDisallow: /documents/*-Case-Study.pdf$\n\nSitemap: https://plaid.com/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

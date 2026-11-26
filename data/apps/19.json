@@ -1,0 +1,116 @@
+{
+  "id": 19,
+  "app": "Gorgias",
+  "hint": "gorgias.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Broad REST API with OAuth2, developer sandbox account, free trial, and 2 req/s rate limit.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Strict 2 req/s API rate limit on standard plans (4 req/s Enterprise), public apps require review, and webhooks/non-OAuth auth details are not in excerpts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "2 req/s on standard pricing plans; 4 requests per second on Enterprise.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "gorgias",
+    "source": "https://docs.composio.dev/toolkits/gorgias",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.8,
+  "evidence": [
+    {
+      "url": "https://developers.gorgias.com/reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:33+00:00",
+      "quoted_snippet": "On this page, you'll find the complete REST API reference, examples, definitions of objects, and guides.",
+      "content_hash": "e205aa3a3b5cb182d5d6cfa81a0218ff40c94ca4e9015c6ba0d6e3fe42c3539b"
+    },
+    {
+      "url": "https://developers.gorgias.com/reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:33+00:00",
+      "quoted_snippet": "Gorgias REST API",
+      "content_hash": "e205aa3a3b5cb182d5d6cfa81a0218ff40c94ca4e9015c6ba0d6e3fe42c3539b"
+    },
+    {
+      "url": "https://developers.gorgias.com/reference/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:33+00:00",
+      "quoted_snippet": "Tickets The Ticket object",
+      "content_hash": "e205aa3a3b5cb182d5d6cfa81a0218ff40c94ca4e9015c6ba0d6e3fe42c3539b"
+    },
+    {
+      "url": "https://developers.gorgias.com/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:34+00:00",
+      "quoted_snippet": "- [OAuth2 Scopes](https://developers.gorgias.com/docs/oauth2-scopes.md): OAuth2 scopes allow to limit your app's access to Gorgias user’s account data.",
+      "content_hash": "22b8ff1f08aaee2a84b29e5c8bcce2a3f1e372add3b21dadfbca621c22aa094f"
+    },
+    {
+      "url": "https://developers.gorgias.com/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:34+00:00",
+      "quoted_snippet": "- [1. Register on Developer Portal & Get Gorgias Sandbox Account](https://developers.gorgias.com/docs/1-register-on-developer-portal.md)",
+      "content_hash": "22b8ff1f08aaee2a84b29e5c8bcce2a3f1e372add3b21dadfbca621c22aa094f"
+    },
+    {
+      "url": "https://www.gorgias.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:36+00:00",
+      "quoted_snippet": "API rate limit 2 req/s 2 req/s 2 req/s 2 req/s",
+      "content_hash": "87ac95d02b6b80ffc11a222ad8c7b722c0ef138f61e3897d2e223156dd0ee67a"
+    },
+    {
+      "url": "https://www.gorgias.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:36+00:00",
+      "quoted_snippet": "Start free trial No credit card required",
+      "content_hash": "87ac95d02b6b80ffc11a222ad8c7b722c0ef138f61e3897d2e223156dd0ee67a"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 60,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 10,
+    "total": 60
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Authentication page not fetched (only sidebar link visible); auth method and webhooks unverified.",
+    "confidence": 0.7
+  },
+  "pass2_notes": "Resolved Pass 1 missing auth_methods, sandbox, and rate limits via developers.gorgias.com/llms.txt and gorgias.com/pricing; webhook support remains unverified in excerpts.; Pass 1 left auth_methods empty and needs_human=true claiming auth and rate limits were unknown, whereas llms.txt documents OAuth2 Scopes + Developer Sandbox Account and pricing specifies 2 req/s (4 req/s Enterprise)."
+}

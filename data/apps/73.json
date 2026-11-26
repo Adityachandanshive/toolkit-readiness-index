@@ -1,0 +1,106 @@
+{
+  "id": 73,
+  "app": "Linear",
+  "hint": "developers.linear.app",
+  "category": "Productivity and Project Management",
+  "one_line": "Linear provides a broad GraphQL API with introspection, OAuth2/API key/Bearer auth, webhooks, TypeScript SDK, and an official MCP server.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://linear.app/docs/mcp",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Specific rate limits, Linear plan eligibility for API access, and sandbox availability are not detailed in fetched text.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limiting page is listed in navigation, but exact quotas are not present in the fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "linear",
+    "source": "https://docs.composio.dev/toolkits/linear",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.88,
+  "evidence": [
+    {
+      "url": "https://linear.app/developers/graphql",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:08+00:00",
+      "quoted_snippet": "The Linear API supports personal API keys and OAuth2 authentication.",
+      "content_hash": "79861ee34c6d544d920b713896f5d2922b1f1500d002883c22480b022ee84c28"
+    },
+    {
+      "url": "https://linear.app/developers/graphql",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:08+00:00",
+      "quoted_snippet": "https://api.linear.app/graphql It supports introspection so you can query the whole schema.",
+      "content_hash": "79861ee34c6d544d920b713896f5d2922b1f1500d002883c22480b022ee84c28"
+    },
+    {
+      "url": "https://linear.app/developers/graphql",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:08+00:00",
+      "quoted_snippet": "Linear’s public API is built using GraphQL.",
+      "content_hash": "79861ee34c6d544d920b713896f5d2922b1f1500d002883c22480b022ee84c28"
+    },
+    {
+      "url": "https://linear.app/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:45+00:00",
+      "quoted_snippet": "connect to the Linear MCP server at https://mcp.linear.app/mcp to read and change issues, projects, and documents.",
+      "content_hash": "e75bb7779a4f0f36549b8f43e7120ded8d0e19bdcb537c07a71f956a264b5919"
+    },
+    {
+      "url": "https://linear.app/docs/mcp",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:20+00:00",
+      "quoted_snippet": "Read-write access is provided through https://mcp.linear.app/mcp by default.",
+      "content_hash": "ae460566c2c92da7bcb507d81424d10dba4aa8835cc5b6ceb4194d9dece8535a"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Linear plan/pricing eligibility for API access, specific rate limits, and sandbox availability are not explicitly stated in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 72,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 10,
+    "absence_of_blockers": 12,
+    "total": 72
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "api_key",
+      "bearer_token"
+    ],
+    "self_serve": "unknown",
+    "api_type": "graphql",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://linear.app/docs/mcp",
+    "buildability": "ready_now",
+    "main_blocker": "Specific rate limits, pricing/plan eligibility for API access, and sandbox availability are not detailed in fetched text.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Pass 1 confirmed; updated existing_mcp with 'official:' prefix and confirmed webhooks support from developer navigation and llms.txt.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://www.pipedrive.com/en/pricing",
+  "final_url": "https://www.pipedrive.com/en/pricing",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:24 GMT",
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+    "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+    "referrer-policy": "same-origin",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-content-type-options": "nosniff",
+    "vary": "accept-encoding",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a609322d4cb34817-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:21:26+00:00",
+  "content_hash": "c235d89cf56b74636d889fd08404989286f6677ee061b6ef47820cc124eb02a4",
+  "raw_len": 196460,
+  "text_len": 672,
+  "text": "Attention Required Sorry, you have been blocked \nYou are unable to access our website. \nWhy have I been blocked? \nOur website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. \nWhat can I do to resolve this? \nEmail [email protected] and let us know you were blocked. Please include what you were doing when this page came up and include the Cloudflare Ray ID found at the bottom of this page. \nCloudflare Ray ID: a609322d4cb34817 Client IP: 157.119.169.140",
+  "error": "http_403",
+  "robots_allowed": true
+}

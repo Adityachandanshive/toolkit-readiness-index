@@ -1,0 +1,32 @@
+{
+  "url": "https://docs.ahrefs.com/robots.txt",
+  "final_url": "https://docs.ahrefs.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:26 GMT",
+    "content-type": "text/plain; charset=utf8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Wed, 25 Nov 2026 20:17:32 GMT",
+    "vary": "Accept-Encoding",
+    "etag": "W/\"6b07425c-57\"",
+    "cache-control": "no-cache",
+    "content-encoding": "gzip",
+    "set-cookie": "__cf_bm=R6ThTdIDtLC1PNaHCyH.NvzkhMHCH5aGHOEih8QCQUc-1795699346.2948527-1.0.1.1-LC_M74HT6bA3VcJZjAAHJ1WXwZpufjBRhHaWB_mDNNzm_w.Dl6Dx0ez7IR4J3.ujpgxOQDVPBg88.ozutlFekdJqxmg5UKb3L.uIS011AHZSN6ITUspiBAHc8I1.xxX2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=ahrefs.com; Expires=Thu, 26 Nov 2026 13:52:26 GMT, __cflb=02DiuEtY3ZSAWP9N4QTAgKuBACdQZGD9sECgfUA6Mf71W; HttpOnly; SameSite=None; Secure; Path=/; Expires=Fri, 27 Nov 2026 12:22:26 GMT",
+    "cf-cache-status": "BYPASS",
+    "link": "</openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\"",
+    "cf-apo-via": "origin,host",
+    "server-timing": "cfCacheStatus;desc=\"BYPASS\", cfEdge;dur=69,cfOrigin;dur=5",
+    "cf-ray": "a60933b25a52a7c6-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:22:26+00:00",
+  "content_hash": "4cf3e0a245ed2b4c5e615e147e0ad811a8a81d2059885757a224ca22900bd989",
+  "raw_len": 87,
+  "text_len": 87,
+  "text": "User-agent: *\nAllow: /\nDisallow: /_next/\n\nSitemap: https://docs.ahrefs.com/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

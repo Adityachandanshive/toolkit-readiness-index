@@ -1,0 +1,109 @@
+{
+  "id": 59,
+  "app": "Waterfall.io",
+  "hint": "waterfall.io (contact/company intel)",
+  "category": "Data, SEO and Scraping",
+  "one_line": "Waterfall.io provides a broad B2B enrichment REST API using x-api-key auth and Ed25519 webhooks, but onboarding appears gated behind Book a Call.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "contact_sales",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "needs_outreach",
+  "main_blocker": "No visible self-serve sign-up or public pricing tiers; homepage only offers Book a Call.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Custom per-sub-key rate limits supported via API Keys - Modify; exact default limits not shown in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://docs.waterfall.io/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:55+00:00",
+      "quoted_snippet": "The Waterfall API is available at https://api.waterfall.io . Send your API key in the x-api-key header.",
+      "content_hash": "7104185c6cf733138a15f52e61c7c5717ab064b8c684ac39e1c2e46ab72eeb5d"
+    },
+    {
+      "url": "https://docs.waterfall.io/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:55+00:00",
+      "quoted_snippet": "Fetch public Ed25519 keys for verifying signed webhook deliveries.",
+      "content_hash": "7104185c6cf733138a15f52e61c7c5717ab064b8c684ac39e1c2e46ab72eeb5d"
+    },
+    {
+      "url": "https://docs.waterfall.io/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:41+00:00",
+      "quoted_snippet": "Verify Waterfall webhook deliveries using Ed25519 signatures.",
+      "content_hash": "12a9a75a3df0fefe0a52b618618a5efe29fbc4ab6e003025bbbde7d21617843d"
+    },
+    {
+      "url": "https://waterfall.io/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:47+00:00",
+      "quoted_snippet": "Usage-based pricing with no surprises. Pay for what you use, scale as you grow, no hidden fees.",
+      "content_hash": "2d512653672881f9634355fbe3c004fd7b119acc39e8031a6f8264450188af4f"
+    },
+    {
+      "url": "https://waterfall.io/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:47+00:00",
+      "quoted_snippet": "Pay only for what you actually use. No monthly commitments or short-term credit expiration",
+      "content_hash": "2d512653672881f9634355fbe3c004fd7b119acc39e8031a6f8264450188af4f"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://api.waterfall.io/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:05+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Confirm via docs.waterfall.io/v1/authentication.md or sales whether API keys can be self-provisioned without booking a call.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 42,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 2,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 42
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "contact_sales",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "needs_outreach",
+    "main_blocker": "Homepage offers Book a Call / request review without a visible self-serve sign-up or pricing page.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Confirmed Pass 1 verdict. Targeted docs.waterfall.io and llms.txt confirm REST API (x-api-key), Ed25519-signed webhooks, and an OpenAPI spec doc page (https://docs.waterfall.io/v1/openapi-spec.md, though raw spec URL was not hit by Stage 3), while waterfall.io still shows only Book a Call with no self-serve signup."
+}

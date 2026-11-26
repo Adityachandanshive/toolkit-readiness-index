@@ -1,0 +1,18 @@
+{
+  "url": "https://www.paygent.com/v3/api-docs",
+  "final_url": "https://www.paygent.com/v3/api-docs",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "content-type": "text/html",
+    "date": "Thu, 26 Nov 2026 13:27:34 GMT",
+    "content-length": "114"
+  },
+  "fetched_at": "2026-11-26T13:27:34+00:00",
+  "content_hash": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+  "raw_len": 114,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

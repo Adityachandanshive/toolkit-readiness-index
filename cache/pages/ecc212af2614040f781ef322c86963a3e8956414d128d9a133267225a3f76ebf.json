@@ -1,0 +1,28 @@
+{
+  "url": "https://transcriptapi.com/.well-known/openid-configuration",
+  "final_url": "https://transcriptapi.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:41 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "9",
+    "connection": "keep-alive",
+    "content-security-policy": "frame-ancestors 'none'",
+    "server": "cloudflare",
+    "vary": "Accept-Encoding",
+    "x-frame-options": "DENY",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=yD3n0ANUgXlvhmEEq8VttPcblAni62TJFIT%2Bs4vGHMNiC%2BhW%2BpFY7rhRJ3p8lgoG22spWeZeGtaQDhnKLZN4npAATy4p0cBiyO2A5pJ632%2BnOEv%2FyHFxNbCgQj6B2EYzrlWHtA%3D%3D\"}]}",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-ray": "a6093b64c9fd34be-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:41+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

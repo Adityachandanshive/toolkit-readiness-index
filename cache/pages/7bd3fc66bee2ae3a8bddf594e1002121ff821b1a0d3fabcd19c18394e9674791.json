@@ -1,0 +1,27 @@
+{
+  "url": "https://developer.vonage.com/swagger.json",
+  "final_url": "https://developer.vonage.com/en/swagger.json",
+  "http_status": 404,
+  "content_type": "text/html;charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:07 GMT",
+    "content-type": "text/html;charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "envoy",
+    "x-powered-by": "Nuxt",
+    "content-encoding": "gzip",
+    "x-envoy-upstream-service-time": "66",
+    "x-frame-options": "deny",
+    "x-xss-protection": "1; mode=block",
+    "strict-transport-security": "max-age=31536000; includeSubdomains",
+    "x-content-type-options": "nosniff"
+  },
+  "fetched_at": "2026-11-26T13:27:06+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,32 @@
+{
+  "url": "https://developers.squarespace.com/swagger.json",
+  "final_url": "https://developers.squarespace.com/swagger.json",
+  "http_status": 404,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:17 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "zuplo-build": "be5ab419-766e-4aa7-bc6d-f1686a7a96da",
+    "cache-control": "no-cache, no-store, max-age=0, must-revalidate",
+    "vary": "Accept-Encoding",
+    "zuplo-trace": "l1WHkKPXHi0uR9e__9Xq9XCucVrovNHE81GuV0fnH21d-gVX6xDi-A==",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "zuplo-cache": "Error from origin",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "cf-cache-status": "DYNAMIC",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093ac98ed96e02-BOM"
+  },
+  "fetched_at": "2026-11-26T13:27:17+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://shopify.dev/robots.txt",
+  "final_url": "https://shopify.dev/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:08 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding,Accept, Accept-Encoding",
+    "cache-control": "public, max-age=3600, stale-while-revalidate=82800",
+    "etag": "W/\"7ff8fc1dfc50a71d\"",
+    "strict-transport-security": "max-age=15552000; includeSubDomains; preload",
+    "content-encoding": "gzip",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ho8lThk3Ns1ApdifbW%2FbanqQagCbBW0CU3Whw4jkptBO90guXvVjD6vqCRSepglrQfuvluVNDsc0GqpknBYUXZ4cGEKBaa%2FkZOfGmn3HlA2kL4Q%2BxsSULqaLmODR\"}]}",
+    "x-dc": "gcp-asia-southeast1,gcp-us-east1",
+    "x-request-id": "6ddfce53-4c82-4a24-94bb-0bdaab6f6811-1795699327",
+    "server": "cloudflare",
+    "x-content-type-options": "nosniff",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "cf-cache-status": "EXPIRED",
+    "cf-ray": "a609333fda659a5e-BOM"
+  },
+  "fetched_at": "2026-11-26T13:22:08+00:00",
+  "content_hash": "b5c4700182a4dece4c5215903d36b6da7207855656230c6babe0dba69c5fefc9",
+  "raw_len": 2170,
+  "text_len": 2170,
+  "text": "# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n\nUser-agent: *\nDisallow: /*?*shpxid=*\nDisallow: /beta/\nDisallow: /api/shipping-partner-platform/\nDisallow: /docs/api/shipping-partner-platform/\nDisallow: /api/shop-partners/\nDisallow: /docs/api/shop-partners/\nDisallow: /api/shop-users/\nDisallow: /docs/api/shop-users/\nDisallow: *?*itcat=*\nDisallow: /sitemap_md.xml\n\nUser-agent: CCBot\nDisallow: /*?*shpxid=*\nDisallow: /beta/\nDisallow: /api/shipping-partner-platform/\nDisallow: /docs/api/shipping-partner-platform/\nDisallow: /api/shop-partners/\nDisallow: /docs/api/shop-partners/\nDisallow: /api/shop-users/\nDisallow: /docs/api/shop-users/\nDisallow: /apps/default-app-home\nDisallow: *?*itcat=*\n\nUser-agent: ChatGPT-User\nDisallow: /*?*shpxid=*\nDisallow: /beta/\nDisallow: /api/shipping-partner-platform/\nDisallow: /docs/api/shipping-partner-platform/\nDisallow: /api/shop-partners/\nDisallow: /docs/api/shop-partners/\nDisallow: /api/shop-users/\nDisallow: /docs/api/shop-users/\nDisallow: /apps/default-app-home\nDisallow: *?*itcat=*\n\nUser-agent: GPTBot\nAllow: /sitemap_md.xml\nDisallow: /*?*shpxid=*\nDisallow: /beta/\nDisallow: /api/shipping-partner-platform/\nDisallow: /docs/api/shipping-partner-platform/\nDisallow: /api/shop-partners/\nDisallow: /docs/api/shop-partners/\nDisallow: /api/shop-users/\nDisallow: /docs/api/shop-users/\nDisallow: /apps/default-app-home\nDisallow: *?*itcat=*\n\nUser-agent: ClaudeBot\nDisallow: /*?*shpxid=*\nDisallow: /beta/\nDisallow: /api/shipping-partner-platform/\nDisallow: /docs/api/shipping-partner-platform/\nDisallow: /api/shop-partners/\nDisallow: /docs/api/shop-partners/\nDisallow: /api/shop-users/\nDisallow: /docs/api/shop-users/\nDisallow: /apps/default-app-home\nDisallow: *?*itcat=*\n\nUser-agent: Claude-User\nDisallow: /*?*shpxid=*\nDisallow: /beta/\nDisallow: /api/shipping-partner-platform/\nDisallow: /docs/api/shipping-partner-platform/\nDisallow: /api/shop-partners/\nDisallow: /docs/api/shop-partners/\nDisallow: /api/shop-users/\nDisallow: /docs/api/shop-users/\nDisallow: /apps/default-app-home\nDisallow: *?*itcat=*\n\nSitemap: https://shopify.dev/sitemap_md.xml\nSitemap: https://shopify.dev/sitemap.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

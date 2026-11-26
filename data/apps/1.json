@@ -1,0 +1,107 @@
+{
+  "id": 1,
+  "app": "Salesforce",
+  "hint": "salesforce.com",
+  "category": "CRM and Sales",
+  "one_line": "Pricing page confirms free trial and Developer Edition, and /llms.txt confirms APIs exist, but /docs lacks API specs or auth details.",
+  "auth_methods": [],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "unknown",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Developer documentation excerpt only contains a portal summary and link to /docs/llms.txt without auth, API protocol, endpoint breadth, or rate limit details.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "salesforce",
+    "source": "https://docs.composio.dev/toolkits/salesforce",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.35,
+  "evidence": [
+    {
+      "url": "https://developer.salesforce.com/docs",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:08+00:00",
+      "quoted_snippet": "Developer Documentation | Salesforce Developers",
+      "content_hash": "84cd63b7018d55e094c1f3882384b0780e2130150508fc9845e8ef2cbdc911f5"
+    },
+    {
+      "url": "https://developer.salesforce.com/llms.txt",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:30+00:00",
+      "quoted_snippet": "provides documentation, tools, APIs, tutorials, sample code, and community resources",
+      "content_hash": "e452eed7d792e405793623a1b763adcefe7b0783f1e5c7654d456ccfa0968f44"
+    },
+    {
+      "url": "https://www.salesforce.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:20+00:00",
+      "quoted_snippet": "Explore free trial offers for Salesforce data, analytics, and CRM products",
+      "content_hash": "62df8244716bf42cea0ce550f0fd0c53f23a5372812db41b5d53e7ccd0b4f973"
+    },
+    {
+      "url": "https://www.salesforce.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:20+00:00",
+      "quoted_snippet": "Developer Edition Build enterprise-quality apps fast and get hands-on with Agentforce",
+      "content_hash": "62df8244716bf42cea0ce550f0fd0c53f23a5372812db41b5d53e7ccd0b4f973"
+    },
+    {
+      "url": "https://www.salesforce.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:20+00:00",
+      "quoted_snippet": "Salesforce Pricing: See Pricing Plans for All Salesforce Products",
+      "content_hash": "62df8244716bf42cea0ce550f0fd0c53f23a5372812db41b5d53e7ccd0b4f973"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://help.salesforce.com/s/articleView?id=sf.remoteaccess_oauth_flows.htm",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:21:14+00:00"
+    }
+  ],
+  "conflicts": [
+    "Stage 3 probe to https://login.salesforce.com/services/oauth2/token returned HTTP 400 application/json, suggesting an OAuth2 token endpoint exists, though not documented in the HTTP 200 excerpts."
+  ],
+  "needs_human": true,
+  "needs_human_reason": "HTTP 200 doc excerpts lack API protocol, endpoint breadth, webhooks, sandbox, and explicit auth documentation.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 15,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 15,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 15
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "Fetched developer docs and pricing pages contain only navigation menus without auth, pricing, or API specification details.",
+    "confidence": 0.2
+  },
+  "pass2_notes": "Updated self_serve from 'unknown' to 'trial' based on pricing page free trial offers and Developer Edition. Kept auth_methods=[] and api_type/api_breadth/buildability='unknown' because no HTTP 200 excerpt documents auth or API specs (though Stage 3 unauth probe to /services/oauth2/token returned 400 JSON).; Pass 1 set self_serve='unknown', but https://www.salesforce.com/pricing/ (HTTP 200) explicitly advertises free trial offers and Developer Edition."
+}

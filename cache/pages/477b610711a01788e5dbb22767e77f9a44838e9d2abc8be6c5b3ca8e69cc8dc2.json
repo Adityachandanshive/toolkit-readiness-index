@@ -1,0 +1,30 @@
+{
+  "url": "https://discord.com/.well-known/openid-configuration",
+  "final_url": "https://discord.com/.well-known/openid-configuration",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:05 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "public, max-age=3600",
+    "x-frame-options": "DENY",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "x-content-type-options": "nosniff",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=OMeAVvjZRk8wEW3pNUNvhhHAtE%2BvMenGFMQ1G03abes7ciWfeTMqxP%2FOmn0yrY8f1NeZpiYTXReJs4mGE9F2b6FJCQRfWMrVteu65ZL5sZKTu7EDxsb2XotSUf%2FE\"}]}",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "reporting-endpoints": "csp-sentry=\"https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093a819c3dc62d-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:04+00:00",
+  "content_hash": "cbc6adf95a70292fba56db160ecbd3b1848120cc2cb1866ce91f4939ffc87fa5",
+  "raw_len": 753,
+  "text_len": 753,
+  "text": "{\n    \"issuer\": \"https://discord.com\",\n    \"authorization_endpoint\": \"https://discord.com/api/oauth2/authorize\",\n    \"token_endpoint\": \"https://discord.com/api/oauth2/token\",\n    \"token_endpoint_auth_methods_supported\": [\n        \"client_secret_basic\",\n        \"client_secret_post\",\n        \"none\"\n    ],\n    \"userinfo_endpoint\": \"https://discord.com/api/oauth2/userinfo\",\n    \"jwks_uri\": \"https://discord.com/api/oauth2/keys\",\n    \"response_types_supported\": [\n        \"code\",\n        \"token\"\n    ],\n    \"subject_types_supported\": [\n        \"public\"\n    ],\n    \"id_token_signing_alg_values_supported\": [\n        \"RS256\"\n    ],\n    \"code_challenge_methods_supported\": [\n        \"S256\"\n    ],\n    \"authorization_response_iss_parameter_supported\": true\n}\n",
+  "error": null,
+  "robots_allowed": true
+}

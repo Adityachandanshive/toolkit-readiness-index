@@ -1,0 +1,33 @@
+{
+  "url": "https://supabase.com/.well-known/openid-configuration",
+  "final_url": "https://supabase.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "age": "0",
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "content-encoding": "gzip",
+    "content-security-policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://ss.supabase.com https://ph.supabase.com https://*.usercentrics.eu https://platform.twitter.com https://cdn.syndication.twimg.com https://js.hsforms.net https://*.hsforms.net https://static.hsappstatic.net https://js.hcaptcha.com https://*.hcaptcha.com https://import-cdn.default.com https://bwa.marketplace.awsstatic.com https://cdn.jsdelivr.net/gh/hiunicornstudio/; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:27:26 GMT",
+    "etag": "W/\"opylmwwfblbpy\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/404",
+    "x-nextjs-rewritten-path": "/.well-known/openid-configuration",
+    "x-powered-by": "Next.js",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1::sin1::hcmmp-1795699646422-e0250793f8e0",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:25+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

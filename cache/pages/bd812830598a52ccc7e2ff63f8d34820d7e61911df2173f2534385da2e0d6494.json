@@ -1,0 +1,33 @@
+{
+  "url": "https://woocommerce.com/openapi.json",
+  "final_url": "https://woocommerce.com/openapi.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:27:13 GMT",
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding, accept, content-type",
+    "x-hacker": "If you're reading this, you should visit https://join.a8c.com/viphacker and apply to join the fun, mention this header.",
+    "x-powered-by": "WordPress VIP <https://wpvip.com>",
+    "host-header": "a9130478a60e5f9135f765b23f26593b",
+    "x-frame-options": "SAMEORIGIN",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "content-security-policy": "upgrade-insecure-requests",
+    "link": "<https://woocommerce.com/wp-json/>; rel=\"https://api.w.org/\"",
+    "content-encoding": "gzip",
+    "x-rq": "bom3 0 40 9980",
+    "x-cache": "EXPIRED",
+    "strict-transport-security": "max-age=31536000;includeSubdomains"
+  },
+  "fetched_at": "2026-11-26T13:27:12+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

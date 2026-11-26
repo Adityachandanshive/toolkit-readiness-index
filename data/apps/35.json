@@ -1,0 +1,104 @@
+{
+  "id": 35,
+  "app": "Mailchimp",
+  "hint": "mailchimp.com/developer",
+  "category": "Marketing, Ads, Email and Social",
+  "one_line": "Mailchimp Marketing API is a self-serve REST API with a Free tier, API key and OAuth 2.0 auth, webhooks, and an official MCP server listed in docs.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Mailchimp MCP server",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; Free plan (up to 250 contacts, 500 sends/month) and self-serve API keys/OAuth apps are available, though exact rate limit numbers and sandbox status are not in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits and timeouts section exists in docs navigation, but numeric limits are not in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "mailchimp",
+    "source": "https://docs.composio.dev/toolkits/mailchimp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:58+00:00",
+      "quoted_snippet": "The Marketing API generally follows REST conventions, with some deviations.",
+      "content_hash": "84fe3e475fac05921a3eb101800e2736b4e0d5404cf8054e89a5ec21717d6ef8"
+    },
+    {
+      "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:58+00:00",
+      "quoted_snippet": "We use the OpenAPI Specification (formerly known as Swagger) to describe each endpoint.",
+      "content_hash": "84fe3e475fac05921a3eb101800e2736b4e0d5404cf8054e89a5ec21717d6ef8"
+    },
+    {
+      "url": "https://mailchimp.com/developer/marketing/guides/access-user-data-oauth-2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:02+00:00",
+      "quoted_snippet": "Webhooks — keeping your platform in step with changes made in Mailchimp",
+      "content_hash": "e259bcc14d9eb338af7290b22e3892a274336cb915b444f175a6fefa780c28bc"
+    },
+    {
+      "url": "https://mailchimp.com/developer/marketing/guides/access-user-data-oauth-2/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:02+00:00",
+      "quoted_snippet": "Registering gives you the client_id and client_secret your server needs.",
+      "content_hash": "e259bcc14d9eb338af7290b22e3892a274336cb915b444f175a6fefa780c28bc"
+    },
+    {
+      "url": "https://mailchimp.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:05+00:00",
+      "quoted_snippet": "Cancel or downgrade to our basic Free plan at any time.",
+      "content_hash": "c0470ea18cf339a6980fe3e540178a272bd9004cd5a3050e26d706330d721d13"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 79,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 79
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing/plan tiers were not present in the fetched pricing page text; sandbox availability and exact rate limits are not stated.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Resolved Pass 1 pricing gap: mailchimp.com/pricing confirms a Free plan (250 contacts, max 500 sends/mo or 250/day). Stage 3 OAuth2 metadata probe returned HTTP 200, and developer docs list MCP server under 'Build with AI tools'.; Pass 1 marked self_serve='unknown', buildability='ready_with_caveats', and needs_human=true because pricing failed to parse; targeted pricing excerpt proves a Free plan exists, and docs/llms/probes confirm REST, API key, OAuth 2.0, webhooks, and an official MCP server."
+}

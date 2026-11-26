@@ -1,0 +1,30 @@
+{
+  "url": "https://otter.ai/v3/api-docs",
+  "final_url": "https://otter.ai/v3/api-docs",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:40 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "link": "<https://assets.otter.ai/_next/static/media/AvertaStd_Regular-s.p.1jaxvuztfuv99.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/AvertaStd_RegularItalic-s.p.38ta7qrjw0c9v.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/AvertaStd_Semibold-s.p.30bg8d3l4u81b.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/AvertaStd_SemiboldItalic-s.p.24bxp49hys9_6.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/CircularStd_Black-s.p.2gh-23evabgsn.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/CircularStd_Bold-s.p.1w8kbo2-dek4s.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/CircularStd_Book-s.p.3fp451641xk10.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/CircularStd_Light-s.p.08b9vp7yv-0r7.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", <https://assets.otter.ai/_next/static/media/CircularStd_Medium-s.p.2etixiy5aaoyp.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "content-encoding": "gzip",
+    "x-frame-options": "SAMEORIGIN",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "content-security-policy": "frame-ancestors https://outlook.office.com https://*.office365.com https://outlook.office365.com https://outlook.live.com https://outlook.cloud.microsoft *.otter.ai https://otter.ai; script-src 'unsafe-inline' 'unsafe-eval' 'self' blob: *.otter.ai https://ajax.aspnetcdn.com https://appsforoffice.microsoft.com/ https://tracking.g2crowd.com/ https://action.dstillery.com/ https://cdn.amplitude.com https://cdn.lr-ingest.io https://www.google-analytics.com https://www.googletagmanager.com https://connect.facebook.net https://www.facebook.com https://apis.google.com https://secure.aadcdn.microsoftonline-p.com https://appleid.cdn-apple.com https://d.impactradius-event.com https://js.stripe.com https://checkout.stripe.com https://www.dropbox.com https://api.onesignal.com https://cdn.onesignal.com https://onesignal.com https://static.ads-twitter.com https://bat.bing.com https://www.redditstatic.com https://analytics.twitter.com *.sentry.io https://cdnjs.cloudflare.com https://www.google.com https://ws-assets.zoominfo.com https://ws.zoominfo.com https://www.gstatic.com https://embed.typeform.com https://services.otter.ai js.hs-scripts.com snap.licdn.com cdn.pdst.fm js.hs-banner.com js.hs-analytics.net *.clarity.ms *.googleadservices.com www.googleoptimize.com platform.twitter.com js.appboycdn.com accounts.google.com *.optimizely.com cdn.jsdelivr.net d2hrivdxn8ekm8.cloudfront.net d1lu3pmaz2ilpx.cloudfront.net dvqigh9b7wa32.cloudfront.net d330aiyvva2oww.cloudfront.net https://api.sprig.com https://cdn.sprig.com https://analytics.tiktok.com https://cdn.cookielaw.org https://rudder-cdn.staging.otter.ai https://rudder-cdn.otter.ai https://statsig.staging.otter.ai https://c.amazon-adsystem.com https://acdn.adnxs.com https://js.hubspot.com https://js.hsadspixel.net https://zoom.us *.zoom.us sunbpxua.usv.stape.io njmeuybc.usv.stape.io https://stapecdn.com https://cdn.rudderlabs.com https://cdn.cr-relay.com https://bzrcdn.openai.com; worker-src 'self' *.otter.ai blob:",
+    "x-robots-tag": "noindex",
+    "reporting-endpoints": "crash-reporting=\"https://otter.ai/reports\"",
+    "document-policy": "include-js-call-stacks-in-crash-reports"
+  },
+  "fetched_at": "2026-11-26T13:27:40+00:00",
+  "content_hash": "5028395244d60ab3a0b559a0bb126ce79340752bbea44c7bed55431d3d0546b7",
+  "raw_len": 50000,
+  "text_len": 36,
+  "text": "Otter Voice Meeting Notes - Otter.ai",
+  "error": null,
+  "robots_allowed": true
+}

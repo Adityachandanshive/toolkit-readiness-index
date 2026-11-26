@@ -1,0 +1,113 @@
+{
+  "id": 22,
+  "app": "Twilio",
+  "hint": "twilio.com",
+  "category": "Communications and Messaging",
+  "one_line": "Twilio provides a broad REST API with Basic/API key/OAuth2 authentication, webhooks, and a no-credit-card free trial.",
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "None; REST API, Basic/API key/OAuth2 auth, webhooks, and no-credit-card free trial are documented.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not specified in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "twilio",
+    "source": "https://docs.composio.dev/toolkits/twilio",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.95,
+  "evidence": [
+    {
+      "url": "https://www.twilio.com/docs/iam/keys/api-key",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:40+00:00",
+      "quoted_snippet": "Deletes an API key. Deleting an API key revokes the authorization to authenticate to the REST API",
+      "content_hash": "fe443e1170f4c15323ab089dd7dfac1e800c7ae04c0aa95fa476d6921c09c3b5"
+    },
+    {
+      "url": "https://www.twilio.com/docs/iam/keys/api-key",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:40+00:00",
+      "quoted_snippet": "API keys represent the required credentials that you'll use to authenticate to Twilio's REST API",
+      "content_hash": "fe443e1170f4c15323ab089dd7dfac1e800c7ae04c0aa95fa476d6921c09c3b5"
+    },
+    {
+      "url": "https://www.twilio.com/docs/usage/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:36+00:00",
+      "quoted_snippet": "Authenticate with OAuth 2.0, Basic, or Digest",
+      "content_hash": "ab3969c8152c9b1fc7c7beffda14a5574001f9e5415a86b5a1a4f3b3b5e3c955"
+    },
+    {
+      "url": "https://www.twilio.com/docs/usage/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:36+00:00",
+      "quoted_snippet": "The Twilio APIs are organized around REST .",
+      "content_hash": "ab3969c8152c9b1fc7c7beffda14a5574001f9e5415a86b5a1a4f3b3b5e3c955"
+    },
+    {
+      "url": "https://www.twilio.com/en-us/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:44+00:00",
+      "quoted_snippet": "Transparent pricing with discounts as you scale. Sign up for a free trial—no credit card required.",
+      "content_hash": "6a33e4b3fa6a603e83d9fef809bf51a41de831340031d93c80cbaadc96cd3bdc"
+    },
+    {
+      "url": "https://www.twilio.com/en-us/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:44+00:00",
+      "quoted_snippet": "Sign up for a free trial—no credit card required.",
+      "content_hash": "6a33e4b3fa6a603e83d9fef809bf51a41de831340031d93c80cbaadc96cd3bdc"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 70,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 15,
+    "total": 70
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key",
+      "oauth2"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "None; REST API, API key/OAuth2 auth, webhooks, and free trial are documented.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Stage 3 unauth probe returned HTTP 401 with WWW-Authenticate: Basic realm=\"Twilio API\", confirming Basic auth in addition to API keys and OAuth2; Test Credentials link appears in IAM nav.; Pass 1 omitted 'basic' from auth_methods, whereas Stage 3 probe returned WWW-Authenticate: Basic realm=\"Twilio API\" and docs document Basic auth alongside OAuth 2.0 and API keys."
+}

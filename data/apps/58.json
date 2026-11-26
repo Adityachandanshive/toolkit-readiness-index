@@ -1,0 +1,101 @@
+{
+  "id": 58,
+  "app": "Sherlock",
+  "hint": "github.com/sherlock-project/sherlock",
+  "category": "Data, SEO and Scraping",
+  "one_line": "Sherlock is an open-source social-account lookup tool with Mintlify docs showing Installation/Usage/Supported sites and no API documentation.",
+  "auth_methods": [],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "cli_only",
+    "breadth": "none",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "README.md returned 404 and sherlockproject.xyz/ excerpts only show Mintlify navigation (Installation, Usage, Supported sites) without Usage/CLI details or any API docs.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not applicable / not documented in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.55,
+  "evidence": [
+    {
+      "url": "https://sherlockproject.xyz/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:27+00:00",
+      "quoted_snippet": "Hunt down social media accounts by username across 400+ social networks",
+      "content_hash": "64f1358f99f293fb36792ea5a9f9fd6eeebe1f8b607151dc26a0d57def2f4f02"
+    },
+    {
+      "url": "https://github.com/sherlock-project/sherlock",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:40+00:00",
+      "quoted_snippet": "Hunt down social media accounts by username across social networks",
+      "content_hash": "8e7a03c4b78a3d780df4bd99e9bdafe68411f6f2fe58b338f17041dd449fd4a9"
+    },
+    {
+      "url": "https://github.com/sherlock-project/sherlock",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:40+00:00",
+      "quoted_snippet": "MIT license",
+      "content_hash": "8e7a03c4b78a3d780df4bd99e9bdafe68411f6f2fe58b338f17041dd449fd4a9"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://raw.githubusercontent.com/sherlock-project/sherlock/master/README.md",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:22:45+00:00"
+    },
+    {
+      "url": "https://developers.github.com/",
+      "http_status": 200,
+      "reason": "empty_or_thin_page",
+      "fetched_at": "2026-11-26T13:23:01+00:00"
+    },
+    {
+      "url": "https://developer.github.com/",
+      "http_status": 451,
+      "reason": "disallowed_by_robots_txt",
+      "fetched_at": "2026-11-26T13:23:05+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Fetch sherlockproject.xyz Usage/Installation pages or repo source/README to confirm CLI-only/Python library capabilities and lack of hosted API.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 24,
+  "score_breakdown": {
+    "auth_accessibility": 0,
+    "self_serve_availability": 20,
+    "api_breadth": 4,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 0,
+    "total": 24
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "free_self_serve",
+    "api_type": "cli_only",
+    "api_breadth": "none",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "unknown",
+    "main_blocker": "README.md returned HTTP 404; only GitHub repo metadata and CLI/Python topics were fetched.",
+    "confidence": 0.5
+  },
+  "pass2_notes": "Confirmed Pass 1 verdict. Targeted excerpts on sherlockproject.xyz/ show only Mintlify navigation (Installation, Usage, Supported sites, Contributing) with no API reference, and Stage 3 probes found no OpenAPI spec or Sherlock API endpoint (unauth probe hit api.github.com)."
+}

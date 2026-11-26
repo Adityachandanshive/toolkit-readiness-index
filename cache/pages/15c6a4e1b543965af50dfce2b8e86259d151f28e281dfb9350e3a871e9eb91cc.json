@@ -1,0 +1,33 @@
+{
+  "url": "https://www.pipedrive.com/robots.txt",
+  "final_url": "https://www.pipedrive.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=UTF-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:23 GMT",
+    "content-type": "text/plain; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-ray": "a609322908b24817-BOM",
+    "cf-cache-status": "HIT",
+    "set-cookie": "__cf_bm=PJ5yG_cx.fNbe4JfDahtiU7tx5qBdDocg8kAWj2I5DM-1795699283.3639371-1.0.1.1-kDEfGBL9e_BK9rO4WWWh2pHDERAa2JR.SpNVh4cwxHzSsH5NqE913taLv2MxHHmzESGcNCzLs_jxHczeznKnRolXPJ01o6Gd6HxBSN07zYJmgg_xIezqlLzyijMvmCVc; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pipedrive.com; Expires=Thu, 26 Nov 2026 13:51:23 GMT",
+    "age": "67234",
+    "cache-control": "public, max-age=86400",
+    "etag": "W/\"bb-1a211c86720\"",
+    "last-modified": "Wed, 25 Nov 2026 08:17:56 GMT",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "content-encoding": "gzip",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:21:22+00:00",
+  "content_hash": "731ce564e80aad93b423949f5de12db8b4e5badd63be39aeb3840a9db31fcdfb",
+  "raw_len": 187,
+  "text_len": 187,
+  "text": "User-agent: *\n\nDisallow: /marketplace/api/\nDisallow: /*/api/v1/\n\nDisallow: *page-in-preview*\nDisallow: *?show=*\nDisallow: */search?*\n\nSitemap: https://www.pipedrive.com/sitemap-index.xml\n",
+  "error": null,
+  "robots_allowed": true
+}

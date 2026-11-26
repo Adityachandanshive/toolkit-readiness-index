@@ -1,0 +1,22 @@
+{
+  "url": "https://docs.stripe.com/robots.txt",
+  "final_url": "https://docs.stripe.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:23:17 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "content-encoding": "gzip"
+  },
+  "fetched_at": "2026-11-26T13:23:17+00:00",
+  "content_hash": "84612c3ba851742a01f28c5caddf0a904499a45d2c4b9c821fd325b5fee455ef",
+  "raw_len": 174,
+  "text_len": 174,
+  "text": "Sitemap: https://docs.stripe.com/sitemap.xml\n\nUser-agent: *\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\nAllow: /\nDisallow: /handoff-healthcheck\nDisallow: /handoff\n",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,110 @@
+{
+  "id": 72,
+  "app": "Airtable",
+  "hint": "airtable.com/developers",
+  "category": "Productivity and Project Management",
+  "one_line": "Airtable exposes a REST Web API with OAuth2 and an official MCP server, but core API reference pages fail browser checks.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://airtable.com/developers",
+    "notes": ""
+  },
+  "buildability": "unknown",
+  "main_blocker": "Web API reference, OAuth reference, and scopes pages return an unsupported browser error, hiding endpoints, rate limits, and plan gating.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not available because Web API reference pages returned an unsupported browser error.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "airtable",
+    "source": "https://docs.composio.dev/toolkits/airtable",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.55,
+  "evidence": [
+    {
+      "url": "https://airtable.com/developers/web/api/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:08+00:00",
+      "quoted_snippet": "Airtable Web API Your browser version is not supported. Try our desktop apps !",
+      "content_hash": "ce92ac5bc201e3fc45d0a9651f4ebff9dae90673b6961576cfc43607ce774af7"
+    },
+    {
+      "url": "https://airtable.com/developers/web/api/introduction",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:08+00:00",
+      "quoted_snippet": "Airtable Web API Your browser version is not supported.",
+      "content_hash": "ce92ac5bc201e3fc45d0a9651f4ebff9dae90673b6961576cfc43607ce774af7"
+    },
+    {
+      "url": "https://airtable.com/developers",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:17+00:00",
+      "quoted_snippet": "MCP server overview Connecting to Airtable MCP Claude ChatGPT Google Gemini Cursor Claude Code CLI Other",
+      "content_hash": "8f8f603b8168f1f3fe2a2f328339bb230768ad4e62435d4dd60f5aa10964a4aa"
+    },
+    {
+      "url": "https://airtable.com/developers",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:17+00:00",
+      "quoted_snippet": "Querying and updating your data through natural conversation. Connects in one click via OAuth.",
+      "content_hash": "8f8f603b8168f1f3fe2a2f328339bb230768ad4e62435d4dd60f5aa10964a4aa"
+    },
+    {
+      "url": "https://airtable.com/developers",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:17+00:00",
+      "quoted_snippet": "Connects in one click via OAuth.",
+      "content_hash": "8f8f603b8168f1f3fe2a2f328339bb230768ad4e62435d4dd60f5aa10964a4aa"
+    },
+    {
+      "url": "https://airtable.com/developers",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:17+00:00",
+      "quoted_snippet": "Create, edit, and delete records, fields, and tables through conversation.",
+      "content_hash": "8f8f603b8168f1f3fe2a2f328339bb230768ad4e62435d4dd60f5aa10964a4aa"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Web API docs failed to render due to browser check; API breadth, scopes, self-serve pricing, webhooks, sandbox, and rate limits remain unread.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 25,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 0,
+    "api_breadth": 0,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 25
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "unknown",
+    "api_breadth": "unknown",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://airtable.com/developers",
+    "buildability": "unknown",
+    "main_blocker": "Web API introduction and OAuth reference pages returned unsupported browser error, hiding REST API specs and limits.",
+    "confidence": 0.35
+  },
+  "pass2_notes": "Stage 3 .well-known/oauth-authorization-server hit and 401 JSON response at https://api.airtable.com/v0/meta/whoami confirm OAuth2 and REST; developer portal documents official Airtable MCP.; Pass 1 marked api_type as 'unknown', whereas Web API pages plus Stage 3 401 JSON probe on https://api.airtable.com/v0/meta/whoami prove REST.; Pass 1 omitted the 'official:' prefix on existing_mcp."
+}

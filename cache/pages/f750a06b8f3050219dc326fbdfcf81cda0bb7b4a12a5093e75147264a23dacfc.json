@@ -1,0 +1,26 @@
+{
+  "url": "https://developers.harvestapp.com/robots.txt",
+  "final_url": "https://developers.harvestapp.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:23:31 GMT",
+    "content-type": "text/plain",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Thu, 26 Nov 2026 13:10:29 GMT",
+    "etag": "W/\"6b082fc5-ee\"",
+    "via": "1.1 google",
+    "cf-cache-status": "DYNAMIC",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093547ffcc20fe-BOM"
+  },
+  "fetched_at": "2026-11-26T13:23:31+00:00",
+  "content_hash": "524cbe010cbc272e2e72cc8177bfa9447b8714c07677fe006160a5a41dac14cb",
+  "raw_len": 238,
+  "text_len": 238,
+  "text": "# See https://developers.google.com/webmasters/control-crawl-index/docs/robots_txt for documentation\n# and https://www.google.com/webmasters/tools/robots-testing-tool for testing\n\nuser-agent: *\ndisallow: /\n\nuser-agent: Googlebot\nallow: /\n",
+  "error": null,
+  "robots_allowed": true
+}

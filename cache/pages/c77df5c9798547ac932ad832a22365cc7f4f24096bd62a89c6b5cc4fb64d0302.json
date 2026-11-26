@@ -1,0 +1,28 @@
+{
+  "url": "https://developers.pipedrive.com/.well-known/openid-configuration",
+  "final_url": "https://developers.pipedrive.com/.well-known/openid-configuration",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:26:52 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-ray": "a6093a306cd71699-BOM",
+    "cf-cache-status": "DYNAMIC",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "x-xss-protection": "1; mode=block",
+    "content-encoding": "gzip",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:26:51+00:00",
+  "content_hash": "d8a997c1eb465c92cab0adf820f6ac2330361c6f80b2e02aa258803f25226700",
+  "raw_len": 24304,
+  "text_len": 549,
+  "text": "Pipedrive Developers Corner | Pipedrive API sandbox The page you are looking for doesn't exist. \nOur home page might have what you're looking for. \nPipedrive \nAbout Pricing Jobs Blog Newsroom \nProduct \nSales software Features Privacy and security Marketplace Status API \nDiscover \nPartner Program Sales Pipeline Course What is CRM? CRM Comparison Resources \nHelp Center \nKnowledge Base Academy Support ( Available now ) \n© 2026 Pipedrive Pipedrive Terms of Service Pipedrive Privacy Notice Site map Cookie Notice \nPipedrive is a Web-based Sales CRM.",
+  "error": null,
+  "robots_allowed": true
+}

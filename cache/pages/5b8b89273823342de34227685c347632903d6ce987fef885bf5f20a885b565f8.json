@@ -1,0 +1,28 @@
+{
+  "url": "https://aircall.io/openapi.json",
+  "final_url": "https://aircall.io/openapi.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "age": "0",
+    "cache-control": "public",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:27:08 GMT",
+    "etag": "W/\"9ngonut7r3iisk\"",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "x-matched-path": "/[...slug]",
+    "x-powered-by": "Next.js",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1::iad1::sjsqw-1795699628307-99ec63b44651",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:08+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

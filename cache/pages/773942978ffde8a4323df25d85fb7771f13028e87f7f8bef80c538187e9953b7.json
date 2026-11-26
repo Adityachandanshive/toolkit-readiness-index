@@ -1,0 +1,27 @@
+{
+  "url": "https://developers.brex.com/robots.txt",
+  "final_url": "https://developer.brex.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "access-control-allow-origin": "*",
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "content-encoding": "gzip",
+    "content-type": "text/plain",
+    "date": "Thu, 26 Nov 2026 13:23:44 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 e378f7d9572d7f46c15741156467e0a8.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "JXhEirGqWAyIgPourSyEKANGQ-ycGtJy9T_3yEPceltJoSBOPbZaxA==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Miss from cloudfront",
+    "x-request-id": "cds-9d039e0e-9854-414b-b658-87e82182cceb, cds-9d039e0e-9854-414b-b658-87e82182cceb",
+    "content-length": "390"
+  },
+  "fetched_at": "2026-11-26T13:23:43+00:00",
+  "content_hash": "7e12194c5bc31753f9f0c931d3443bb85e053711055dc25152cfebec31ba2542",
+  "raw_len": 807,
+  "text_len": 807,
+  "text": "# Brex Developer Portal - https://developer.brex.com\n# Updated: 2026-11-09\n\nUser-agent: *\nAllow: /\nSitemap: https://developer.brex.com/sitemap.xml\n\n# AI search crawlers - allowed (helps developers find our docs)\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\n# AI training crawlers - disallowed\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\n# Content Signals (draft-romm-aipref-contentsignals)\n# search=yes  - index our docs in AI-powered search\n# ai-input=yes - agents may use our docs to help developers\n# ai-train=no - do not use our content for model training\nContent-Signal: search=yes, ai-input=yes, ai-train=no\n",
+  "error": null,
+  "robots_allowed": true
+}

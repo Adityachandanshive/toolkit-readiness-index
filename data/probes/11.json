@@ -1,0 +1,62 @@
+{
+  "app_id": 11,
+  "app": "Zendesk",
+  "probed_at": "2026-11-26T13:26:57+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.zendesk.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.zendesk.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.zendesk.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.zendesk.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.zendesk.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://developer.zendesk.com/api-reference/",
+    "final_url": "https://developer.zendesk.com/api-reference/",
+    "http_status": 200,
+    "www_authenticate": "",
+    "content_type": "text/html",
+    "probed_at": "2026-11-26T13:26:56+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "reminia/zendesk-mcp-server",
+      "html_url": "https://github.com/reminia/zendesk-mcp-server",
+      "stars": 126,
+      "description": "A Model Context Protocol server for Zendesk"
+    },
+    {
+      "full_name": "mattcoatsworth/zendesk-mcp-server",
+      "html_url": "https://github.com/mattcoatsworth/zendesk-mcp-server",
+      "stars": 30,
+      "description": ""
+    },
+    {
+      "full_name": "koundinya/zd-mcp-server",
+      "html_url": "https://github.com/koundinya/zd-mcp-server",
+      "stars": 16,
+      "description": "Zendesk MCP Server"
+    }
+  ]
+}

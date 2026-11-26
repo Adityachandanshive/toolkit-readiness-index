@@ -1,0 +1,118 @@
+{
+  "id": 15,
+  "app": "Pylon",
+  "hint": "usepylon.com",
+  "category": "Support and Helpdesk",
+  "one_line": "REST API with scoped API tokens, webhooks, and official Pylon MCP, gated behind sales-provisioned trials.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "self_serve": "contact_sales",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Pylon MCP",
+    "notes": ""
+  },
+  "buildability": "needs_outreach",
+  "main_blocker": "Free trial/demo organization requires working with a sales representative; Sandbox Environment is Enterprise-only; exact auth header format not in excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "llms.txt links to rate-limits.md (handling 429 responses), but numeric rate limits are not shown in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "pylon_mcp",
+    "source": "https://docs.composio.dev/toolkits/pylon_mcp",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://docs.usepylon.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:34+00:00",
+      "quoted_snippet": "Agents can also search and read this documentation through its [MCP server](https://docs.usepylon.com/pylon-docs/~gitbook/mcp).",
+      "content_hash": "6f2a8eef3df5c0479a97107e03072f490e10948be6ea00db9f8044b1497a5c05"
+    },
+    {
+      "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:30+00:00",
+      "quoted_snippet": "Pylon’s API can be used to programmatically access and take action on data within Pylon.",
+      "content_hash": "cbb112f5a149d10a258cc64d879006ccee04834bb651d3b49b560de8852fc92d"
+    },
+    {
+      "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:30+00:00",
+      "quoted_snippet": "Only Admin users can create API tokens.",
+      "content_hash": "cbb112f5a149d10a258cc64d879006ccee04834bb651d3b49b560de8852fc92d"
+    },
+    {
+      "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:30+00:00",
+      "quoted_snippet": "To call the API from TypeScript, Python, or Go, use our SDKs",
+      "content_hash": "cbb112f5a149d10a258cc64d879006ccee04834bb651d3b49b560de8852fc92d"
+    },
+    {
+      "url": "https://usepylon.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:40+00:00",
+      "quoted_snippet": "Pylon offers free trials for prospects. Your sales representative will work with you on setting up the demo organization.",
+      "content_hash": "ffd399a1627a902c4d84c8a35ca9307143eee943e184eca6dc9102169fc80dee"
+    },
+    {
+      "url": "https://usepylon.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:40+00:00",
+      "quoted_snippet": "Scoped API Tokens",
+      "content_hash": "ffd399a1627a902c4d84c8a35ca9307143eee943e184eca6dc9102169fc80dee"
+    },
+    {
+      "url": "https://usepylon.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:40+00:00",
+      "quoted_snippet": "Sign in Book a demo",
+      "content_hash": "ffd399a1627a902c4d84c8a35ca9307143eee943e184eca6dc9102169fc80dee"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Sales outreach is required to obtain a demo/trial organization, and the API token header format and numeric rate limits are not shown in excerpts.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 46,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 2,
+    "api_breadth": 14,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 0,
+    "total": 46
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "api_key"
+    ],
+    "self_serve": "contact_sales",
+    "api_type": "rest",
+    "api_breadth": "moderate",
+    "openapi_spec_url": null,
+    "existing_mcp": "Pylon MCP listed in developer docs and pricing",
+    "buildability": "needs_outreach",
+    "main_blocker": "Pricing page only offers Book a demo / Talk to sales; only Admin users can create API tokens.",
+    "confidence": 0.7
+  },
+  "pass2_notes": "Confirmed Pass 1 contact_sales and needs_outreach via pricing FAQ ('Your sales representative will work with you on setting up the demo organization'); confirmed Webhooks and Enterprise Sandbox Environment on pricing page, and prefixed official Pylon MCP.; Pass 1 lacked 'official:' prefix on existing_mcp."
+}

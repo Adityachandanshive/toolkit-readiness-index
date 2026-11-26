@@ -1,0 +1,31 @@
+{
+  "url": "https://supabase.com/llms.txt",
+  "final_url": "https://supabase.com/llms.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "age": "880",
+    "cache-control": "public",
+    "content-encoding": "gzip",
+    "content-security-policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://ss.supabase.com https://ph.supabase.com https://*.usercentrics.eu https://platform.twitter.com https://cdn.syndication.twimg.com https://js.hsforms.net https://*.hsforms.net https://static.hsappstatic.net https://js.hcaptcha.com https://*.hcaptcha.com https://import-cdn.default.com https://bwa.marketplace.awsstatic.com https://cdn.jsdelivr.net/gh/hiunicornstudio/; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'",
+    "content-type": "text/plain; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:14:02 GMT",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "set-cookie": "_sb_country=IN; Path=/; Expires=Fri, 27 Nov 2026 13:28:42 GMT; Max-Age=86400; Secure; SameSite=lax",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/llms.txt",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::sin1::w6k84-1795699722820-5f6b116e8220",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:28:42+00:00",
+  "content_hash": "c6395cf3f29d17d15c415aba0b2bb17a54dafe5f4b8dbf7a81ec999e67c3f0ac",
+  "raw_len": 3572,
+  "text_len": 3572,
+  "text": "# Supabase Docs\n\nFor the complete documentation in a single file, see [Full Documentation](https://supabase.com/llms-full.txt).\n\n## Documentation\n\n- [Supabase - AI & Vectors](https://supabase.com/docs/guides/ai.md)\n- [Supabase - AI Tools](https://supabase.com/docs/guides/ai-tools.md)\n- [Supabase - Data REST API](https://supabase.com/docs/guides/api.md)\n- [Supabase - Auth](https://supabase.com/docs/guides/auth.md)\n- [Supabase - Cron](https://supabase.com/docs/guides/cron.md)\n- [Supabase - database](https://supabase.com/docs/guides/database.md)\n- [Supabase - Deployment & Branching](https://supabase.com/docs/guides/deployment.md)\n- [Supabase - Edge Functions](https://supabase.com/docs/guides/functions.md)\n- [Supabase - Getting Started](https://supabase.com/docs/guides/getting-started.md)\n- [Supabase - GraphQL](https://supabase.com/docs/guides/graphql.md)\n- [Supabase - Integrations](https://supabase.com/docs/guides/integrations.md)\n- [Supabase - Local Development & CLI](https://supabase.com/docs/guides/local-development.md)\n- [Supabase - Observability](https://supabase.com/docs/guides/observability.md)\n- [Supabase - Supabase Platform](https://supabase.com/docs/guides/platform.md)\n- [Supabase - Supabase Queues](https://supabase.com/docs/guides/queues.md)\n- [Supabase - Realtime](https://supabase.com/docs/guides/realtime.md)\n- [Supabase - Resources](https://supabase.com/docs/guides/resources.md)\n- [Supabase - Supabase Security](https://supabase.com/docs/guides/security.md)\n- [Supabase - Self-Hosting](https://supabase.com/docs/guides/self-hosting.md)\n- [Supabase - Storage](https://supabase.com/docs/guides/storage.md)\n- [Supabase Reference (JavaScript)](https://supabase.com/llms/js.txt)\n- [Supabase Reference (Dart)](https://supabase.com/llms/dart.txt)\n- [Supabase Reference (Swift)](https://supabase.com/llms/swift.txt)\n- [Supabase Reference (Kotlin)](https://supabase.com/llms/kotlin.txt)\n- [Supabase Reference (Python)](https://supabase.com/llms/python.txt)\n- [Supabase Reference (C#)](https://supabase.com/llms/csharp.txt)\n- [Supabase Server SDK Reference](https://supabase.com/llms/server.txt)\n- [Supabase CLI Reference](https://supabase.com/llms/cli.txt)\n- [Supabase Management API Reference](https://supabase.com/llms/api.txt)\n\n- [Knowledge Base](https://supabase.com/kb/sitemap.md)\n- [Customer Stories](https://supabase.com/customers.md)\n\n## Pricing\n\n- [Supabase Pricing](https://supabase.com/pricing.md)\n\n## Product overviews\n\n- [Supabase overview](https://supabase.com/index.md)\n- [Database](https://supabase.com/database.md): dedicated Postgres, usable on its own with any Postgres client or ORM\n- [Auth](https://supabase.com/auth.md)\n- [Storage](https://supabase.com/storage.md)\n- [Realtime](https://supabase.com/realtime.md)\n- [Edge Functions](https://supabase.com/edge-functions.md)\n- [Cron](https://supabase.com/modules/cron.md)\n- [Queues](https://supabase.com/modules/queues.md)\n- [Vector](https://supabase.com/modules/vector.md)\n\n## API and agent resources\n\n- [Supabase Management API OpenAPI spec](https://supabase.com/openapi.json): OpenAPI 3.0 description of the Management API for managing organizations, projects, branches, and configuration\n- [Supabase MCP server](https://mcp.supabase.com/mcp): Streamable HTTP MCP endpoint, OAuth-protected, for managing projects, database schema, and queries from MCP clients\n- [Report documentation problems](https://supabase.com/docs/guides/ai-tools/agent-feedback.md): How agents report a Supabase documentation page that is wrong, outdated, or missing information, with the user's approval",
+  "error": null,
+  "robots_allowed": true
+}

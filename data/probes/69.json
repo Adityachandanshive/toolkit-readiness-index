@@ -1,0 +1,43 @@
+{
+  "app_id": 69,
+  "app": "Datadog",
+  "probed_at": "2026-11-26T13:27:31+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.datadoghq.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.datadoghq.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.datadoghq.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.datadoghq.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.datadoghq.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.datadoghq.com/api/v1/validate",
+    "final_url": "https://api.datadoghq.com/api/v1/validate",
+    "http_status": 403,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:31+00:00"
+  },
+  "github_mcp_repos": []
+}

@@ -1,0 +1,43 @@
+{
+  "app_id": 87,
+  "app": "Xero",
+  "probed_at": "2026-11-26T13:27:38+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.xero.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.xero.com/swagger.json",
+      "http_status": 403,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developer.xero.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.xero.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developer.xero.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.xero.com/api.xro/2.0/Organisation",
+    "final_url": "https://api.xero.com/api.xro/2.0/Organisation",
+    "http_status": 401,
+    "www_authenticate": "Bearer",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:37+00:00"
+  },
+  "github_mcp_repos": []
+}

@@ -1,0 +1,28 @@
+{
+  "url": "https://fanbasis.com/robots.txt",
+  "final_url": "https://www.fanbasis.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "content-type": "text/plain",
+    "content-length": "35",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:22:59 GMT",
+    "accept-ranges": "bytes",
+    "server": "nginx",
+    "last-modified": "Tue, 15 Jul 2025 12:19:07 GMT",
+    "etag": "\"6876473b-23\"",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 0f2f6366b9be91f58a6d517f39d6a400.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "MRS53-P4",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-amz-cf-id": "DocKxxOeZPxTChfr2czOcMXhEVVqEai16lCg347wujAKdJ3U5OvJtA=="
+  },
+  "fetched_at": "2026-11-26T13:23:00+00:00",
+  "content_hash": "253de2b8c1bb1120ab16189e450db80333cbd6751af653e5264f04c80ff3b362",
+  "raw_len": 35,
+  "text_len": 35,
+  "text": "User-agent: *\nDisallow: /explore/*\n",
+  "error": null,
+  "robots_allowed": true
+}

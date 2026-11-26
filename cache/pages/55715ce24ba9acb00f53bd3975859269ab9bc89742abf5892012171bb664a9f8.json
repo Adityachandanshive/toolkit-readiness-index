@@ -1,0 +1,32 @@
+{
+  "url": "https://front.com/robots.txt",
+  "final_url": "https://front.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:39 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "age": "1088",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-security-policy": "frame-ancestors 'none'",
+    "referrer-policy": "origin-when-cross-origin",
+    "server": "cloudflare",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, accept-encoding",
+    "x-matched-path": "/plaintext.txt",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::sfo1::jv7dr-1795699299625-d69ed4b92d73",
+    "cf-cache-status": "DYNAMIC",
+    "content-encoding": "gzip",
+    "cf-ray": "a609328e8f82b630-BOM"
+  },
+  "fetched_at": "2026-11-26T13:21:40+00:00",
+  "content_hash": "6f399f0d18b60e9bfd68f1e972e85a52bbfd5dd85079c760594dcfea45171838",
+  "raw_len": 1078,
+  "text_len": 1078,
+  "text": "# robots.txt for https://front.com/\nSitemap: https://front.com/sitemaps-1-sitemap.xml\nUser-agent: *\nDisallow: /extra/*\nDisallow: /lp2/*\nDisallow: /lp/*\nDisallow: /legal/terms-of-service-2022-10-03\nDisallow: /legal/terms-of-service-2020-06-19\nDisallow: /legal/terms-of-service-2018-05-25\nDisallow: /legal/supplemental-terms-2025-03-01\nDisallow: /legal/supplemental-terms-2024-03-20\nDisallow: /legal/list-of-subprocessors-2025-01-07\nDisallow: /legal/list-of-subprocessors-2024-11-13\nDisallow: /legal/list-of-subprocessors-2024-07-18\nDisallow: /legal/list-of-subprocessors-2023-03-23\nDisallow: /legal/list-of-subprocessors-2022-12-20\nDisallow: /legal/list-of-subprocessors-2022-10-03\nDisallow: /legal/list-of-subprocessors-2021-09-17\nDisallow: /legal/list-of-subprocessors-2024-02-01\nDisallow: /legal/privacy-notice-2023-10-30\nDisallow: /legal/privacy-notice-2024-01-21\nDisallow: /legal/front-products-and-services-privacy-notice-2024-08-19\nDisallow: /legal/cookie-policy-2024-02-01\nDisallow: /legal/cookie-policy-2022-10-03\nDisallow: /legal/eu-recruiting-privacy-notice-2024-08-07",
+  "error": null,
+  "robots_allowed": true
+}

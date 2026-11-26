@@ -1,0 +1,33 @@
+{
+  "url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/overview",
+  "final_url": "https://developer.salesforce.com/docs/commerce/b2c-commerce/overview",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "content-type": "text/html",
+    "last-modified": "Thu, 26 Nov 2026 00:58:02 GMT",
+    "content-encoding": "gzip",
+    "x-amz-server-side-encryption": "AES256",
+    "etag": "W/\"5ba9b2925c97198f7f032601b016ea62\"",
+    "x-amz-cf-pop": "BOM78-P10",
+    "x-amz-cf-id": "Mh_vTufR7jIK_bwPd2eebbd39-FKpCgPXxejBi_1N2WXxVSokyclnQ==",
+    "content-length": "6188",
+    "expires": "Thu, 26 Nov 2026 13:27:21 GMT",
+    "date": "Thu, 26 Nov 2026 13:22:21 GMT",
+    "connection": "keep-alive",
+    "vary": "Accept-Encoding",
+    "server-timing": "cdn-cache; desc=HIT, edge; dur=64, ak_p; desc=\"1795699341206_400226727_1456626905_7386_21386_3_9_-\";dur=1",
+    "cache-control": "public, max-age=300, stale-while-revalidate=14100",
+    "x-frame-options": "allow-from *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "content-security-policy": "frame-ancestors 'self' *.salesforce.com *.force.com *.trailhead.sfdc.sh *.salesforce-setup.com",
+    "akamai-grn": "0.a7f9da17.1795699341.56d25cd9",
+    "set-cookie": "_abck=88D387D3B03993013837C46A1EB40168~-1~YAAQp/naF6g0TP+hAQAAEHgFGBBmcxbKexMi37xFIfZ6m2VVAJxHnM0Mj2MPxJS1fHMMwH+LozsVfRqFjGHr2AGFxkHJ0czJ+NCjbEYg8gKDUVM43CrPxeYPtF4ExJ45uB3qQ4YKABYAZ9nBjPzAC3w/TlH8Zi+a+g7BHOW1lhr+eBHp99KYT1PSz+ukn9yoDugLJyiNeolJmkOVc28vflmPvnCSBhezFx3jtU+wjLbsBxaDZGMJnDOgQDYwsMs2sV6Jy7J1PaGWOApaZMHJ31cKvG4NB3nuW2Y9zLFIFuPjcFKNfw7WHhnMavxnqpFgLtlHSP9YHfaQT+Z/EVaqqMxW21Gb/N0EWmAgdJcZNESOKdgbLOZNy85g0ienw4TkX4MRZrL3hHWhF5TG16hxDnoWlStE6q2Z+Hb4yhoCjpNLisUu0xQ8ypQ+Yw2vTNbCsDIEQ+y5ZaqQm9GJs8eOz84=~-1~-1~-1~-1~-1; Domain=.salesforce.com; Path=/; Expires=Fri, 26 Nov 2027 13:22:21 GMT; Max-Age=31536000; SameSite=None; Secure, bm_sz=0A054987E59C9747B20C5F68AFA57575~YAAQp/naF6k0TP+hAQAAEHgFGAE+dwaXK41ujhmBp8LY7saRb6I+I0xRQ9ciRSDH1/maGvJ6Xh3/Etub6lac5ANO1XPomkMC4L/ywF21Diki19c2RgzdyGgEUi+7Uo3RqoD/Iq0Y8zM9eDiWn7SOwO5rrY/691L/q4eYxKYjKjpXMBaRkTTSEx94rrIPprP42HvxbAPCpHdvP5S0l8oAQw3tAPVCCeEfExg0ajGNx3KXnRH0cuMW7PhAkDD47nOAfdUFqgS1211zDR/gL/D2BC3aPc1y0zIgNS6ovQhK3IU9fpTXsaqIqSI+Vh0nzr/LMnpxeS9m9K/Sl6Np6SYN7T9AQhsIuLk9tjUN5j4ccNNLyPn1M/Syz/3vU/gC/zpoM5BXg8clWeHOGlGjxhv9q/Z7SEY=~4343097~3683393; Domain=.salesforce.com; Path=/; Expires=Thu, 26 Nov 2026 17:22:21 GMT; Max-Age=14400; SameSite=None; Secure"
+  },
+  "fetched_at": "2026-11-26T13:22:21+00:00",
+  "content_hash": "2a4a7b0617f3c249ca1aca59d070be0b02bc974dc288e202028f8dad3a0cec32",
+  "raw_len": 20743,
+  "text_len": 36,
+  "text": "B2C Commerce | Salesforce Developers",
+  "error": null,
+  "robots_allowed": true
+}

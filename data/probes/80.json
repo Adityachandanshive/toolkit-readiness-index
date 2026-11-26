@@ -1,0 +1,43 @@
+{
+  "app_id": 80,
+  "app": "Harvest",
+  "probed_at": "2026-11-26T13:27:35+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://help.getharvest.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://help.getharvest.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://help.getharvest.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://help.getharvest.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://help.getharvest.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.harvestapp.com/v2/users/me",
+    "final_url": "https://api.harvestapp.com/v2/users/me",
+    "http_status": 404,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:35+00:00"
+  },
+  "github_mcp_repos": []
+}

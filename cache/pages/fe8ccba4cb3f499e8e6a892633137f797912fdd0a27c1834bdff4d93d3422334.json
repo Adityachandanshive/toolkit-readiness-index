@@ -1,0 +1,29 @@
+{
+  "url": "https://pumble.com/help/integrations/api-integration/",
+  "final_url": "https://pumble.com/help/integrations/api-integration/",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "nginx",
+    "date": "Thu, 26 Nov 2026 13:28:27 GMT",
+    "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "link": "<https://pumble.com/help/wp-json/>; rel=\"https://api.w.org/\"",
+    "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+    "x-cache": "Error from cloudfront",
+    "via": "1.1 f034286b88541486f791a00fca47970e.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM78-P9",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-amz-cf-id": "n8N9KMYWVBFIDryPn_8hvXZM8jC69A1JOx5u8E_owwy8wQZXWJQYSA==",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload"
+  },
+  "fetched_at": "2026-11-26T13:28:27+00:00",
+  "content_hash": "85498a6e978b7834ad4cd8f21115b4fda0a6c56bc5160f7d56023e03d70fd1e1",
+  "raw_len": 92128,
+  "text_len": 1913,
+  "text": "Page not found - Pumble Help Pumble \nTeam communication and collaboration \nClockify \nTime and cost tracking \nPlaky \nProject and task management \nPowered by \nHelp \nChangelog \nGuides \nFAQ \nStatus \nContact \nBook a demo \nContact \nHow can we help? \nTutorials Set Up Pumble \nManage users \nCAKE.com Integrations \nHow to Use Pumble \nIntegrations Communication & Scheduling Integrations \nAutomation & Workflow Integrations \nContent & Information Feeds \nOverview \nGetting started Introduction to Pumble \nOnboarding for New Users \nPumble Apps \nOverview of Roles & Permissions \nUsing Pumble Create and Manage Channels \nDirect Messages \nFormat and Style Messages \nSharing Files \nSearch & Navigation \nCalls and Meetings \nProfile Account Management \nProfile Settings & Preferences \nPersonal Notifications \nAdministration Workspace Settings \nManage Team Members \nBilling \nPage Not Found \nThe page you’re requesting seems to have taken today off. We’ll look into it. \nGo to Home \nCommunication and collaboration software for businesses \nBook a demo \nLog in \nSign up \nProduct Overview \nApps \nIntegrations \nWhat's new \nRoadmap \nAPI \nPlans Free \nPro \nBusiness \nEnterprise \nSee pricing \nFeatures Channels \nMessages \nThreads \nNotifications \nHistory \nFiles \nGuests \nPermissions \nVideo Calls \nVoice Calls \nScreen Sharing \nMeeting Links \nAll features \nResources Knowledge hub \nPumble Guides \nTutorials \nBlog \nCompare vs. Slack \nvs. MS Teams \nvs. Discord \nvs. Zoom \nMore comparisons \nUse cases Remote \nStartups \nMarketing \nEducation \nMore use cases \nSupport Help Center \nContact \nFeedback \nSystem status \nsupport@pumble.com \n+1-833-986-2486 \nDownload apps \nProductivity software suite \nOur other products Time Tracking \nProject Management \nPlatform Suite \nBundle \nMarketplace \nUpdates \nCompany About us \nAffiliate \nBrand \n© Pumble by CAKE.com Inc. \nCookies \nTerms \nPrivacy \nSecurity \nSitemap \nEnglish \nEspañol \nFrançais \nPortuguês \nDeutsch",
+  "error": "http_404",
+  "robots_allowed": true
+}

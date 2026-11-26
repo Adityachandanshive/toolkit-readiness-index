@@ -1,0 +1,33 @@
+{
+  "url": "https://developers.squarespace.com/commerce-apis/overview",
+  "final_url": "https://developers.squarespace.com/commerce-apis/overview",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:22:25 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Tue, 24 Nov 2026 19:53:59 GMT",
+    "zuplo-build": "be5ab419-766e-4aa7-bc6d-f1686a7a96da",
+    "cache-control": "public, max-age=0, s-maxage=60, must-revalidate",
+    "cf-cache-status": "DYNAMIC",
+    "vary": "Accept-Encoding",
+    "zuplo-trace": "2A4Ohgfnf2y3VLYnBxCqUlkQsuvFPPxIq2-tI_aJb8abn-oDwiojqQ==",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-frame-options": "DENY",
+    "x-content-type-options": "nosniff",
+    "speculation-rules": "\"/cdn-cgi/speculation\"",
+    "zuplo-cache": "Miss from origin",
+    "content-encoding": "gzip",
+    "cf-ray": "a60933a93e507143-BOM"
+  },
+  "fetched_at": "2026-11-26T13:22:25+00:00",
+  "content_hash": "35177975f8205dbc7fc2b840d23626ec52a9acb6e994fdcf2eaf7f59a4138200",
+  "raw_len": 75196,
+  "text_len": 2336,
+  "text": "Squarespace Developer Platform: APIs, Apps, and Docs \nCommerce APIs \nMCP \nReseller APIs \nTemplates \nCustom Code \nUpcoming Changes \nGetting Started \nOverview Authentication and permissions OAuth Making requests Retrieve basic site information \nUsing Commerce APIs \nWebhooks \nContacts \nAnalytics \nDiscounts \nProducts \nWebsites \nInventory \nOrders \nTransactions \nProfiles \nWebhookSubscriptions \nSchemas \nMenu \nCopy page \nGetting Started \nOverview of Commerce APIs \nWith Squarespace Commerce APIs, you can build applications to manage the commerce features of a Squarespace merchant site. \nAnalytics API: Retrieve aggregated commerce data (order counts, totals, donations) for contacts in bulk. \nContacts API: Manage the people associated with a site — customers, subscribers, donors — including their address books and marketing preferences. \nDiscounts API: Manage discounts for a site, including their eligibility criteria, discount amount, and activation trigger. \nInventory API: Read and adjust stock information for product variants. \nOrders API: Access order history for one-time purchases and subscription\norders or import orders from third-party sales channels. \nProducts API: Manage physical, service, gift card, and download products, including their images and variants (if supported). \nProfiles API: Read customers, mailing list subscribers, and donors. Now in maintenance mode — new integrations should use the Contacts API . \nTransactions API: Access financial transactions for orders and donations. \nWebhook Subscriptions API: Subscribe to notifications from a site, like when an order was created, by configuring a webhook endpoint. \nStructure and design \nAll Commerce APIs are built on HTTPS and designed with REST principles in mind.\nEvery endpoint uses HTTPS features such as authentication, standard verbs,\nand standard response status codes.\nIn addition, APIs that support resource updates via POST allow partial updates. \nAuthentication for Commerce APIs also provides permissions\nto keep Squarespace merchant site data private and secure. \nNext steps \nBecome familiar with commerce terms and how they're related to the APIs \nLearn how to send authenticated requests \nRead the FAQ for answers to common questions \nRead our brand guidelines \nAuthentication and permissions \nOn this page \nStructure and design \nNext steps",
+  "error": null,
+  "robots_allowed": true
+}

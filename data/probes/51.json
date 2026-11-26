@@ -1,0 +1,68 @@
+{
+  "app_id": 51,
+  "app": "DataForSEO",
+  "probed_at": "2026-11-26T13:27:22+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://docs.dataforseo.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.dataforseo.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://docs.dataforseo.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://dataforseo.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://dataforseo.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://dataforseo.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://docs.dataforseo.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://docs.dataforseo.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://dataforseo.com/.well-known/oauth-authorization-server",
+      "http_status": 403,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://dataforseo.com/.well-known/openid-configuration",
+      "http_status": 403,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.dataforseo.com/v3/appendix/user_data",
+    "final_url": "https://api.dataforseo.com/v3/appendix/user_data",
+    "http_status": 401,
+    "www_authenticate": "Basic realm=\"DataForSEO REST API\"",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:27:22+00:00"
+  },
+  "github_mcp_repos": []
+}

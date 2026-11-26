@@ -1,0 +1,29 @@
+{
+  "url": "https://docs.clay.com/.well-known/openid-configuration",
+  "final_url": "https://docs.clay.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:26 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cf-ray": "a6093b077afb3a15-BOM",
+    "cf-cache-status": "EXPIRED",
+    "cache-control": "no-transform",
+    "content-encoding": "gzip",
+    "etag": "W/\"6b0063fd-58\"",
+    "server": "cloudflare",
+    "vary": "accept-encoding",
+    "x-content-type-options": "nosniff",
+    "x-wf-region": "us-east-1",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:26+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

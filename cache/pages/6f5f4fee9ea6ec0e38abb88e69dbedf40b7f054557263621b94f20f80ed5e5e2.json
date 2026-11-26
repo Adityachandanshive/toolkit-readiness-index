@@ -1,0 +1,26 @@
+{
+  "url": "https://otter.ai/.well-known/oauth-authorization-server",
+  "final_url": "https://otter.ai/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:40 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "cache-control": "public, max-age=3600",
+    "content-encoding": "gzip",
+    "x-frame-options": "SAMEORIGIN",
+    "x-content-type-options": "nosniff",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "content-security-policy": "frame-ancestors https://outlook.office.com https://*.office365.com https://outlook.office365.com https://outlook.live.com https://outlook.cloud.microsoft *.otter.ai https://otter.ai; script-src 'unsafe-inline' 'unsafe-eval' 'self' blob: *.otter.ai https://ajax.aspnetcdn.com https://appsforoffice.microsoft.com/ https://tracking.g2crowd.com/ https://action.dstillery.com/ https://cdn.amplitude.com https://cdn.lr-ingest.io https://www.google-analytics.com https://www.googletagmanager.com https://connect.facebook.net https://www.facebook.com https://apis.google.com https://secure.aadcdn.microsoftonline-p.com https://appleid.cdn-apple.com https://d.impactradius-event.com https://js.stripe.com https://checkout.stripe.com https://www.dropbox.com https://api.onesignal.com https://cdn.onesignal.com https://onesignal.com https://static.ads-twitter.com https://bat.bing.com https://www.redditstatic.com https://analytics.twitter.com *.sentry.io https://cdnjs.cloudflare.com https://www.google.com https://ws-assets.zoominfo.com https://ws.zoominfo.com https://www.gstatic.com https://embed.typeform.com https://services.otter.ai js.hs-scripts.com snap.licdn.com cdn.pdst.fm js.hs-banner.com js.hs-analytics.net *.clarity.ms *.googleadservices.com www.googleoptimize.com platform.twitter.com js.appboycdn.com accounts.google.com *.optimizely.com cdn.jsdelivr.net d2hrivdxn8ekm8.cloudfront.net d1lu3pmaz2ilpx.cloudfront.net dvqigh9b7wa32.cloudfront.net d330aiyvva2oww.cloudfront.net https://api.sprig.com https://cdn.sprig.com https://analytics.tiktok.com https://cdn.cookielaw.org https://rudder-cdn.staging.otter.ai https://rudder-cdn.otter.ai https://statsig.staging.otter.ai https://c.amazon-adsystem.com https://acdn.adnxs.com https://js.hubspot.com https://js.hsadspixel.net https://zoom.us *.zoom.us sunbpxua.usv.stape.io njmeuybc.usv.stape.io https://stapecdn.com https://cdn.rudderlabs.com https://cdn.cr-relay.com https://bzrcdn.openai.com; worker-src 'self' *.otter.ai blob:"
+  },
+  "fetched_at": "2026-11-26T13:27:40+00:00",
+  "content_hash": "2119f2f0090e38405746bc7e13c54a9e1dff857d54466ffabdaf821473aa513b",
+  "raw_len": 617,
+  "text_len": 617,
+  "text": "{\"issuer\":\"https://otter.ai\",\"authorization_endpoint\":\"https://otter.ai/oauth2/authorize\",\"token_endpoint\":\"https://otter.ai/oauth/token\",\"revocation_endpoint\":\"https://otter.ai/oauth/revoke_token\",\"introspection_endpoint\":\"https://otter.ai/oauth/introspect\",\"registration_endpoint\":\"https://otter.ai/oauth/register\",\"scopes_supported\":[\"profile:read\",\"conversations:read\"],\"response_types_supported\":[\"code\"],\"code_challenge_methods_supported\":[\"plain\",\"S256\"],\"token_endpoint_auth_methods_supported\":[\"none\",\"client_secret_post\",\"client_secret_basic\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"]}",
+  "error": null,
+  "robots_allowed": true
+}

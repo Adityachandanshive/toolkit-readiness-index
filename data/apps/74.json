@@ -1,0 +1,113 @@
+{
+  "id": 74,
+  "app": "Jira",
+  "hint": "developer.atlassian.com",
+  "category": "Productivity and Project Management",
+  "one_line": "Jira Cloud provides a broad REST v3 API with OAuth 2.0 (3LO) Bearer auth and webhooks, with Marketplace approval caveats for distribution.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Self-serve pricing/plan requirements and rate limits are not in fetched text; sharing third-party integrations requires Marketplace approval.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in the fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "jira",
+    "source": "https://docs.composio.dev/toolkits/jira",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.82,
+  "evidence": [
+    {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:18+00:00",
+      "quoted_snippet": "OAuth 2.0 (3LO) apps are created and managed in the developer console .",
+      "content_hash": "b3b5a3e02ef2ea39da85fe1cc808eefd36811b0a4934c028edd44bcd9f4e50e6"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:18+00:00",
+      "quoted_snippet": "you don't need an informative Atlassian Marketplace listing to submit your integration for approval.",
+      "content_hash": "b3b5a3e02ef2ea39da85fe1cc808eefd36811b0a4934c028edd44bcd9f4e50e6"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:18+00:00",
+      "quoted_snippet": "This page shows you how to configure OAuth 2.0 (3LO)",
+      "content_hash": "b3b5a3e02ef2ea39da85fe1cc808eefd36811b0a4934c028edd44bcd9f4e50e6"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:18+00:00",
+      "quoted_snippet": "For simple scripts or to make REST API calls yourself, see Basic auth for REST APIs .",
+      "content_hash": "b3b5a3e02ef2ea39da85fe1cc808eefd36811b0a4934c028edd44bcd9f4e50e6"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:13+00:00",
+      "quoted_snippet": "use OAuth 2.0 authorization code grants (3LO) for security",
+      "content_hash": "4414cc93c4738c4d49ada0b4f451091a6d4388ad1c8f3323bb5f02a014100390"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:13+00:00",
+      "quoted_snippet": "The Jira REST API enables you to interact with Jira programmatically.",
+      "content_hash": "4414cc93c4738c4d49ada0b4f451091a6d4388ad1c8f3323bb5f02a014100390"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Self-serve plan/pricing requirements, rate limit quotas, and sandbox availability are not stated in the fetched excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 47,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 47
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "basic",
+      "api_key"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Policy prohibits collecting API tokens or customer-created 3LO apps; self-serve pricing and rate limits not in fetched text.",
+    "confidence": 0.8
+  },
+  "pass2_notes": "Updated auth_methods to match excerpt evidence (oauth2, bearer_token) and confirmed webhooks support in REST v3 navigation.; Pass 1 listed basic and api_key in auth_methods without bearer_token, whereas the targeted excerpts only evidence OAuth 2.0 (3LO) and Authorization: Bearer tokens."
+}

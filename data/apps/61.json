@@ -1,0 +1,113 @@
+{
+  "id": 61,
+  "app": "GitHub",
+  "hint": "docs.github.com/rest",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "GitHub provides broad REST and GraphQL APIs with OAuth2, Bearer/PAT token auth, webhooks, and an official MCP server.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token",
+    "other"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest_and_graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://github.com/github/github-mcp-server",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Pricing/self-serve tier terms are not detailed in the fetched excerpts.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Authenticated requests receive a higher rate limit; exact numeric limits are not in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "github",
+    "source": "https://docs.composio.dev/toolkits/github",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://docs.github.com/en/rest",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:46+00:00",
+      "quoted_snippet": "authenticate to the REST API to access more endpoints and have a higher rate limit.",
+      "content_hash": "5219749fe844644d28797720382bc12e30b30e66e52d5adb8c64f48d86524b80"
+    },
+    {
+      "url": "https://docs.github.com/en/rest",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:46+00:00",
+      "quoted_snippet": "GitHub REST API documentation - GitHub Docs",
+      "content_hash": "5219749fe844644d28797720382bc12e30b30e66e52d5adb8c64f48d86524b80"
+    },
+    {
+      "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:59+00:00",
+      "quoted_snippet": "In most cases, you can use Authorization: Bearer or Authorization: token to pass a token.",
+      "content_hash": "3875c94715f231c9a78b55f75038487715cfba9052c8bf2c72df18abc74e933a"
+    },
+    {
+      "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:59+00:00",
+      "quoted_snippet": "Endpoints for GitHub App installation tokens Endpoints for GitHub App user tokens",
+      "content_hash": "3875c94715f231c9a78b55f75038487715cfba9052c8bf2c72df18abc74e933a"
+    },
+    {
+      "url": "https://docs.github.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:41+00:00",
+      "quoted_snippet": "APIs (REST and GraphQL) for automation and integration.",
+      "content_hash": "c10af0cdb5576f81fd29373cf56ac65608d24c3e4c935c7993d2bba27d56af4e"
+    },
+    {
+      "url": "https://github.com/github/github-mcp-server",
+      "source_type": "public_github",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:02+00:00",
+      "quoted_snippet": "GitHub - github/github-mcp-server: GitHub's official MCP Server",
+      "content_hash": "3980766982573c20e9a2c43da40db8519ce77f70fcfbc60a255cca3ee77dc03c"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "No pricing page was fetched to confirm free vs paid plan eligibility for API endpoints.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 67,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 67
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "other"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://github.com/github/github-mcp-server",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing/self-serve terms and authentication body text were not included in the truncated sidebar-only excerpts.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Upgraded api_type to rest_and_graphql via llms.txt, added bearer_token via auth docs, confirmed webhooks in REST sidebar, and prefixed official MCP.; Pass 1 set api_type='rest', but docs.github.com/llms.txt confirms both REST and GraphQL APIs ('rest_and_graphql').; Pass 1 omitted 'bearer_token' from auth_methods, whereas authenticating-to-the-rest-api documents Authorization: Bearer.; Pass 1 did not prefix existing_mcp with 'official:'."
+}

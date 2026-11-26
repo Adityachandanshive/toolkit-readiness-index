@@ -1,0 +1,32 @@
+{
+  "url": "https://api.slack.com/v3/api-docs",
+  "final_url": "https://docs.slack.dev/404?from=%2Fv3%2Fapi-docs",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "x-powered-by": "Express",
+    "cache-control": "no-cache",
+    "vary": "Accept, Accept-Encoding",
+    "accept-ranges": "bytes",
+    "last-modified": "Tue, 24 Nov 2026 20:51:38 GMT",
+    "etag": "W/\"5112-1a20f541390\"",
+    "content-encoding": "gzip",
+    "date": "Thu, 26 Nov 2026 13:27:03 GMT",
+    "x-envoy-upstream-service-time": "2",
+    "via": "ingress-bedrock-iad-prod-001f781462f066fb4, 1.1 4b29f02c410f24e30ac59780fbf90e3c.cloudfront.net (CloudFront)",
+    "server": "envoy",
+    "x-cache": "Error from cloudfront",
+    "x-amz-cf-pop": "BOM78-P10",
+    "x-amz-cf-id": "MbcTvfdVoW4gpSaYuaoaXW1vALfhOgasWFA1CfBRRhKtUDv9hjwU2g=="
+  },
+  "fetched_at": "2026-11-26T13:27:02+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

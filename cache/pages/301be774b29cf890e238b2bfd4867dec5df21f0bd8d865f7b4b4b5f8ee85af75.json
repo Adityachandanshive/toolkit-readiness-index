@@ -1,0 +1,24 @@
+{
+  "url": "https://docs.pumble.com/",
+  "final_url": "https://docs.pumble.com/",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:52 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "content-length": "1113",
+    "connection": "keep-alive",
+    "accept-ranges": "bytes",
+    "etag": "\"dlwpycfmq3gg-ux\"",
+    "last-modified": "Mon, 05 Oct 2026 07:16:55 GMT",
+    "server": "Caddy",
+    "vary": "Accept-Encoding"
+  },
+  "fetched_at": "2026-11-26T13:21:52+00:00",
+  "content_hash": "fe0757f19ed7c12bc261255ba6dba1958c6e807575d31cf9d7c35e0f0f4f4511",
+  "raw_len": 1113,
+  "text_len": 20,
+  "text": "Pumble API reference",
+  "error": null,
+  "robots_allowed": true
+}

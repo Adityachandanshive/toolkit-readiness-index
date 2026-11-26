@@ -1,0 +1,120 @@
+{
+  "id": 43,
+  "app": "BigCommerce",
+  "hint": "developer.bigcommerce.com",
+  "category": "Ecommerce",
+  "one_line": "BigCommerce offers broad REST and GraphQL APIs with OAuth2/bearer tokens, webhooks, sandboxes, official MCP servers, and a self-serve free trial.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest_and_graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Store Management MCP Beta, Storefront MCP, WebMCP, Docs MCP Server (developer.bigcommerce.com/docs/rest)",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Requires creating store-level or app-level OAuth API accounts with appropriate scopes; free trial precedes paid plans.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Authentication docs note rate limiting works differently for OAuth API connections and link to the Rate Limits article.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "bigcommerce",
+    "source": "https://docs.composio.dev/toolkits/bigcommerce",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://developer.bigcommerce.com/docs/rest",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:19+00:00",
+      "quoted_snippet": "Store Management MCP Beta",
+      "content_hash": "9c9dc4af7ed92893baf3f5b4e12880c8bfdf31758781d84bc059ca0d9647e521"
+    },
+    {
+      "url": "https://developer.bigcommerce.com/docs/rest",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:19+00:00",
+      "quoted_snippet": "List Webhooks",
+      "content_hash": "9c9dc4af7ed92893baf3f5b4e12880c8bfdf31758781d84bc059ca0d9647e521"
+    },
+    {
+      "url": "https://developer.bigcommerce.com/docs/rest",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:19+00:00",
+      "quoted_snippet": "using the REST Storefront API, the REST Management API, or the GraphQL Storefront API.",
+      "content_hash": "9c9dc4af7ed92893baf3f5b4e12880c8bfdf31758781d84bc059ca0d9647e521"
+    },
+    {
+      "url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:27+00:00",
+      "quoted_snippet": "Create GraphQL Storefront API bearer tokens",
+      "content_hash": "9c999f5c70c026b6af05f852a5dca0ad409dc4cabeca934ca03fdcf42c3a016c"
+    },
+    {
+      "url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:27+00:00",
+      "quoted_snippet": "Rate limiting works differently for OAuth API connections.",
+      "content_hash": "9c999f5c70c026b6af05f852a5dca0ad409dc4cabeca934ca03fdcf42c3a016c"
+    },
+    {
+      "url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:27+00:00",
+      "quoted_snippet": "BigCommerce offers three types of OAuth-based API accounts to developers who wish to use BigCommerce’s REST APIs:",
+      "content_hash": "9c999f5c70c026b6af05f852a5dca0ad409dc4cabeca934ca03fdcf42c3a016c"
+    },
+    {
+      "url": "https://www.bigcommerce.com/essentials/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:32+00:00",
+      "quoted_snippet": "Start with a free trial. Scale when you’re ready.",
+      "content_hash": "e7703e88852f26555984153900dcb2cd6982cdd72ea900f6ec06f6f2515b27f3"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 90,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 10,
+    "absence_of_blockers": 15,
+    "total": 90
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest_and_graphql",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Store Management MCP Beta, Storefront MCP, WebMCP, Docs MCP Server",
+    "buildability": "ready_now",
+    "main_blocker": "None noted beyond standard OAuth-based API account setup and scope configuration.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Pass 1 confirmed; Stage 3 .well-known/oauth-authorization-server hit also corroborates OAuth2, and docs nav confirms Sandboxes and Webhooks."
+}

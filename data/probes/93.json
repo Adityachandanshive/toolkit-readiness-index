@@ -1,0 +1,67 @@
+{
+  "app_id": 93,
+  "app": "Fathom",
+  "probed_at": "2026-11-26T13:27:43+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developers.fathom.ai/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.fathom.ai/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.fathom.ai/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://fathom.video/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://fathom.video/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://fathom.video/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developers.fathom.ai/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developers.fathom.ai/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://fathom.video/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://fathom.video/.well-known/openid-configuration",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.fathom.video/",
+    "http_status": null,
+    "www_authenticate": "",
+    "error": "[Errno 11001] getaddrinfo failed",
+    "probed_at": "2026-11-26T13:27:43+00:00"
+  },
+  "github_mcp_repos": []
+}

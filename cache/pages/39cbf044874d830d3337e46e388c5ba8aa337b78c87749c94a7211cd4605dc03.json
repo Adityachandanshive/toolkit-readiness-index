@@ -1,0 +1,26 @@
+{
+  "url": "https://ahrefs.com/swagger.json",
+  "final_url": "https://ahrefs.com/swagger.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf8",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:20 GMT",
+    "content-type": "text/html; charset=utf8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "cf-apo-via": "origin,resnok",
+    "vary": "Accept-Encoding",
+    "cf-cache-status": "MISS",
+    "content-encoding": "gzip",
+    "cf-ray": "a6093ae14ea74158-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:20+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

@@ -1,0 +1,104 @@
+{
+  "id": 62,
+  "app": "Vercel",
+  "hint": "vercel.com/docs/rest-api",
+  "category": "Developer, Infra and Data platforms",
+  "one_line": "Vercel offers a broad OpenAPI-documented REST API with Bearer token and OAuth2 auth, webhooks, and an official MCP server.",
+  "auth_methods": [
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": "https://vercel.com/openapi.json",
+    "existing_mcp": "official:https://mcp.vercel.com",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "No pricing page was fetched to confirm free vs paid plan eligibility for REST API usage.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Rate limits section is linked on the REST API page; numeric limits are not in the excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "vercel",
+    "source": "https://docs.composio.dev/toolkits/vercel",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://vercel.com/docs/rest-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:45+00:00",
+      "quoted_snippet": "Vercel Access Tokens are required to authenticate and use the Vercel API.",
+      "content_hash": "6618777e8a68d15518da1ba534cae116a5c293406c51fb01c3249a773992e84a"
+    },
+    {
+      "url": "https://vercel.com/docs/rest-api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:45+00:00",
+      "quoted_snippet": "All endpoints live under the URL https://api.vercel.com and follow the REST architecture.",
+      "content_hash": "6618777e8a68d15518da1ba534cae116a5c293406c51fb01c3249a773992e84a"
+    },
+    {
+      "url": "https://vercel.com/docs/rest-api/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:53+00:00",
+      "quoted_snippet": "Vercel sends the user to the provider redirectLoginUrl , that includes the OAuth authorization code parameter.",
+      "content_hash": "8ff75480fd5f9f4f26e9116f230fb2a6be83d2027056c6e05f4dd8af309bac99"
+    },
+    {
+      "url": "https://vercel.com/llms.txt",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:28:42+00:00",
+      "quoted_snippet": "Create scoped access tokens and send them as Bearer tokens.",
+      "content_hash": "08be123211d4a05c056c8c889c6bade422773830271386fd446899df804bf75c"
+    },
+    {
+      "url": "https://vercel.com/docs/mcp",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:59+00:00",
+      "quoted_snippet": "Vercel MCP is Vercel's official remote MCP server at https://mcp.vercel.com , and it authorizes clients with OAuth.",
+      "content_hash": "4d31bcb20a5c480b336f86edb413e087daeb107e2b88e06601b36f25bdcfee1f"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "Self-serve plan tier requirements cannot be verified without fetching vercel.com/pricing.md.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 72,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 15,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 72
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token",
+      "oauth2"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "https://vercel.com/docs/mcp",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing and plan tier eligibility for API access are not stated in the fetched documentation pages.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Populated openapi_spec_url from Stage 3 probe, prefixed official remote MCP URL, and confirmed webhooks via REST API sidebar and llms.txt.; Pass 1 had openapi_spec_url=null, but Stage 3 found https://vercel.com/openapi.json.; Pass 1 listed https://vercel.com/docs/mcp for existing_mcp without the 'official:' prefix; docs specify https://mcp.vercel.com."
+}

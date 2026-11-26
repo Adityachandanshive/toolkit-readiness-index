@@ -1,0 +1,52 @@
+{
+  "app_id": 8,
+  "app": "Close",
+  "probed_at": "2026-11-26T13:26:56+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developer.close.com/openapi.json",
+      "http_status": 200,
+      "is_openapi_spec": true
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developer.close.com/.well-known/oauth-authorization-server",
+      "http_status": 200,
+      "is_oauth_metadata": true
+    },
+    {
+      "url": "https://developer.close.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.close.com/api/v1/me/",
+    "final_url": "https://api.close.com/api/v1/me/",
+    "http_status": 401,
+    "www_authenticate": "",
+    "content_type": "application/json",
+    "probed_at": "2026-11-26T13:26:55+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "runekaagaard/mcp-redmine",
+      "html_url": "https://github.com/runekaagaard/mcp-redmine",
+      "stars": 260,
+      "description": "A redmine MCP server covering close to 100% of redmines API"
+    },
+    {
+      "full_name": "puran-water/mathcad-mcp",
+      "html_url": "https://github.com/puran-water/mathcad-mcp",
+      "stars": 25,
+      "description": "MCP server for PTC MathCAD Prime control: AI agents manage worksheet operations (open/close/save), set/retrieve values with unit support (sc"
+    },
+    {
+      "full_name": "gzchenhao/openhire",
+      "html_url": "https://github.com/gzchenhao/openhire",
+      "stars": 17,
+      "description": "Companies screen you with AI. Screen them back. Let your AI assistant find jobs straight from employers' own ATS: is the job still open, is "
+    }
+  ]
+}

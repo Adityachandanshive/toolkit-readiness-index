@@ -1,0 +1,116 @@
+{
+  "id": 88,
+  "app": "Brex",
+  "hint": "developer.brex.com",
+  "category": "Finance and Fintech",
+  "one_line": "Brex provides a broad REST/OpenAPI platform with webhooks, Bearer/OAuth2 auth, and an official MCP server, but no sandbox environment.",
+  "auth_methods": [
+    "bearer_token",
+    "oauth2"
+  ],
+  "self_serve": "admin_approval",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Brex MCP",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "No sandbox environment (production API server only) and requires Brex account/admin access for token generation.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "no",
+  "rate_limit_notes": "Rate limits guide exists in docs navigation; specifics not in excerpt.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "brex",
+    "source": "https://docs.composio.dev/toolkits/brex",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.79,
+  "evidence": [
+    {
+      "url": "https://developer.brex.com/docs/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:34+00:00",
+      "quoted_snippet": "only offers a production API server at https://api.brex.com . This is the base URL for all API calls.",
+      "content_hash": "790c47a893a6da5e93b60d184f9172d462d12a11368f662dd6fe3fe33cd3d19a"
+    },
+    {
+      "url": "https://developer.brex.com/docs/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:34+00:00",
+      "quoted_snippet": "Sign in to dashboard.brex.com as an account admin or card admin .",
+      "content_hash": "790c47a893a6da5e93b60d184f9172d462d12a11368f662dd6fe3fe33cd3d19a"
+    },
+    {
+      "url": "https://developer.brex.com/docs/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:34+00:00",
+      "quoted_snippet": "Brex currently only offers a production API server at https://api.brex.com .",
+      "content_hash": "790c47a893a6da5e93b60d184f9172d462d12a11368f662dd6fe3fe33cd3d19a"
+    },
+    {
+      "url": "https://developer.brex.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:37+00:00",
+      "quoted_snippet": "Brex APIs use the REST architecture, are defined using the OpenAPI specification and use standard HTTP response codes and verbs.",
+      "content_hash": "3799feac3ad587fef252f85ddd831ff1bd968dafee149b845fcfa11fec999797"
+    },
+    {
+      "url": "https://developer.brex.com",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:23:37+00:00",
+      "quoted_snippet": "Webhooks API : Send real-time notifications based on events",
+      "content_hash": "3799feac3ad587fef252f85ddd831ff1bd968dafee149b845fcfa11fec999797"
+    }
+  ],
+  "fetch_failures": [
+    {
+      "url": "https://developer.brex.com/docs/readme/",
+      "http_status": 404,
+      "reason": "http_404",
+      "fetched_at": "2026-11-26T13:23:31+00:00"
+    },
+    {
+      "url": "https://docs.brex.com/",
+      "http_status": null,
+      "reason": "request_error:ConnectError:[Errno 11001] getaddrinfo failed",
+      "fetched_at": "2026-11-26T13:23:39+00:00"
+    }
+  ],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 66,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 6,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 66
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token"
+    ],
+    "self_serve": "admin_approval",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Brex MCP (listed in docs sidebar)",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "No sandbox environment (production API only) and requires Brex account admin or card admin approval/token generation.",
+    "confidence": 0.79
+  },
+  "pass2_notes": "Confirmed REST/OpenAPI, broad endpoints (Accounting, Budgets, Expenses, Payments, Team, Transactions, Travel, Webhooks), production-only server (no sandbox), and official Brex MCP. Added oauth2 based on Stage 3 .well-known/oauth-authorization-server hit.; Pass 1 omitted 'oauth2' (evidenced by Stage 3 .well-known/oauth-authorization-server and Partner authentication sidebar) and lacked 'official:' prefix on Brex MCP."
+}

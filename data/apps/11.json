@@ -1,0 +1,110 @@
+{
+  "id": 11,
+  "app": "Zendesk",
+  "hint": "zendesk.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Broad REST API with OAuth2, webhooks, free trial, paid-tier sandbox, and community MCP servers.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "community:https://github.com/reminia/zendesk-mcp-server",
+    "notes": ""
+  },
+  "buildability": "ready_now",
+  "main_blocker": "Sandbox environment is listed on higher-tier plans (Talk to Sales / Suite Professional+), and Additional API volume (2500 req/min) requires 10+ agents.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Additional API volume add-on (10+ agents required) increases overall API rate limit to 2500 requests per minute; base rate limits not specified in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "zendesk",
+    "source": "https://docs.composio.dev/toolkits/zendesk",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://developer.zendesk.com/api-reference/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:13+00:00",
+      "quoted_snippet": "ZIS Configs API Connections API ZIS Inbound Webhooks API ZIS Links API",
+      "content_hash": "7c7dd95cd63882e0bd31660681dedb0cf1a2da75bd33aac9581f0a4415a11ec4"
+    },
+    {
+      "url": "https://developer.zendesk.com/documentation/ticketing/getting-started/making-requests-to-the-zendesk-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:17+00:00",
+      "quoted_snippet": "Before running the examples, make sure you've created an OAuth client and obtained an access token.",
+      "content_hash": "daa8e74befd73b336f4d7fb5fd7bb1cc196e8093a7b80ba6d0e6feddf99a9ee3"
+    },
+    {
+      "url": "https://developer.zendesk.com/documentation/ticketing/getting-started/making-requests-to-the-zendesk-api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:17+00:00",
+      "quoted_snippet": "You can use the Zendesk REST API to read, update, and create data in a Zendesk product.",
+      "content_hash": "daa8e74befd73b336f4d7fb5fd7bb1cc196e8093a7b80ba6d0e6feddf99a9ee3"
+    },
+    {
+      "url": "https://www.zendesk.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:23+00:00",
+      "quoted_snippet": "Organizations requiring additional API volumes can increase overall API rate limit to 2500 requests per minute.",
+      "content_hash": "aa4a45be651b4b09cd27b2416d250514f7d0d8b6c940581ecd2fe0c9b18632df"
+    },
+    {
+      "url": "https://www.zendesk.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:23+00:00",
+      "quoted_snippet": "Sandbox environment",
+      "content_hash": "aa4a45be651b4b09cd27b2416d250514f7d0d8b6c940581ecd2fe0c9b18632df"
+    },
+    {
+      "url": "https://www.zendesk.com/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:23+00:00",
+      "quoted_snippet": "Zendesk Pricing Plans | Starting from $19/month",
+      "content_hash": "aa4a45be651b4b09cd27b2416d250514f7d0d8b6c940581ecd2fe0c9b18632df"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 72,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 7,
+    "absence_of_blockers": 15,
+    "total": 72
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_now",
+    "main_blocker": "Sandbox availability and rate limits are not specified in fetched snippets.",
+    "confidence": 0.85
+  },
+  "pass2_notes": "Verified OAuth2 and broad REST APIs plus ZIS Inbound Webhooks / Webhooks section in developer docs, Try for free + Sandbox environment + 2500 req/min add-on on pricing page, and community MCP repos in Stage 3 (top: reminia/zendesk-mcp-server, 126 stars).; Pass 1 claimed sandbox availability and rate limits were not specified in fetched snippets, but pricing page explicitly lists Sandbox environment and Additional API volume (2500 requests per minute, 10+ agents required).; Pass 1 set existing_mcp to null, but Stage 3 GitHub probes found community MCP servers including reminia/zendesk-mcp-server (126 stars)."
+}

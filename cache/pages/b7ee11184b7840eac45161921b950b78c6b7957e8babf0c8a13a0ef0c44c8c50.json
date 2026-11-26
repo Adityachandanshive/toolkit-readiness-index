@@ -1,0 +1,29 @@
+{
+  "url": "https://grain.com/.well-known/oauth-authorization-server",
+  "final_url": "https://grain.com/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "260",
+    "connection": "keep-alive",
+    "date": "Thu, 26 Nov 2026 13:27:46 GMT",
+    "x-request-id": "GOubVRo-1WJrM3M7wFMB",
+    "content-encoding": "gzip",
+    "vary": "accept-encoding",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "strict-transport-security": "max-age=31536000; preload; includeSubDomains",
+    "x-cache": "Miss from cloudfront",
+    "via": "1.1 35be2d26ef266faa3ec6ea6c4a7aa15c.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "BOM54-P1",
+    "x-amz-cf-id": "30lZGqqHJS2KEyduNlDimzTvh5CNYLbk5-azMjxN5escutayg2AFLQ==",
+    "x-robots-tag": "noindex, nofollow"
+  },
+  "fetched_at": "2026-11-26T13:27:45+00:00",
+  "content_hash": "f3665ec271877d3bd88f1accacc655d48808dc0e0777ef798cfd62b44837f413",
+  "raw_len": 583,
+  "text_len": 583,
+  "text": "{\"issuer\":\"https://api.grain.com\",\"token_endpoint\":\"https://api.grain.com/_/public-api/oauth2/token\",\"authorization_endpoint\":\"https://grain.com/_/public-api/oauth2/authorize\",\"authorization_response_iss_parameter_supported\":true,\"client_id_metadata_document_supported\":true,\"code_challenge_methods_supported\":[\"S256\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"registration_endpoint\":\"https://api.grain.com/_/mcp/oauth_registration\",\"response_types_supported\":[\"code\"],\"token_endpoint_auth_methods_supported\":[\"none\",\"client_secret_post\",\"client_secret_basic\"]}",
+  "error": null,
+  "robots_allowed": true
+}

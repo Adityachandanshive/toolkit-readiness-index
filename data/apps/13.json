@@ -1,0 +1,126 @@
+{
+  "id": 13,
+  "app": "Freshdesk",
+  "hint": "freshdesk.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Broad REST API with OAuth2 and API key (Basic auth), 14-day Enterprise trial, and official Freshdesk MCP.",
+  "auth_methods": [
+    "api_key",
+    "basic",
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:Freshdesk MCP",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "14-day Enterprise trial expires without paid plan; Sandbox requires Enterprise plan; webhooks and numeric rate limits are not in excerpts.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "API docs index references 'Rate Limit The number of API calls per hour', but numeric limits are not shown in excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "freshdesk",
+    "source": "https://docs.composio.dev/toolkits/freshdesk",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.85,
+  "evidence": [
+    {
+      "url": "https://developers.freshdesk.com/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:22+00:00",
+      "quoted_snippet": "OAuth 2.0 Scope 1",
+      "content_hash": "646a5abfb809d627d644f6a2b5cfacf7e80afbe3754bcac8087d06f24931d261"
+    },
+    {
+      "url": "https://developers.freshdesk.com/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:22+00:00",
+      "quoted_snippet": "make sure that the \"APIkey:X\" is Base64-encoded before passing it as an \"Authorization\" header.",
+      "content_hash": "646a5abfb809d627d644f6a2b5cfacf7e80afbe3754bcac8087d06f24931d261"
+    },
+    {
+      "url": "https://developers.freshdesk.com/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:22+00:00",
+      "quoted_snippet": "Create a Ticket /api/v2/tickets",
+      "content_hash": "646a5abfb809d627d644f6a2b5cfacf7e80afbe3754bcac8087d06f24931d261"
+    },
+    {
+      "url": "https://developers.freshdesk.com/api/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:22+00:00",
+      "quoted_snippet": "Getting Started Authentication How does it work?",
+      "content_hash": "646a5abfb809d627d644f6a2b5cfacf7e80afbe3754bcac8087d06f24931d261"
+    },
+    {
+      "url": "https://freshdesk.com",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:30+00:00",
+      "quoted_snippet": "Through MCP, bring customer data into everyday workflows and automate support at scale.",
+      "content_hash": "a03eba990788b1fee1cc5cf62c2931f3c5890c6345c8a71905abb5c1cbbeef12"
+    },
+    {
+      "url": "https://www.freshworks.com/freshdesk/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:26+00:00",
+      "quoted_snippet": "When you sign up, you instantly get access to our Enterprise plan for 14 days.",
+      "content_hash": "1f7bc8255f7e9d19f8ce787cd1ba84500166d348d66715b3ba858437acc22893"
+    },
+    {
+      "url": "https://www.freshworks.com/freshdesk/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:26+00:00",
+      "quoted_snippet": "MCP actions $15 /1000 actions",
+      "content_hash": "1f7bc8255f7e9d19f8ce787cd1ba84500166d348d66715b3ba858437acc22893"
+    },
+    {
+      "url": "https://www.freshworks.com/freshdesk/pricing/",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:26+00:00",
+      "quoted_snippet": "$19 /agent/month, billed annually Launch AI-powered service over email",
+      "content_hash": "1f7bc8255f7e9d19f8ce787cd1ba84500166d348d66715b3ba858437acc22893"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 75,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 75
+  },
+  "pass1_verdict": {
+    "auth_methods": [],
+    "self_serve": "trial",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Freshdesk MCP and MCP actions mentioned on product and pricing pages",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Auth mechanism and webhook support are not present in fetched text; Sandbox requires Enterprise plan.",
+    "confidence": 0.65
+  },
+  "pass2_notes": "Refuted Pass 1 empty auth_methods and needs_human=true: targeted API excerpt clearly shows OAuth 2.0 scopes and Base64 APIkey:X Basic auth. Sandbox is listed under Enterprise (included in 14-day trial). Webhooks remain unverified in excerpts.; Pass 1 left auth_methods empty and set needs_human=true claiming auth method was missing, whereas developers.freshdesk.com/api/ explicitly documents OAuth 2.0 scopes and Base64-encoded APIkey:X Authorization header.; Pass 1 lacked 'official:' prefix on existing_mcp."
+}

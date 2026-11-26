@@ -1,0 +1,31 @@
+{
+  "url": "https://discord.com/.well-known/oauth-authorization-server",
+  "final_url": "https://discord.com/.well-known/oauth-authorization-server",
+  "http_status": 200,
+  "content_type": "application/json",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:27:05 GMT",
+    "content-type": "application/json",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=3600",
+    "x-frame-options": "DENY",
+    "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+    "x-content-type-options": "nosniff",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ydjvPRknEE6E%2FfJcoRUWxooeS9U7FQDXzIGhxNDFFMLjbJqKTZAWVgAK0UkLScsdqSWXrsr3wOgzUWPAj%2BuZP8j0SGlwNW0CKcyR9JKJCbgc8U91g5gZbGWXUmOR\"}]}",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "reporting-endpoints": "csp-sentry=\"https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable\"",
+    "content-encoding": "gzip",
+    "server": "cloudflare",
+    "cf-ray": "a6093a814b09c62d-BOM",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "fetched_at": "2026-11-26T13:27:04+00:00",
+  "content_hash": "d8ced2fd12936a4703e146f1637be018de3b78fa867a28be636c8ad7fc11a461",
+  "raw_len": 872,
+  "text_len": 872,
+  "text": "{\n    \"issuer\": \"https://discord.com\",\n    \"authorization_endpoint\": \"https://discord.com/api/oauth2/authorize\",\n    \"token_endpoint\": \"https://discord.com/api/oauth2/token\",\n    \"revocation_endpoint\": \"https://discord.com/api/oauth2/token/revoke\",\n    \"jwks_uri\": \"https://discord.com/api/oauth2/keys\",\n    \"response_types_supported\": [\n        \"code\"\n    ],\n    \"grant_types_supported\": [\n        \"authorization_code\",\n        \"refresh_token\",\n        \"client_credentials\"\n    ],\n    \"token_endpoint_auth_methods_supported\": [\n        \"client_secret_basic\",\n        \"client_secret_post\",\n        \"none\"\n    ],\n    \"revocation_endpoint_auth_methods_supported\": [\n        \"client_secret_basic\",\n        \"client_secret_post\",\n        \"none\"\n    ],\n    \"code_challenge_methods_supported\": [\n        \"S256\"\n    ],\n    \"authorization_response_iss_parameter_supported\": true\n}\n",
+  "error": null,
+  "robots_allowed": true
+}

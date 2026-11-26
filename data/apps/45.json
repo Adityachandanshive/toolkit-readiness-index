@@ -1,0 +1,104 @@
+{
+  "id": 45,
+  "app": "Magento (Adobe Commerce)",
+  "hint": "developer.adobe.com/commerce",
+  "category": "Ecommerce",
+  "one_line": "Adobe Commerce (Magento) provides broad REST and GraphQL APIs using bearer tokens, OAuth 1.0a, and Adobe IMS, with commercial vs open-source provisioning unverified.",
+  "auth_methods": [
+    "bearer_token",
+    "other"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest_and_graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "PaaS/on-prem (OAuth 1.0a, bearer login tokens) and SaaS Cloud Service (Adobe IMS token) differ in endpoints and auth; no commercial pricing or provisioning page was fetched.",
+  "webhooks_supported": "unknown",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Not stated in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": false,
+    "slug": null,
+    "source": "https://docs.composio.dev/sitemap.xml",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.75,
+  "evidence": [
+    {
+      "url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:24+00:00",
+      "quoted_snippet": "Token based (Bearer Authentication)",
+      "content_hash": "8e1e46511a13cffaad38c1a95c7c2ecffa2ec57c4c0fbc83ae5be650374ae842"
+    },
+    {
+      "url": "https://developer.adobe.com/commerce/webapi/rest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:21+00:00",
+      "quoted_snippet": "Third-party applications authenticate with OAuth 1.0a .",
+      "content_hash": "6846450f40c368d3c716f84e2d6c95f58c7a09c94891b6f5239cb071324c0d8d"
+    },
+    {
+      "url": "https://developer.adobe.com/commerce/webapi/rest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:21+00:00",
+      "quoted_snippet": "--header 'Authorization: Bearer <token>",
+      "content_hash": "6846450f40c368d3c716f84e2d6c95f58c7a09c94891b6f5239cb071324c0d8d"
+    },
+    {
+      "url": "https://developer.adobe.com/commerce/webapi/rest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:21+00:00",
+      "quoted_snippet": "However, access to similar functionality remains available with the GraphQL APIs .",
+      "content_hash": "6846450f40c368d3c716f84e2d6c95f58c7a09c94891b6f5239cb071324c0d8d"
+    },
+    {
+      "url": "https://developer.adobe.com/commerce/webapi/rest/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:21+00:00",
+      "quoted_snippet": "Both of these authentication methods require every request to be signed with an IMS Access Token.",
+      "content_hash": "6846450f40c368d3c716f84e2d6c95f58c7a09c94891b6f5239cb071324c0d8d"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "No pricing or account provisioning page was fetched for Adobe Commerce vs Magento Open Source; webhooks and rate limits are also unverified in excerpts.",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 57,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 0,
+    "absence_of_blockers": 7,
+    "total": 57
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "bearer_token",
+      "other"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest_and_graphql",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "PaaS/on-prem (OAuth 1.0a, login tokens) and SaaS Cloud Service (Adobe IMS Access Token) differ in endpoints and auth; no pricing/provisioning info fetched.",
+    "confidence": 0.75
+  },
+  "pass2_notes": "Pass 1 verified; Stage 3 unauth_api_probe on api.adobe.com failed SSL hostname verification, leaving no extra probe signal."
+}

@@ -1,0 +1,27 @@
+{
+  "url": "https://developers.smartsheet.com/.well-known/openid-configuration",
+  "final_url": "https://developers.smartsheet.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:27:35 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 2db45fca30e32290ada6a535979e28fa.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "z70xN_4cUqCmSayiaa2zitLvdQyBPTtFNJXyu106lg1G8DjtdX7XwQ==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Error from cloudfront",
+    "x-request-id": "cds-7edcd22e-6647-4ea3-85c7-d47fd1ae07c8, cds-7edcd22e-6647-4ea3-85c7-d47fd1ae07c8",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:35+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

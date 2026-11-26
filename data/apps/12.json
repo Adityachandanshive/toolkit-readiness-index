@@ -1,0 +1,123 @@
+{
+  "id": 12,
+  "app": "Intercom",
+  "hint": "intercom.com",
+  "category": "Support and Helpdesk",
+  "one_line": "Broad REST API with OAuth2/Bearer tokens, free dev workspace, webhooks, and official MCP server.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token",
+    "basic"
+  ],
+  "self_serve": "free_self_serve",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official:https://github.com/intercom/intercom-mcp-server",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Public apps require OAuth and Intercom team review/approval, and development workspaces have limitations vs. paid workspaces.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "yes",
+  "rate_limit_notes": "Not specified in fetched excerpts.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "intercom",
+    "source": "https://docs.composio.dev/toolkits/intercom",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.75,
+  "evidence": [
+    {
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:17+00:00",
+      "quoted_snippet": "provide it as an Authorization:Bearer header in your requests, as shown below.",
+      "content_hash": "eb704d3c857fa3530b3123e5e873fb47436fa3aa7beef16a2fb376d4effe96eb"
+    },
+    {
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:17+00:00",
+      "quoted_snippet": "OAuth is for if you're building a public app that accesses other people's Intercom data.",
+      "content_hash": "eb704d3c857fa3530b3123e5e873fb47436fa3aa7beef16a2fb376d4effe96eb"
+    },
+    {
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:17+00:00",
+      "quoted_snippet": "simply provide it as an Authorization:Bearer header in your requests, as shown below.",
+      "content_hash": "eb704d3c857fa3530b3123e5e873fb47436fa3aa7beef16a2fb376d4effe96eb"
+    },
+    {
+      "url": "https://developers.intercom.com/docs",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "use a development workspace: sign up here to create your free account.",
+      "content_hash": "cb108d8c731113ae81e74031c9412bdf62e31aecded34c253de5f880e4e291d2"
+    },
+    {
+      "url": "https://developers.intercom.com/docs",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "Model Context Protocol (MCP)",
+      "content_hash": "cb108d8c731113ae81e74031c9412bdf62e31aecded34c253de5f880e4e291d2"
+    },
+    {
+      "url": "https://developers.intercom.com/docs",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "configure webhooks, define your endpoints for Messenger and Inbox apps, set up OAuth, and submit your app for review.",
+      "content_hash": "cb108d8c731113ae81e74031c9412bdf62e31aecded34c253de5f880e4e291d2"
+    },
+    {
+      "url": "https://developers.intercom.com/docs",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "you will need to use a development workspace: sign up here to create your free account.",
+      "content_hash": "cb108d8c731113ae81e74031c9412bdf62e31aecded34c253de5f880e4e291d2"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [
+    "Stage 3 unauth_api_probe to https://api.intercom.io/me returned 401 with WWW-Authenticate: Basic realm=\"intercom.io\", whereas docs instruct using Authorization:Bearer <access_token>."
+  ],
+  "needs_human": true,
+  "needs_human_reason": "Conflicting evidence flagged by adversarial verifier: Stage 3 unauth_api_probe to https://api.intercom.io/me returned 401 with WWW-Authenticate: Basic realm=\"intercom.io\", whereas docs instruct ",
+  "verification_status": "not_independently_verified",
+  "demand_signal": null,
+  "readiness_score": 77,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 20,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 10,
+    "absence_of_blockers": 7,
+    "total": 77
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "bearer_token"
+    ],
+    "self_serve": "free_self_serve",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Model Context Protocol (MCP) listed in official developer docs",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Public apps require OAuth and Intercom review/approval; dev workspaces are US-region only.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Core Pass 1 verdict confirmed; prefixed official MCP with 'official:' using Stage 3 repo intercom/intercom-mcp-server and dev docs sidebar; confirmed webhooks and free development workspace.; Pass 1 stated dev workspaces are US-region only, which is not present in the truncated excerpts provided.; Probe WWW-Authenticate header indicates Basic auth"
+}

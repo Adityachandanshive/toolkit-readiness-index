@@ -1,0 +1,104 @@
+{
+  "id": 6,
+  "app": "Podio",
+  "hint": "podio.com",
+  "category": "CRM and Sales",
+  "one_line": "Broad HTTP/JSON API with OAuth2, API keys, webhooks, and community MCP servers, but pricing page rendered only a login screen.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "self_serve": "unknown",
+  "api_surface": {
+    "type": "rest",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "community: Vuxified/podio-mcp-server",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Pricing page rendered only a login screen and config JSON without plan or self-serve tier details.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Sensible rate limits in place; developers can contact Podio to raise limits (exact numbers not in excerpt).",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "podio",
+    "source": "https://docs.composio.dev/toolkits/podio",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.68,
+  "evidence": [
+    {
+      "url": "https://developers.podio.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "The Podio API is a complete programmable interface to all Podio functionality.",
+      "content_hash": "f04ad5025aea899c36d054c5b0f748821fb5b8726a462ae6745d0db40fdd48cf"
+    },
+    {
+      "url": "https://developers.podio.com/",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "If you want to build event-driven applications, you have the ability to register webhooks in your Podio apps.",
+      "content_hash": "f04ad5025aea899c36d054c5b0f748821fb5b8726a462ae6745d0db40fdd48cf"
+    },
+    {
+      "url": "https://developers.podio.com/authentication",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:15+00:00",
+      "quoted_snippet": "The Podio API uses the OAuth2 protocol for authentication.",
+      "content_hash": "9b3f50dde61793ec8df460a43f76fcb43acbf2625aa32003a4ed3071f742b863"
+    },
+    {
+      "url": "https://developers.podio.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "Get started right away - generate your API key",
+      "content_hash": "f04ad5025aea899c36d054c5b0f748821fb5b8726a462ae6745d0db40fdd48cf"
+    },
+    {
+      "url": "https://developers.podio.com/",
+      "source_type": "official_dev_portal",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:21:12+00:00",
+      "quoted_snippet": "you have the ability to register webhooks in your Podio apps.",
+      "content_hash": "f04ad5025aea899c36d054c5b0f748821fb5b8726a462ae6745d0db40fdd48cf"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": true,
+  "needs_human_reason": "podio.com/pricing rendered only a login screen, leaving free vs paid plan gating unverified.",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 54,
+  "score_breakdown": {
+    "auth_accessibility": 20,
+    "self_serve_availability": 0,
+    "api_breadth": 20,
+    "openapi_spec_availability": 0,
+    "existing_mcp": 7,
+    "absence_of_blockers": 7,
+    "total": 54
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2",
+      "api_key"
+    ],
+    "self_serve": "unknown",
+    "api_type": "rest",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": null,
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Pricing page redirected to login screen without plan or self-serve tier details.",
+    "confidence": 0.65
+  },
+  "pass2_notes": "Confirmed Pass 1 core verdict and populated existing_mcp from Stage 3 GitHub MCP hits. Stage 3 probe to https://api.podio.com/ returned HTTP 200 JSON. Pricing page remains gated behind login.; Pass 1 left existing_mcp=null, whereas Stage 3 found community GitHub MCP repos (Vuxified/podio-mcp-server, phases/mcp-server-for-podio)."
+}

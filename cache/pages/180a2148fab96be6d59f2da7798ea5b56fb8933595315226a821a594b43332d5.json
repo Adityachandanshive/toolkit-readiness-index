@@ -1,0 +1,31 @@
+{
+  "url": "https://www.smartsheet.com/robots.txt",
+  "final_url": "https://www.smartsheet.com/robots.txt",
+  "http_status": 200,
+  "content_type": "text/plain",
+  "headers": {
+    "connection": "keep-alive",
+    "content-length": "653",
+    "content-encoding": "gzip",
+    "content-type": "text/plain",
+    "x-lagoon": "amazeeio-smar1>ingress-nginx>smartsheet-www-production-groot:nginx>nginx-6689c564c5-wfhxb",
+    "etag": "W/\"6b08056d-760\"",
+    "last-modified": "Thu, 26 Nov 2026 10:09:49 GMT",
+    "accept-ranges": "bytes",
+    "age": "1723",
+    "date": "Thu, 26 Nov 2026 13:23:23 GMT",
+    "x-served-by": "cache-bfi-krnt7300097-BFI, cache-bfi-krnt7300097-BFI, cache-bfi-krnt7300107-BFI, cache-bom-vanm7210081-BOM",
+    "x-cache": "MISS, HIT, HIT",
+    "x-cache-hits": "0, 5, 0",
+    "x-timer": "S1795699403.343492,VS0,VE285",
+    "vary": "Accept-Encoding",
+    "strict-transport-security": "max-age=31557600"
+  },
+  "fetched_at": "2026-11-26T13:23:25+00:00",
+  "content_hash": "f807dce0d816928589f377f761479f72d30fa0cbe35bc2610abb9cdd289326a8",
+  "raw_len": 1888,
+  "text_len": 1888,
+  "text": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /admin\nDisallow: /comment/reply/\nDisallow: /comment/reply\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /node/add\nDisallow: /search/\nDisallow: /search\nDisallow: /user/register/\nDisallow: /user/register\nDisallow: /user/password/\nDisallow: /user/password\nDisallow: /user/login/\nDisallow: /user/login\nDisallow: /user/logout/\nDisallow: /user/logout\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password/\nDisallow: /index.php/user/register/\nDisallow: /index.php/user/login/\nDisallow: /index.php/user/logout/\n# Custom\nDisallow: /node/\nDisallow: /saml/login/\nDisallow: /saml/login\nDisallow: /saml/logout/\nDisallow: /saml/logout\n\n",
+  "error": null,
+  "robots_allowed": true
+}

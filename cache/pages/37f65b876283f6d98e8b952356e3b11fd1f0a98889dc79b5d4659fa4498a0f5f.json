@@ -1,0 +1,33 @@
+{
+  "url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+  "final_url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+  "http_status": 200,
+  "content_type": "text/html",
+  "headers": {
+    "date": "Thu, 26 Nov 2026 13:21:08 GMT",
+    "content-type": "text/html",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "server": "cloudflare",
+    "last-modified": "Wed, 12 Nov 2025 09:44:29 GMT",
+    "set-cookie": "zip=157.119.169.140|IN|india|Maharashtra|mumbai|asia|; Secure; SameSite=Strict; Path=/; Expires=Fri, 27-Nov-26 13:21:08 GMT",
+    "link": "<https://www.zoho.com/crm/developer/docs/api/v6/index.md>; rel=\"alternate\"; type=\"text/markdown\"",
+    "vary": "accept-encoding",
+    "expires": "Fri, 26 Nov 2027 13:21:08 GMT",
+    "cache-control": "max-age=31536000, no-cache",
+    "x-served-by": "IN-DC",
+    "x-content-type-options": "nosniff",
+    "content-security-policy": "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.zohoapis.in https://*.zohoflow.com https://*.zohocorppublic.in https://*.zohostatic.jp https://*.zohopublic.jp https://maillist-manage.com https://www.buzzsprout.com https://*.nimbuspop.com https://*.zoho.com https://*.google.com https://cdnjs.cloudflare.com https://platform.twitter.com https://player.vimeo.com https://*.maillist-manage.com https://*.manageengine.com https://*.pagesense.io https://*.zapier.com https://*.zoho.com.au https://*.zoho.eu https://*.zoho.in https://*.zoho.jp https://*.zoho.sa https://*.zohocdn.com https://*.zohocloud.ca https://*.zohostatic.com https://*.zohowebstatic.com https://cdn.ampproject.org https://cdn.checkhq.com https://fast.wistia.com https://run.pstmn.io https://www.youtube.com https://www.youtube-nocookie.com https://*.zoho.ae https://*.zohopublic.com https://*.zohopublic.in https://*.zohopublic.eu https://*.zohosalesiq.com https://*.zohocorp.com https://*.zohoexternal.in https://*.zohoexternal.com https://*.zoho.uk https://*.catalystserverless.in https://*.catalystserverless.com https://*.zohobookings.com https://*.zohobookings.eu https://*.zohobookings.in https://*.zohocdn.com.cn https://*.scoreapp.com https://*.jsdelivr.net https://*.maillist-manage.in https://*.gstatic.com https://*.zoho.sg;connect-src 'self' blob: wss://*.elevenlabs.io wss://*.rtc.elevenlabs.io https://*.elevenlabs.io https://esm.sh https://*.catalystserverless.jp https://*.development.catalystappsail.in https://*.zohorecruit.in https://*.zohorecruit.eu https://*.zoho.sg https://*.zohopublic.jp https://*.zohostratus.com https://*.zoho.in https://*.zoho.com https://*.zoho.com.au https://*.zoho.eu https://*.zoho.jp https://*.zohocloud.ca https://*.zoho.uk https://*.zoho.sa https://*.zoho.ae https://*.zohosalesiq.com https://*.zohocorp.com https://*.zohoexternal.in https://*.zohoexternal.com  https://*.zohostatic.com https://*.wistia.com https://*.maillist-manage.com https://*.maillist-manage.in https://*.maillist-manage.eu https://*.catalystserverless.in https://*.catalystserverless.com https://*.zapier.com https://api.github.com https://player.vimeo.com https://twitter.com https://*.zohocdn.com https://*.zohopublic.com https://*.zohopublic.in wss://*.zohopublic.jp wss://*.zohopublic.in wss://*.zohopublic.eu wss://vts.zohopublic.com https://*.zohowebstatic.com  https://*.zohobookings.com https://*.zohobookings.eu https://*.zohobookings.in https://*.zohocdn.com.cn https://*.zohopublic.eu https://*.scoreapp.com https://*.cdn.pagesense.io https://*.zohoportal.in https://*.cdn-in.pagesense.io https://*.jsdelivr.net;",
+    "strict-transport-security": "max-age=64072000; includeSubDomains; preload",
+    "cf-cache-status": "DYNAMIC",
+    "content-encoding": "gzip",
+    "cf-ray": "a60931ce3eeab6fe-BOM"
+  },
+  "fetched_at": "2026-11-26T13:21:08+00:00",
+  "content_hash": "15a3d3a4b238fb4edb2e04e494b2d35256e337d29816dd832c1a926c96ab32f7",
+  "raw_len": 9305,
+  "text_len": 607,
+  "text": "Zoho CRM V6 APIs \nZoho CRM V6 APIs \nMetadata APIs \nFetch the metadata of modules, fields, layouts, custom views, and related lists. \nEntity APIs \nPerform CRUD operations on CRM module entities and integrate with any third party application through flexible RESTful endpoints. \nComposite API \nCombine up to five API calls in a single request through this API. \nBulk APIs \nPush and retrieve data from Zoho CRM in bulk using a set of asynchronous APIs. \nNotification APIs \nGet notified whenever a data change occurs inside your CRM. \nQuery APIs \nFetch records using the SELECT query (SQL syntax) from Zoho CRM.",
+  "error": null,
+  "robots_allowed": true
+}

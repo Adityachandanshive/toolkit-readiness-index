@@ -1,0 +1,56 @@
+{
+  "app_id": 6,
+  "app": "Podio",
+  "probed_at": "2026-11-26T13:26:53+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developers.podio.com/openapi.json",
+      "http_status": 500,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.podio.com/swagger.json",
+      "http_status": 500,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.podio.com/v3/api-docs",
+      "http_status": 500,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developers.podio.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developers.podio.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.podio.com/",
+    "final_url": "https://api.podio.com/",
+    "http_status": 200,
+    "www_authenticate": "",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:26:52+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "Vuxified/podio-mcp-server",
+      "html_url": "https://github.com/Vuxified/podio-mcp-server",
+      "stars": 0,
+      "description": "MCP server for the Podio API: items, search, comments, webhooks, files"
+    },
+    {
+      "full_name": "phases/mcp-server-for-podio",
+      "html_url": "https://github.com/phases/mcp-server-for-podio",
+      "stars": 0,
+      "description": "Model Context Protocol server for Podio"
+    }
+  ]
+}

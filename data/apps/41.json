@@ -1,0 +1,126 @@
+{
+  "id": 41,
+  "app": "Shopify",
+  "hint": "shopify.dev",
+  "category": "Ecommerce",
+  "one_line": "Shopify provides broad GraphQL and legacy REST Admin APIs with OAuth2, webhooks, an official Shopify MCP, and a 3-day free trial before paid plans.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "self_serve": "trial",
+  "api_surface": {
+    "type": "rest_and_graphql",
+    "breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "official: Shopify MCP (listed in Dev tools on shopify.dev/docs/api); Web MCP Tools",
+    "notes": ""
+  },
+  "buildability": "ready_with_caveats",
+  "main_blocker": "Some APIs require Shopify approval or a specific Shopify plan (pricing notes limited data access for custom apps); REST Admin API is marked legacy in favor of GraphQL Admin API.",
+  "webhooks_supported": "yes",
+  "sandbox_available": "unknown",
+  "rate_limit_notes": "Documented under Limits on shopify.dev/docs/api (input array size, pagination depth, per-API rate limit figures); pricing page lists 'API rate limits Standard'.",
+  "composio_toolkit_exists": {
+    "exists": true,
+    "slug": "shopify",
+    "source": "https://docs.composio.dev/toolkits/shopify",
+    "fetched_at": "2026-11-26T13:19:41+00:00"
+  },
+  "confidence": 0.9,
+  "evidence": [
+    {
+      "url": "https://shopify.dev/docs/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:14+00:00",
+      "quoted_snippet": "Graph QL Admin API",
+      "content_hash": "445ea3fdc13d3f8b16d43ffaca9fcd162d2ad80235c7092ec1e22a24fee0dd7d"
+    },
+    {
+      "url": "https://shopify.dev/docs/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:14+00:00",
+      "quoted_snippet": "REST Admin API (legacy)",
+      "content_hash": "445ea3fdc13d3f8b16d43ffaca9fcd162d2ad80235c7092ec1e22a24fee0dd7d"
+    },
+    {
+      "url": "https://shopify.dev/docs/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:14+00:00",
+      "quoted_snippet": "Shopify MCP",
+      "content_hash": "445ea3fdc13d3f8b16d43ffaca9fcd162d2ad80235c7092ec1e22a24fee0dd7d"
+    },
+    {
+      "url": "https://shopify.dev/docs/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:14+00:00",
+      "quoted_snippet": "Limits covers input array size, pagination depth, how rate limiting works, and where to find the rate limit figures",
+      "content_hash": "445ea3fdc13d3f8b16d43ffaca9fcd162d2ad80235c7092ec1e22a24fee0dd7d"
+    },
+    {
+      "url": "https://shopify.dev/docs/api",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:14+00:00",
+      "quoted_snippet": "Some APIs also require Shopify's approval or a specific Shopify plan .",
+      "content_hash": "445ea3fdc13d3f8b16d43ffaca9fcd162d2ad80235c7092ec1e22a24fee0dd7d"
+    },
+    {
+      "url": "https://shopify.dev/docs/apps/build/authentication-authorization",
+      "source_type": "official_api_docs",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:18+00:00",
+      "quoted_snippet": "You don't implement OAuth by hand for most apps.",
+      "content_hash": "d24a17b1e06c2f6db2f8efd8dcba0740c7d3c654ed0e91736207b37b4ffe3849"
+    },
+    {
+      "url": "https://www.shopify.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:22+00:00",
+      "quoted_snippet": "Shopify starts with a free 3-day trial—no credit card required.",
+      "content_hash": "f96d647c0ee6fa58e8a1395dbc158bd111c65cf05345f718af675f1067b257df"
+    },
+    {
+      "url": "https://www.shopify.com/pricing",
+      "source_type": "official_pricing_auth",
+      "http_status": 200,
+      "fetched_at": "2026-11-26T13:22:22+00:00",
+      "quoted_snippet": "Try 3 days free, then ₹20/month for 3 months.",
+      "content_hash": "f96d647c0ee6fa58e8a1395dbc158bd111c65cf05345f718af675f1067b257df"
+    }
+  ],
+  "fetch_failures": [],
+  "conflicts": [],
+  "needs_human": false,
+  "needs_human_reason": "",
+  "verification_status": "pending_human_review",
+  "demand_signal": null,
+  "readiness_score": 80,
+  "score_breakdown": {
+    "auth_accessibility": 15,
+    "self_serve_availability": 15,
+    "api_breadth": 20,
+    "openapi_spec_availability": 10,
+    "existing_mcp": 10,
+    "absence_of_blockers": 10,
+    "total": 80
+  },
+  "pass1_verdict": {
+    "auth_methods": [
+      "oauth2"
+    ],
+    "self_serve": "trial",
+    "api_type": "rest_and_graphql",
+    "api_breadth": "broad",
+    "openapi_spec_url": null,
+    "existing_mcp": "Shopify MCP (listed in Dev tools on shopify.dev/docs/api)",
+    "buildability": "ready_with_caveats",
+    "main_blocker": "Some APIs require Shopify's approval or a specific Shopify plan; REST Admin API is marked legacy in favor of GraphQL Admin API.",
+    "confidence": 0.9
+  },
+  "pass2_notes": "Pass 1 verified against HTTP 200 docs and pricing page; added official: prefix to existing_mcp and confirmed webhooks_supported=yes from shopify.dev/docs/api."
+}

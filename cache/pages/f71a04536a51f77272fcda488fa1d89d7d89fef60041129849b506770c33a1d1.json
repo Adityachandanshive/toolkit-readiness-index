@@ -1,0 +1,28 @@
+{
+  "url": "https://developer.brex.com",
+  "final_url": "https://developer.brex.com",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "age": "32414",
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 04:23:23 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 e378f7d9572d7f46c15741156467e0a8.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "OkWlT5Wdnx8ds9Tcet7iSQtYudVjdqzI57Ju75NAV_Z6GKEbtIAztw==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Hit from cloudfront",
+    "x-request-id": "cds-cf2e995c-b650-48cb-9dcb-a4ac9f2681a8, cds-866d23ef-5475-414e-9040-eb50e6877e2b",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:23:37+00:00",
+  "content_hash": "3799feac3ad587fef252f85ddd831ff1bd968dafee149b845fcfa11fec999797",
+  "raw_len": 320378,
+  "text_len": 2092,
+  "text": "Overview Skip to content \nAPI \nGuides \nExamples \nNo-Code Options \nSupport \nChangelog \nSearch Ctrl+K \nLogin \nOverview \nAPIs \nAccounting \nBudgets & Limits \nExpenses \nFields \nOnboarding \nPayments \nTeam \nTransactions \nTravel \nWebhooks \nBrex MCP \nNo-Code Options \nCommunity Supported Libraries \nSupport \nOverview Copy \nCopy for LLM \nCopy page as Markdown for LLMs \nView as Markdown \nOpen this page as Markdown \nOpen in ChatGPT \nGet insights from ChatGPT \nOpen in Claude \nGet insights from Claude \nBrex is the first fully unified spend platform — with global corporate cards, expense management, reimbursements, travel, and bill pay. Brex makes it easy for finance teams to control all of their spend, all in one place. Using the Brex API, you can power your internal tools and create custom workflows. \nBrex APIs use the REST architecture, are defined using the OpenAPI specification and use standard HTTP response codes and verbs. All APIs accept and return JSON and require HTTPS. \nExplore our guides and review our API documentation to see how you can integrate with Brex. \nAccounting API : View and manage accounting data \nBudgets API : Manage budgets and budget programs \nExpenses API : View and manage card expenses data, receipt match and receipt uploads \nFields API : View and manage fields and their options \nOnboarding API : Refer your customers and personal contacts to Brex and prefill signup information \nPayments API : Manage vendors and send ACH, domestic wires, and checks \nTeam API : Manage users, locations, departments, and cards \nTransactions API : View your transactions, accounts, and statements \nTravel API : View trips made in Brex Travel \nWebhooks API : Send real-time notifications based on events \nQuickstart \nCheck out our quickstart guide to get up and running making your first Brex API call in just a few minutes. The rest of the guides and documentation provide more in-depth context. \nAPI Status \nGo to https://status.brex.com to see API and Brex system status. \nWas this helpful? \nNext page Accounting \nCopyright © Brex LLC 2019–2026. All rights reserved. \nAsk AI",
+  "error": null,
+  "robots_allowed": true
+}

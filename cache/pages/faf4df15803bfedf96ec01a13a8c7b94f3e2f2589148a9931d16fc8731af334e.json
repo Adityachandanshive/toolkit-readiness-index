@@ -1,0 +1,28 @@
+{
+  "url": "https://developers.smartsheet.com/swagger.json",
+  "final_url": "https://developers.smartsheet.com/swagger.json",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
+  "headers": {
+    "alt-svc": "h3=\":10443\"; ma=2592000",
+    "cache-control": "no-store",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:27:33 GMT",
+    "vary": "Accept-Encoding",
+    "via": "2.0 Caddy, 1.1 Caddy, 1.1 2db45fca30e32290ada6a535979e28fa.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "c5qXsAXJmOsODaEgLVZdifyw4mPw54R80XtzShaL2gIrWtL9UJR6oQ==",
+    "x-amz-cf-pop": "SIN3-P5",
+    "x-cache": "Error from cloudfront",
+    "x-frame-options": "SAMEORIGIN",
+    "x-request-id": "cds-f8e34fed-73ae-4a21-b596-40d899412e0c, cds-f8e34fed-73ae-4a21-b596-40d899412e0c",
+    "transfer-encoding": "chunked"
+  },
+  "fetched_at": "2026-11-26T13:27:33+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

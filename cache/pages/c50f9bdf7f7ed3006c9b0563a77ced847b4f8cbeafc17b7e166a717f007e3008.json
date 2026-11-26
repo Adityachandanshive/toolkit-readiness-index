@@ -1,0 +1,26 @@
+{
+  "url": "https://docs.higgsfield.ai/llms.txt",
+  "final_url": "https://docs.higgsfield.ai/llms.txt",
+  "http_status": 404,
+  "content_type": "text/plain; charset=UTF-8",
+  "headers": {
+    "cache-control": "public, max-age=0, must-revalidate",
+    "cf-cache-status": "EXPIRED",
+    "cf-ray": "a6093d06aa131397-BOM",
+    "content-length": "9",
+    "content-type": "text/plain; charset=UTF-8",
+    "date": "Thu, 26 Nov 2026 13:28:48 GMT",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "x-content-type-options": "nosniff",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1:bom1:iad1::iad1::cmltl-1795699728387-1817cf1987eb"
+  },
+  "fetched_at": "2026-11-26T13:28:48+00:00",
+  "content_hash": "907ba78b4545338d3539683e63ecb51cf51c10adc9dabd86e92bd52339f298b9",
+  "raw_len": 9,
+  "text_len": 9,
+  "text": "not found",
+  "error": "http_404",
+  "robots_allowed": true
+}

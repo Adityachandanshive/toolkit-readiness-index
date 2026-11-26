@@ -1,0 +1,29 @@
+{
+  "url": "https://support.liveagent.com/.well-known/openid-configuration",
+  "final_url": "https://support.liveagent.com/.well-known/openid-configuration",
+  "http_status": 404,
+  "content_type": "text/html; charset=utf-8",
+  "headers": {
+    "accept-ranges": "bytes",
+    "age": "0",
+    "content-encoding": "gzip",
+    "content-length": "516",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 13:26:59 GMT",
+    "etag": "W/\"2d4-12169518a2000\"",
+    "la-ver": "5.71.11.20261120175904",
+    "last-modified": "Fri, 01 Feb 1980 00:00:00 GMT",
+    "server": "Apache",
+    "vary": "Accept-Encoding",
+    "via": "1.1 varnish (prod-ec1)",
+    "x-content-type-options": "nosniff",
+    "x-varnish": "10606"
+  },
+  "fetched_at": "2026-11-26T13:26:58+00:00",
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_len": 0,
+  "text_len": 0,
+  "text": "",
+  "error": null,
+  "robots_allowed": true
+}

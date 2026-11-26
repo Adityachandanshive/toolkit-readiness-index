@@ -1,0 +1,62 @@
+{
+  "app_id": 12,
+  "app": "Intercom",
+  "probed_at": "2026-11-26T13:26:58+00:00",
+  "openapi_probes": [
+    {
+      "url": "https://developers.intercom.com/openapi.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.intercom.com/swagger.json",
+      "http_status": 404,
+      "is_openapi_spec": false
+    },
+    {
+      "url": "https://developers.intercom.com/v3/api-docs",
+      "http_status": 404,
+      "is_openapi_spec": false
+    }
+  ],
+  "wellknown_probes": [
+    {
+      "url": "https://developers.intercom.com/.well-known/oauth-authorization-server",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    },
+    {
+      "url": "https://developers.intercom.com/.well-known/openid-configuration",
+      "http_status": 404,
+      "is_oauth_metadata": false
+    }
+  ],
+  "unauth_api_probe": {
+    "url": "https://api.intercom.io/me",
+    "final_url": "https://api.intercom.io/me",
+    "http_status": 401,
+    "www_authenticate": "Basic realm=\"intercom.io\"",
+    "content_type": "application/json; charset=utf-8",
+    "probed_at": "2026-11-26T13:26:57+00:00"
+  },
+  "github_mcp_repos": [
+    {
+      "full_name": "intercom/intercom-mcp-server",
+      "html_url": "https://github.com/intercom/intercom-mcp-server",
+      "stars": 8,
+      "description": "Intercom MCP Server documentation"
+    },
+    {
+      "full_name": "fabian1710/mcp-intercom",
+      "html_url": "https://github.com/fabian1710/mcp-intercom",
+      "stars": 8,
+      "description": "MCP server for Intercom chat integration"
+    },
+    {
+      "full_name": "raoulbia-ai/mcp-server-for-intercom",
+      "html_url": "https://github.com/raoulbia-ai/mcp-server-for-intercom",
+      "stars": 8,
+      "description": ""
+    }
+  ]
+}
