@@ -1,0 +1,7 @@
+httpx>=0.27.0
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+mcp>=1.0.0
+# Optional: composio SDK when COMPOSIO_API_KEY is configured
+# composio>=0.7.0
